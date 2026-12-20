@@ -29,8 +29,8 @@ export const LECTURES = [
           },
           {
             label: 'Memory Unit',
-            textAr: 'تنقسم قسمين: Primary Memory (داخلية وسريعة وسعة قليلة: RAM متطايرة Volatile تفقد بياناتها بانقطاع الكهرباء، و ROM) و Secondary Memory (خارجية دائمة ورخيصة وبسعة كبيرة).',
-            textEn: 'Divided into Primary Memory (internal, rapid access, low capacity: volatile RAM & ROM) and Secondary Memory (external, permanent, cheap, high capacity).'
+            textAr: 'تنقسم قسمين: Primary Memory (داخلية وسريعة وسعة قليلة: RAM متطايرة Volatile يعني مؤقتة وتتمسح أول ما الجهاز يفصل، و ROM) و Secondary Memory (خارجية دائمة ورخيصة وبسعة كبيرة).',
+            textEn: 'Divided into Primary Memory (internal, rapid access, low capacity: volatile RAM — temporary, lost on power off — & ROM) and Secondary Memory (external, permanent, cheap, high capacity).'
           },
           {
             label: 'CPU (Processor)',
@@ -64,8 +64,8 @@ export const LECTURES = [
           headersEn: ['Classified By', 'Types', 'Key Exam Details'],
           rows: [
             {
-              ar: ['الحجم (Size)', 'Supercomputers / Mainframe / Minicomputers / PCs (Microcomputers)', 'Supercomputer يُقاس بعشرات الملايين من التعليمات في الثانية (MIPS)؛ Mainframe يخدم أكثر من 100 مستخدم معاً؛ Minicomputer به أكثر من CPU.'],
-              en: ['Size', 'Supercomputers / Mainframe / Minicomputers / PCs (Microcomputers)', 'Supercomputers measured in tens of millions of MIPS; Mainframes handle 100+ concurrent users; Minicomputers connect >1 CPU.']
+              ar: ['الحجم (Size)', 'Supercomputers / Mainframe / Minicomputers / PCs (Microcomputers)', 'Supercomputer يُقاس بعشرات الملايين من التعليمات في الثانية (MIPS: Million Instructions Per Second)؛ Mainframe يخدم أكثر من 100 مستخدم معاً؛ Minicomputer به أكثر من CPU.'],
+              en: ['Size', 'Supercomputers / Mainframe / Minicomputers / PCs (Microcomputers)', 'Supercomputers measured in tens of millions of MIPS (Million Instructions Per Second); Mainframes handle 100+ concurrent users; Minicomputers connect >1 CPU.']
             },
             {
               ar: ['نوع البيانات (Data Type)', 'Analog / Digital / Hybrid', 'Analog يعالج بيانات متصلة (فولت، تيار، حرارة)؛ Digital يعالج 0 و 1؛ Hybrid يجمع سرعة Analog ودقة وذاكرة Digital.'],
@@ -81,8 +81,8 @@ export const LECTURES = [
       {
         titleAr: '4. لغات البرمجة ومقارنة Structured vs OOP',
         titleEn: '4. Programming Languages: Low-Level vs High-Level (Structured vs OOP)',
-        bodyAr: 'لغة البرمجة هي الوسيط (Mediator) بين الإنسان والكمبيوتر (Man and computer). تنقسم إلى Low-Level (Machine بـ 0 و 1، و Assembly برموز Mnemonics مثل LOAD, CLR, MOV, PUSH) و High-Level (كلمات إنجليزية تنقسم إلى Structured/Modular و OOP):',
-        bodyEn: 'A programming language is a mediator between Man and computer: Low-Level (Machine: 0s/1s; Assembly: mnemonics like LOAD, CLR, MOV, PUSH) and High-Level (English words: Structured/Modular vs OOP):',
+        bodyAr: 'لغة البرمجة هي الوسيط (Mediator) بين الإنسان والكمبيوتر (Man and computer). تنقسم إلى Low-Level (Machine بـ 0 و 1، و Assembly بكلمات اختصار إنجليزية بدل الأصفار اسمها Mnemonics مثل LOAD, CLR, MOV, PUSH) و High-Level (كلمات إنجليزية تنقسم إلى Structured/Modular و OOP):',
+        bodyEn: 'A programming language is a mediator between Man and computer: Low-Level (Machine: 0s/1s; Assembly: short English mnemonic codes like LOAD, CLR, MOV, PUSH) and High-Level (English words: Structured/Modular vs OOP):',
         table: {
           headersAr: ['وجه المقارنة', 'Structured (Modular) Programming', 'Object-Oriented Programming (OOP)'],
           headersEn: ['Feature', 'Structured (Modular) Programming', 'Object-Oriented Programming (OOP)'],
@@ -209,9 +209,9 @@ export const LECTURES = [
         bodyEn: 'Created by Bjarne Stroustrup in 1979 at Bell Labs as "C with classes". It is case-sensitive and built for large, resource-constrained systems:',
         bullets: [
           { label: '1. Operating Systems', textAr: 'Windows و macOS و Linux مبنيون بـ C/C++ لقربهما من الهاردوير.', textEn: 'Windows, macOS, and Linux kernels are built in C/C++.' },
-          { label: '2. Browsers & 3. Graphics', textAr: 'محركات المتصفحات والألعاب وبرامج الرؤية الحاسوبية لتقليل الـ Latency.', textEn: 'Browser rendering engines, heavy graphics, and computer vision for low latency.' },
+          { label: '2. Browsers & 3. Graphics', textAr: 'محركات المتصفحات والألعاب وبرامج الرؤية الحاسوبية لتقليل التأخير والبطء (Latency).', textEn: 'Browser rendering engines, heavy graphics, and computer vision for low latency (minimal delay).' },
           { label: '4. ML Libraries (TensorFlow)', textAr: 'مكتبة TensorFlow تستخدم C++ في الـ Backend لسرعة ضرب المصفوفات الضخمة.', textEn: 'TensorFlow uses C++ as its backend language for fast matrix computations.' },
-          { label: '5. Banking & 6. Cloud Systems', textAr: 'الأنظمة البنكية (Infosys Finacle) والأنظمة السحابية والموزعة لدعم الـ Multithreading.', textEn: 'Core banking (Infosys Finacle) and cloud/distributed storage with multithreading.' },
+          { label: '5. Banking & 6. Cloud Systems', textAr: 'الأنظمة البنكية (Infosys Finacle) والأنظمة السحابية والموزعة لدعم تنفيذ أكثر من مهمة في نفس اللحظة (Multithreading).', textEn: 'Core banking (Infosys Finacle) and cloud/distributed storage with multithreading (running multiple tasks concurrently).' },
           { label: '7. Databases (DBMS)', textAr: 'أشهر قواعد البيانات مثل Postgres و MySQL مكتوبة بـ C/C++.', textEn: 'Postgres and MySQL are written in C and C++.' },
           { label: '8. Embedded & 9. Telecom & 10. Compilers', textAr: 'الأجهزة الطبية، الساعات الذكية، Routers و Telephone switches و Space probes و Compilers.', textEn: 'Embedded systems, routers, telephone switches, space probes, and compilers.' }
         ],
@@ -250,21 +250,61 @@ export const LECTURES = [
         ]
       },
       {
-        titleAr: '4. المتغيرات في الذاكرة وأنواع الأخطاء',
-        titleEn: '4. Variables in Memory & Types of Errors',
-        bodyAr: 'المتغير (Variable) هو حجز مكان في الذاكرة لتخزين قيمة محددة بنوع بيانات محدد (Name, Value, Type). وعند وجود خطأ في البرنامج يكون واحداً من 3:',
-        bodyEn: 'A variable reserves a memory location with a Name, Value, and Data Type. Errors fall into 3 types:',
+        titleAr: '4. الرموز، الـ Escape Sequences، والمتغيرات وأحجامها',
+        titleEn: '4. Common Symbols, Escape Sequences, Variables & Data Types',
+        bodyAr: 'من شرائح المحاضرة 2: أسماء الرموز، حروف الهروب (Escape Sequences)، قواعد تسمية المتغيرات، وأنواع البيانات الأساسية:',
+        bodyEn: 'From Lecture 2 slides: C++ symbol names, Escape Sequences, Variable naming rules, and Basic Data Types:',
+        bullets: [
+          { label: 'Common Symbols', textAr: '; Semicolon | , Comma | / Slash | // Double slash | \\ Backslash | {} Braces | () Parenthesis | "" Double quotes | \'\' Single quote | <> Angular brackets | # Hash | : Colon.', textEn: '; Semicolon | , Comma | / Slash | // Double slash | \\ Backslash | {} Braces | () Parenthesis | "" Double quotes | \'\' Single quote | <> Angular brackets | # Hash | : Colon.' },
+          { label: 'Escape Sequences', textAr: '\\n سطر جديد | \\t مسافة Tab | \\a صوت تنبيه (Alarm) | \\b رجوع خانة (Backspace) | \\r بداية نفس السطر (Return) | \\\\ علامة \\ | \\\' علامة \' | \\" علامة ".', textEn: '\\n New line | \\t Tab | \\a Alarm beep | \\b Backspace | \\r Carriage return | \\\\ Backslash | \\\' Single quote | \\" Double quote.' },
+          { label: 'Variable Naming Rules', textAr: 'تحتوي حروف وأرقام و _ فقط؛ تبدأ بحرف أو _؛ حساسة لحالة الحرف (myVar != myvar)؛ لا مسافات أو رموز (! # %)؛ لا كلمات محجوزة مثل int.', textEn: 'Letters, digits, underscores only; must start with letter or _; case-sensitive; no spaces or special chars (! # %); no reserved keywords like int.' },
+          { label: 'Single & Multi-line Comments', textAr: 'التعليقات لا تُنفذ: Single-line تبدأ بـ // ، و Multi-line تبدأ بـ /* وتنتهي بـ */.', textEn: 'Comments are ignored by compiler: Single-line (//) and Multi-line (/* ... */).' }
+        ],
         table: {
-          headersAr: ['نوع الخطأ', 'متى يظهر؟', 'أمثلة الامتحان'],
-          headersEn: ['Error Type', 'When?', 'Exam Examples'],
+          headersAr: ['نوع البيانات (Data Type)', 'الحجم (Size)', 'الاستخدام'],
+          headersEn: ['Data Type', 'Size', 'Description'],
           rows: [
-            { ar: ['Syntax / Compile-time Error', 'أثناء الترجمة', 'حذف using namespace std; أو نسيان ; أو حذف int main() (يمنع البناء)'], en: ['Syntax / Compile-time', 'Compilation', 'Removing using namespace std;, missing ;, or removing int main()'] },
-            { ar: ['Runtime Error', 'أثناء التشغيل', 'القسمة على صفر (Division by zero)'], en: ['Runtime Error', 'Execution', 'Division by zero'] },
-            { ar: ['Logical Error', 'يعمل لكن النتيجة خاطئة', 'خطأ في معادلة حسابية (+ بدل *)'], en: ['Logical Error', 'Wrong output', 'Incorrect formula logic (+ instead of *)'] }
+            { ar: ['boolean (bool)', '1 byte', 'يخزن قيمة true أو false'], en: ['boolean (bool)', '1 byte', 'Stores true or false values'] },
+            { ar: ['char', '1 byte', 'يخزن حرفاً واحداً أو رقماً أو قيمة ASCII'], en: ['char', '1 byte', 'Stores a single character/letter/number or ASCII value'] },
+            { ar: ['int', '2 or 4 bytes', 'يخزن أرقاماً صحيحة بدون كسور'], en: ['int', '2 or 4 bytes', 'Stores whole numbers without decimals'] },
+            { ar: ['float', '4 bytes', 'أرقام عشرية (تكفي 6–7 أرقام عشرية)'], en: ['float', '4 bytes', 'Fractional numbers (6–7 decimal digits)'] },
+            { ar: ['double', '8 bytes', 'أرقام عشرية بدقة عالية (تكفي 15 رقماً عشرياً)'], en: ['double', '8 bytes', 'Fractional numbers (15 decimal digits)'] }
+          ]
+        }
+      },
+      {
+        titleAr: '5. العوامل الحسابية، التعيين، المقارنة، والمنطقية (Operators)',
+        titleEn: '5. Arithmetic, Assignment, Comparison & Logical Operators',
+        bodyAr: 'جميع العوامل الموجودة في جداول المحاضرة 2 مع جدول الحقيقة للعمليات المنطقية:',
+        bodyEn: 'All operator groups from Lecture 2 slides:',
+        table: {
+          headersAr: ['الفئة (Category)', 'العوامل (Operators)', 'أمثلة'],
+          headersEn: ['Category', 'Operators', 'Examples'],
+          rows: [
+            { ar: ['Arithmetic (الحسابية)', '+  -  *  /  % (Modulus باقي القسمة)  ++  --', 'x % y (باقي القسمة) | ++x (زيادة 1) | --x (نقصان 1)'], en: ['Arithmetic', '+  -  *  /  % (Modulus)  ++  --', 'x % y (remainder) | ++x (increment) | --x (decrement)'] },
+            { ar: ['Assignment (التعيين)', '=  +=  -=  *=  /=  %=  &=  |=  ^=  >>=  <<=', 'x += 3 تعني x = x + 3'], en: ['Assignment', '=  +=  -=  *=  /=  %=  &=  |=  ^=  >>=  <<=', 'x += 3 is same as x = x + 3'] },
+            { ar: ['Comparison (المقارنة)', '== (يساوي)  != (لا يساوي)  >  <  >=  <=', 'x == y  |  x != y'], en: ['Comparison', '==  !=  >  <  >=  <=', 'x == y  |  x != y'] },
+            { ar: ['Logical (المنطقية)', '&& (AND: كلاهما true)  || (OR: أحدهما true)  ! (NOT: يعكس النتيجة)', '!(x < 5 && x < 10)'], en: ['Logical', '&& (Logical AND)  || (Logical OR)  ! (Logical NOT)', '!(x < 5 && x < 10)'] }
+          ]
+        }
+      },
+      {
+        titleAr: '6. المتغيرات في الذاكرة وأنواع الأخطاء الأربعة',
+        titleEn: '6. Variables in Memory & The 4 Types of Errors',
+        bodyAr: 'المتغير (Variable) هو حجز مكان في الذاكرة لتخزين قيمة بنوع بيانات محدد (Name, Value, Type). وفي شرائح المحاضرة 2 توجد 4 أنواع للأخطاء البرمجية:',
+        bodyEn: 'A variable reserves a memory location (Name, Value, Type). Lecture 2 classifies program errors into 4 types:',
+        table: {
+          headersAr: ['نوع الخطأ', 'متى يظهر ومعناه؟', 'أمثلة الامتحان'],
+          headersEn: ['Error Type', 'Meaning & When It Occurs', 'Exam Examples'],
+          rows: [
+            { ar: ['Syntax Errors', 'أخطاء قواعد الكتابة أثناء الترجمة (Compile)', 'حذف using namespace std; أو نسيان ; أو حذف int main()'], en: ['Syntax Errors', 'Grammar/syntax violations during compilation', 'Removing using namespace std;, missing ;, or removing int main()'] },
+            { ar: ['Logic Errors', 'البرنامج يعمل لكن النتيجة خطأ بسبب المعادلة', 'كتابة + بدل * في حساب مساحة أو متوسط'], en: ['Logic Errors', 'Program runs but produces wrong output', 'Using + instead of * in a formula'] },
+            { ar: ['Semantic Errors', 'الجملة صحيحة شكلاً لكن معناها غير منطقي/غير متوافق لغوياً', 'إسناد نص لمتغير رقمي أو استخدام متغير غير معرف بسياقه الصحيح'], en: ['Semantic Errors', 'Valid syntax form but invalid meaning/type usage', 'Assigning incompatible types or invalid expression meaning'] },
+            { ar: ['Runtime Errors', 'أخطاء تظهر فجأة أثناء تشغيل البرنامج', 'القسمة على صفر (Division by zero)'], en: ['Runtime Errors', 'Errors occurring during program execution', 'Division by zero'] }
           ]
         },
-        examTrapAr: 'تذكر سؤال السمر: لو حذفنا "return 0;" من البرنامج، نغيّر int main() إلى void main().',
-        examTrapEn: 'Summer Exam Question: If we remove return 0 from the program, we change main to void main().'
+        examTrapAr: 'لو حذفنا "return 0;" من البرنامج، نغيّر int main() إلى void main().',
+        examTrapEn: 'If we remove return 0 from main(), we change int main() to void main().'
       }
     ],
     summaryAr: [
@@ -547,9 +587,9 @@ for (int i = 0; i < n; i++) {
         bodyEn: 'A Class is a blueprint (takes no memory); an Object is an instance of a class (takes space in memory).',
         bullets: [
           { label: 'Access Specifiers', textAr: 'public (متاح خارج الكلاس)، private (داخل الكلاس فقط)، protected (للكلاس والوراثة).', textEn: 'public (outside access), private (inside only), protected (class & inherited classes).' },
-          { label: 'Inside vs Outside Class', textAr: 'الدالة داخل الكلاس تُعرف مباشرة؛ وخارج الكلاس تُربط بـ Scope Resolution Operator (::).', textEn: 'Methods can be defined inside the class or outside using the scope resolution operator (::).' },
+          { label: 'Inside vs Outside Class (::)', textAr: 'الدالة داخل الكلاس تُكتب مباشرة؛ وخارج الكلاس تُربط بـ Scope Resolution Operator (::) مثل: double Flat::calculateVolume() { ... }.', textEn: 'Methods can be inside the class or outside using (::): double Flat::calculateVolume() { ... }.' },
           { label: 'Constructor (Special Method)', textAr: 'نفس اسم الكلاس، بدون Return type، يُستدعى تلقائياً عند إنشاء Object.', textEn: 'Same name as class, no return type, called automatically on object creation.' },
-          { label: '5 أنواع Constructors + Destructor', textAr: 'Default، Parameterized، Copy (ClassName(const ClassName &obj))، Dynamic (يحجز بـ new)، Overloaded، و Destructor (~ClassName()) لحذف الكائن من الذاكرة.', textEn: 'Default, Parameterized, Copy (const ClassName &obj), Dynamic (uses new), Overloaded, and Destructor (~ClassName()).' }
+          { label: '5 Constructors + Destructor (~)', textAr: 'Default، Parameterized، Copy (ClassName(const ClassName &obj))، Dynamic (يحجز ذاكرة بـ new مثل height = new double;)، Overloaded، و Destructor (~Flat();) لمسح الكائن من الذاكرة.', textEn: 'Default, Parameterized, Copy (const ClassName &obj), Dynamic (allocates memory with new: height = new double;), Overloaded, and Destructor (~Flat();) to free memory.' }
         ],
         examTrapAr: 'في امتحان الفاينل: Class: class Calculator | Created to get results: Object (Calculator calc;) | Another object: Calculator calc2;',
         examTrapEn: 'Final Exam: Class declaration -> class Calculator | Created to get results -> Object | Another one -> Calculator calc2;'
