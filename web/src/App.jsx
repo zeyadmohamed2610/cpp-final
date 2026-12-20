@@ -10,6 +10,7 @@ import {
   ChevronDown,
   Globe,
   BookmarkCheck,
+  FileDown,
 } from 'lucide-react';
 import CyberScene3D from './components/CyberScene3D';
 import TiltGlassCard from './components/TiltGlassCard';
@@ -162,6 +163,14 @@ export default function App() {
               >
                 {isEn ? '3D Motion Studio' : 'استوديو 3D'}
               </button>
+              <a
+                href={`${baseUrl}CST301_Exam_Prep_Guide.pdf`}
+                download="CST301_Exam_Prep_Guide.pdf"
+                className="cursor-pointer flex items-center gap-1.5 rounded-xl border border-emerald-400/40 bg-emerald-500/15 px-4 py-2 text-xs font-bold text-emerald-300 transition hover:bg-emerald-500/25"
+              >
+                <FileDown className="h-3.5 w-3.5" />
+                <span>{isEn ? 'Exam Prep PDF' : 'تحميل دليل الامتحان PDF'}</span>
+              </a>
             </div>
           </div>
         </TiltGlassCard>

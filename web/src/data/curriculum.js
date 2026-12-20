@@ -544,7 +544,8 @@ for (int i = 0; i < n; i++) {
         bullets: [
           { label: 'Non-return Function (void)', textAr: 'تبدأ بالكلمة المحجوزة void ولا ترجع قيمة. استدعاؤها سطر مستقل: calc.sum();', textEn: 'Uses reserved keyword void; returns nothing. Called standalone: calc.sum();' },
           { label: 'Return Function', textAr: 'تبدأ بنوع بيانات (int, float, double) وترجع قيمة بـ return. استدعاؤها داخل تعبير أو cout.', textEn: 'Starts with a data type (int, float, double) and returns a value via return.' },
-          { label: 'Parameters', textAr: 'متغيرات نمررها للدالة مثل void matrix(int arrmat[3][2])، ويمكن أن تكون بدون باراميترات ().', textEn: 'Variables passed into the function (can also be empty ()).' }
+          { label: 'Parameters', textAr: 'متغيرات نمررها للدالة، ويمكن تمرير مصفوفة كاملة كـ Parameter مثل void matrix(int arrmat[3][2])، أو ترك الأقواس فارغة ().', textEn: 'Variables passed into the function (including arrays like void matrix(int arrmat[3][2])), or empty ().' },
+          { label: 'enum (Enumeration)', textAr: 'نوع بيانات يُعرّف مجموعة قيم ثابتة مسماة مثل enum Direction { UP, DOWN }; (استُخدمت في مثال المصعد).', textEn: 'A user-defined type for a fixed set of named constants, e.g. enum Direction { UP, DOWN };.' }
         ]
       },
       {
