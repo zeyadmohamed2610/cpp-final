@@ -122,15 +122,12 @@ export const LECTURES = [
             { ar: ['دائرة صغيرة (Circle) + أسهم', 'On-page Connector & Flow Lines', 'ربط أجزاء الخريطة وتحديد اتجاه السير'], en: ['Circle + Arrows', 'On-page Connector & Flow Lines', 'Joins flowchart parts and shows execution direction'] }
           ]
         },
-        code: `// أمثلة المحاضرة 0 + خريطة Prime Number من الامتحان:
-// 1) Average of 3 numbers: Avg = (a + b + c) / 3
-// 2) Area of triangle: Area = 0.5 * b * c * sin(A)
-// 3) Sum of first 100 integers: sum=0, x=1 -> while(x<=100){ sum+=x; x++; }
-// 4) Largest of 3 numbers (a,b,c): compare a>b -> Big, then compare Big<c
-// 5) Prime Number Flowchart (Exam Q3):
-//    11.Start -> 1.Input number -> 2.i=2 -> 3.If i<number?
-//    (No -> 10.Display "prime number" -> 12.Stop)
-//    (Yes -> 4.If number%i==0? -> Yes: 8."not a prime" -> 12.Stop | No: 5.i=i+1 -> Loop to 3)`
+        code: `// Prime Number Flowchart Logic (Exam Q3)
+// 11.Start -> 1.Input number -> 2.i = 2 -> 3.If (i < number)?
+//    No  -> 10.Display "prime number" -> 12.Stop
+//    Yes -> 4.If (number % i == 0)?
+//           Yes -> 8.Display "not a prime number" -> 12.Stop
+//           No  -> 5.i = i + 1 -> Loop back to step 3`
       },
       {
         titleAr: '7. إزاي ترسم Flowchart أو تكتب Algorithm لأي حاجة في المنهج؟ (تريكات التمثيل)',
@@ -250,18 +247,33 @@ export const LECTURES = [
         ]
       },
       {
-        titleAr: '4. الرموز، الـ Escape Sequences، والمتغيرات وأحجامها',
-        titleEn: '4. Common Symbols, Escape Sequences, Variables & Data Types',
-        bodyAr: 'من شرائح المحاضرة 2: أسماء الرموز، حروف الهروب (Escape Sequences)، قواعد تسمية المتغيرات، وأنواع البيانات الأساسية:',
-        bodyEn: 'From Lecture 2 slides: C++ symbol names, Escape Sequences, Variable naming rules, and Basic Data Types:',
+        titleAr: '4. الرموز الأساسية وقواعد المتغيرات',
+        titleEn: '4. Common Symbols, Variable Rules & Comments',
+        bodyAr: 'أسماء الرموز الشائعة في C++، قواعد تسمية المتغيرات، وأنواع التعليقات:',
+        bodyEn: 'Common C++ symbol names, variable naming rules, and comment types:',
         bullets: [
-          { label: 'Common Symbols', textAr: '; Semicolon | , Comma | / Slash | // Double slash | \\ Backslash | {} Braces | () Parenthesis | "" Double quotes | \'\' Single quote | <> Angular brackets | # Hash | : Colon.', textEn: '; Semicolon | , Comma | / Slash | // Double slash | \\ Backslash | {} Braces | () Parenthesis | "" Double quotes | \'\' Single quote | <> Angular brackets | # Hash | : Colon.' },
-          { label: 'Escape Sequences', textAr: '\\n سطر جديد | \\t مسافة Tab | \\a صوت تنبيه (Alarm) | \\b رجوع خانة (Backspace) | \\r بداية نفس السطر (Return) | \\\\ علامة \\ | \\\' علامة \' | \\" علامة ".', textEn: '\\n New line | \\t Tab | \\a Alarm beep | \\b Backspace | \\r Carriage return | \\\\ Backslash | \\\' Single quote | \\" Double quote.' },
-          { label: 'Variable Naming Rules', textAr: 'تحتوي حروف وأرقام و _ فقط؛ تبدأ بحرف أو _؛ حساسة لحالة الحرف (myVar != myvar)؛ لا مسافات أو رموز (! # %)؛ لا كلمات محجوزة مثل int.', textEn: 'Letters, digits, underscores only; must start with letter or _; case-sensitive; no spaces or special chars (! # %); no reserved keywords like int.' },
-          { label: 'Single & Multi-line Comments', textAr: 'التعليقات لا تُنفذ: Single-line تبدأ بـ // ، و Multi-line تبدأ بـ /* وتنتهي بـ */.', textEn: 'Comments are ignored by compiler: Single-line (//) and Multi-line (/* ... */).' }
+          { label: 'Variable Naming Rules', textAr: 'تقبل الحروف والأرقام و _ فقط؛ تبدأ بحرف أو _؛ حساسة لحالة الحرف (myVar != myvar)؛ بدون مسافات أو رموز (! # %)؛ وبدون كلمات محجوزة مثل int.', textEn: 'Letters, digits, underscores only; must start with letter or _; case-sensitive; no spaces or special chars (! # %); no reserved keywords like int.' },
+          { label: 'Single & Multi-line Comments', textAr: 'التعليقات لا تُنفذ: تعليق السطر الواحد يبدأ بـ // ، وتعليق عدة أسطر يبدأ بـ /* وينتهي بـ */.', textEn: 'Comments are ignored by compiler: Single-line (//) and Multi-line (/* ... */).' }
         ],
         table: {
-          headersAr: ['نوع البيانات (Data Type)', 'الحجم (Size)', 'الاستخدام'],
+          headersAr: ['الرمز / الاختصار', 'الاسم بالإنجليزي', 'الوظيفة'],
+          headersEn: ['Symbol / Escape', 'Name', 'Meaning'],
+          rows: [
+            { ar: [';  ,  :  #', 'Semicolon, Comma, Colon, Hash', 'إنهاء الجمل والفصل واستيراد المكتبات'], en: [';  ,  :  #', 'Semicolon, Comma, Colon, Hash', 'Statement end, separator, preprocessor'] },
+            { ar: ['{}  ()  <>', 'Braces, Parenthesis, Angular brackets', 'جسم الدوال، الأقواس، وأقواس المكتبات'], en: ['{}  ()  <>', 'Braces, Parenthesis, Angular brackets', 'Blocks, parameters, include headers'] },
+            { ar: ['\\n   \\t', 'New line & Horizontal tab', 'سطر جديد و مسافة Tab'], en: ['\\n   \\t', 'New line & Horizontal tab', 'Moves to next line / next tab stop'] },
+            { ar: ['\\a   \\b   \\r', 'Alarm, Backspace, Return', 'صوت تنبيه، مسح حرف للخلف، بداية السطر'], en: ['\\a   \\b   \\r', 'Alarm, Backspace, Return', 'Beep, move left 1 char, line start'] },
+            { ar: ['\\\\   \\\'   \\"', 'Backslash, Single/Double quote', 'طباعة العلامات الخاصة داخل النص'], en: ['\\\\   \\\'   \\"', 'Backslash, Single/Double quote', 'Prints literal \\, \', or " inside strings'] }
+          ]
+        }
+      },
+      {
+        titleAr: '5. أنواع البيانات الأساسية وأحجامها (Basic Data Types)',
+        titleEn: '5. Basic Data Types & Sizes',
+        bodyAr: 'يحدد نوع البيانات حجم ومساحة التخزين للمتغير في الذاكرة:',
+        bodyEn: 'Each data type specifies the memory size and format of stored values:',
+        table: {
+          headersAr: ['نوع البيانات', 'الحجم في الذاكرة', 'الاستخدام'],
           headersEn: ['Data Type', 'Size', 'Description'],
           rows: [
             { ar: ['boolean (bool)', '1 byte', 'يخزن قيمة true أو false'], en: ['boolean (bool)', '1 byte', 'Stores true or false values'] },
@@ -273,10 +285,10 @@ export const LECTURES = [
         }
       },
       {
-        titleAr: '5. العوامل الحسابية، التعيين، المقارنة، والمنطقية (Operators)',
-        titleEn: '5. Arithmetic, Assignment, Comparison & Logical Operators',
-        bodyAr: 'جميع العوامل الموجودة في جداول المحاضرة 2 مع جدول الحقيقة للعمليات المنطقية:',
-        bodyEn: 'All operator groups from Lecture 2 slides:',
+        titleAr: '6. العوامل الحسابية، التعيين، المقارنة، والمنطقية (Operators)',
+        titleEn: '6. Arithmetic, Assignment, Comparison & Logical Operators',
+        bodyAr: 'جميع العوامل الأساسية في C++ وأمثلة استخدامها:',
+        bodyEn: 'All core operator groups in C++:',
         table: {
           headersAr: ['الفئة (Category)', 'العوامل (Operators)', 'أمثلة'],
           headersEn: ['Category', 'Operators', 'Examples'],
@@ -289,10 +301,10 @@ export const LECTURES = [
         }
       },
       {
-        titleAr: '6. المتغيرات في الذاكرة وأنواع الأخطاء الأربعة',
-        titleEn: '6. Variables in Memory & The 4 Types of Errors',
-        bodyAr: 'المتغير (Variable) هو حجز مكان في الذاكرة لتخزين قيمة بنوع بيانات محدد (Name, Value, Type). وفي شرائح المحاضرة 2 توجد 4 أنواع للأخطاء البرمجية:',
-        bodyEn: 'A variable reserves a memory location (Name, Value, Type). Lecture 2 classifies program errors into 4 types:',
+        titleAr: '7. المتغيرات في الذاكرة وأنواع الأخطاء الأربعة',
+        titleEn: '7. Variables in Memory & The 4 Types of Errors',
+        bodyAr: 'المتغير (Variable) هو حجز مكان في الذاكرة لتخزين قيمة بنوع بيانات محدد (Name, Value, Type). وتوجد 4 أنواع للأخطاء البرمجية:',
+        bodyEn: 'A variable reserves a memory location (Name, Value, Type). Program errors fall into 4 types:',
         table: {
           headersAr: ['نوع الخطأ', 'متى يظهر ومعناه؟', 'أمثلة الامتحان'],
           headersEn: ['Error Type', 'Meaning & When It Occurs', 'Exam Examples'],
@@ -353,7 +365,7 @@ export const LECTURES = [
           { label: 'حذف default لا يسبب خطأ', textAr: 'سؤال امتحان مضمون: If we remove "default" from the code, does the code give error? الإجابة: No.', textEn: 'Exam Question: Removing "default" from switch does NOT cause an error (No).' },
           { label: 'فخ Fall-through بدون break', textAr: 'في كود Calculator بالامتحان، case \'*\': لا تحتوي على break; بعد أول cout، لذا تطبع ناتج multiply() ثم multiply(a,b,c) معاً!', textEn: 'Exam Trap: In Calculator, case \'*\' omits break after the first cout, so BOTH multiply() and multiply(a,b,c) execute!' }
         ],
-        code: `// مثال الدرجات بـ if / else if (المحاضرة 3):
+        code: `// Grading with if / else if
 if (marks > 80) grade = 'A';
 else if (marks > 60 && marks <= 80) grade = 'B';
 else if (marks >= 40 && marks <= 60) grade = 'C';
@@ -375,10 +387,10 @@ else cout << "Failed";`
             { ar: ['<<', 'Left Shift', 'يزيح البتات يساراً ويضيف 0 من اليمين', '5 << 1: 0101 -> 1010 (10)'], en: ['<<', 'Left Shift', 'Shifts bits left, pads 0 on right', '5 << 1: 0101 -> 1010 (10)'] }
           ]
         },
-        code: `// تطبيق مباشر على أسئلة الفاينل (a = 7, b = 2) و (a = 3, b = 2):
-// 7 = 0111,  2 = 0010  ==>  (7 & 2) = 0010 = 2   |   (7 | 2) = 0111 = 7
-// 3 = 0011,  2 = 0010  ==>  (3 & 2) = 0010 = 2   |   (3 | 2) = 0011 = 3
-// لو دخلنا space في op: يذهب إلى default ويطبع "Invalid operator ...."`
+        code: `// Exam Bitwise Examples:
+// 7 = 0111,  2 = 0010  ==>  (7 & 2) = 0010 (2)  |  (7 | 2) = 0111 (7)
+// 3 = 0011,  2 = 0010  ==>  (3 & 2) = 0010 (2)  |  (3 | 2) = 0011 (3)
+// If op = ' ' (space): hits default -> prints "Invalid operator ...."`
       }
     ],
     summaryAr: [
@@ -425,8 +437,8 @@ else cout << "Failed";`
           { label: 'break Statement', textAr: 'تخرج من الحلقة نهائياً بمجرد تحقق الشرط (jump out of loop).', textEn: 'Jumps completely out of the loop when condition is met.' },
           { label: 'continue Statement', textAr: 'تتخطى اللفة الحالية فقط (breaks one iteration) وتكمل اللفة التالية.', textEn: 'Skips only the current iteration and continues with the next.' }
         ],
-        code: `// تحويل for إلى while و do...while (من المحاضرة 4):
-for (int i = 1; i < 4; i++) { cout << i * i; } // يطبع: 1  4  9
+        code: `// Converting for loop to while and do...while:
+for (int i = 1; i < 4; i++) { cout << i * i; } // Output: 1 4 9
 
 int i = 0;
 while (i < 3) { i++; cout << i * i; } // Pre-test
@@ -444,14 +456,14 @@ do { j++; cout << j * j; } while (j < 3); // Post-test`
           { label: 'Size & Last Index', textAr: 'int n = sizeof(arr) / sizeof(arr[0]); وآخر index دائماً (n - 1).', textEn: 'int n = sizeof(arr) / sizeof(arr[0]); and last index is always (n - 1).' },
           { label: '2D Array (Matrix)', textAr: 'data_type name[rows][cols]; مثل int x[3][2]; (3 صفوف × عمودين = 6 عناصر).', textEn: 'data_type name[rows][cols]; e.g. int x[3][2]; (3 rows, 2 columns).' }
         ],
-        code: `// كود جمع عناصر مصفوفة (مماثل لسؤال الفاينل والسمر):
-int arr[] = {11, 23, 33, 54, 25}; // 5 عناصر: index من 0 إلى 4
+        code: `// Sum of array elements (Exam Pattern):
+int arr[] = {11, 23, 33, 54, 25}; // 5 elements: index 0..4
 int sum = 0;
 int n = sizeof(arr) / sizeof(arr[0]); // 5
 for (int i = 0; i < n; i++) {
     sum += arr[i]; // Summation statement
 }
-// العنصر الثالث arr[2] = 33 | العنصر الأخير arr[4] = 25 | index الأخير = 4`
+// 3rd element: arr[2] = 33 | Last element: arr[4] = 25 | Last index = 4`
       },
       {
         titleAr: '3. تبسيط المصفوفات وتفاصيل الامتحان (ليش بتلخبط الطلاب؟)',
@@ -544,11 +556,11 @@ for (int i = 0; i < n; i++) {
           { label: 'Function Overloading', textAr: 'نفس اسم الدالة لأكثر من دالة مع اختلاف عدد أو نوع الـ Parameters (مثل float multiply() و int multiply(int a, int b, int c)).', textEn: 'Same function name with different parameter counts/types (e.g. float multiply() & int multiply(int a, int b, int c)).' },
           { label: 'Recursion', textAr: 'دالة تستدعي نفسها داخل جسمها حتى شرط التوقف (مثل factorial(n) و calcPower(a, b)).', textEn: 'Technique of a function calling itself until a base condition (e.g. factorial(n), calcPower(a, b)).' }
         ],
-        code: `// تتبع factorial(4) من المحاضرة 6:
+        code: `// Tracing factorial(4) step by step:
 // factorial(4) -> 4 * factorial(3)
 // factorial(3) -> 3 * factorial(2)
 // factorial(2) -> 2 * factorial(1)
-// factorial(1) -> 1 (Base case)  ==> الناتج: 4 * 3 * 2 * 1 = 24`
+// factorial(1) -> 1 (Base case)  ==> Result: 4 * 3 * 2 * 1 = 24`
       },
       {
         titleAr: '2ب. تبسيط الـ Factorial و الـ Functions خطوة بخطوة',
