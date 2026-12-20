@@ -18,18 +18,19 @@ function CyberMotionScene({ mode, lang }) {
     return (
       <AbsoluteFill
         style={{
-          background: 'radial-gradient(circle at 20% 20%, #0f172a 0%, #050814 75%)',
+          background: 'radial-gradient(circle at 20% 20%, #0f172a 0%, #0b1120 75%)',
           fontFamily: 'Cairo, sans-serif',
           color: '#f8fafc',
-          padding: 36,
-          direction: isEn ? 'ltr' : 'rtl',
+          padding: '28px 36px',
+          direction: 'ltr',
+          boxSizing: 'border-box',
         }}
       >
-        <div style={{ transform: `scale(${headerScale})`, display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-          <span style={{ fontSize: 22, fontWeight: 800, color: '#22d3ee' }}>
-            {isEn ? '1. How Pointers Point to Arrays in Memory' : '1. كيف يعمل الـ Pointer مع الـ Array في الذاكرة'}
+        <div style={{ transform: `scale(${headerScale})`, display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 16 }}>
+          <span style={{ fontSize: 20, fontWeight: 800, color: '#38bdf8' }}>
+            {isEn ? '1. How Pointers Point to Arrays in Memory' : '1. المؤشرات والمصفوفات في الذاكرة'}
           </span>
-          <span style={{ fontFamily: 'JetBrains Mono', fontSize: 15, color: '#94a3b8' }}>int *ptr = arr;</span>
+          <span style={{ fontFamily: 'JetBrains Mono', fontSize: 14, color: '#94a3b8' }}>int *ptr = arr;</span>
         </div>
 
         <div style={{ display: 'flex', gap: 22, marginTop: 46, justifyContent: 'center', direction: 'ltr' }}>
@@ -100,18 +101,19 @@ function CyberMotionScene({ mode, lang }) {
     return (
       <AbsoluteFill
         style={{
-          background: 'radial-gradient(circle at 80% 20%, #1e1b4b 0%, #050814 75%)',
+          background: 'radial-gradient(circle at 80% 20%, #1e1b4b 0%, #0b1120 75%)',
           fontFamily: 'Cairo, sans-serif',
           color: '#f8fafc',
-          padding: 36,
-          direction: isEn ? 'ltr' : 'rtl',
+          padding: '28px 36px',
+          direction: 'ltr',
+          boxSizing: 'border-box',
         }}
       >
-        <div style={{ transform: `scale(${headerScale})`, display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-          <span style={{ fontSize: 22, fontWeight: 800, color: '#c084fc' }}>
-            {isEn ? '2. Recursion Trace: calcPower(3, 2)' : '2. تتبع الـ Recursion: دالة calcPower(3, 2)'}
+        <div style={{ transform: `scale(${headerScale})`, display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 16 }}>
+          <span style={{ fontSize: 20, fontWeight: 800, color: '#a5b4fc' }}>
+            {isEn ? '2. Recursion Trace: calcPower(3, 2)' : '2. تتبع الاستدعاء الذاتي: calcPower(3, 2)'}
           </span>
-          <span style={{ fontFamily: 'JetBrains Mono', fontSize: 15, color: '#94a3b8' }}>Call Stack</span>
+          <span style={{ fontFamily: 'JetBrains Mono', fontSize: 14, color: '#94a3b8' }}>Call Stack</span>
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: 14, marginTop: 34, direction: 'ltr' }}>
@@ -152,18 +154,19 @@ function CyberMotionScene({ mode, lang }) {
   return (
     <AbsoluteFill
       style={{
-        background: 'radial-gradient(circle at 50% 10%, #064e3b 0%, #050814 75%)',
+        background: 'radial-gradient(circle at 50% 10%, #064e3b 0%, #0b1120 75%)',
         fontFamily: 'Cairo, sans-serif',
         color: '#f8fafc',
-        padding: 36,
-        direction: isEn ? 'ltr' : 'rtl',
+        padding: '28px 36px',
+        direction: 'ltr',
+        boxSizing: 'border-box',
       }}
     >
-      <div style={{ transform: `scale(${headerScale})`, display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-        <span style={{ fontSize: 22, fontWeight: 800, color: '#34d399' }}>
-          {isEn ? '3. Bitwise (& and |) in the Exam: a = 7, b = 2' : '3. حسابات الـ Bitwise (& و |) في الامتحان: a = 7, b = 2'}
+      <div style={{ transform: `scale(${headerScale})`, display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 16 }}>
+        <span style={{ fontSize: 20, fontWeight: 800, color: '#34d399' }}>
+          {isEn ? '3. Bitwise (& and |): a = 7, b = 2' : '3. حسابات البتات (& و |): a = 7, b = 2'}
         </span>
-        <span style={{ fontFamily: 'JetBrains Mono', fontSize: 15, color: '#94a3b8' }}>Binary 4-bit</span>
+        <span style={{ fontFamily: 'JetBrains Mono', fontSize: 14, color: '#94a3b8' }}>Binary 4-bit</span>
       </div>
 
       <div style={{ marginTop: 40, display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 24, direction: 'ltr' }}>
