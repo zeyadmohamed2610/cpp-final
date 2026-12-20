@@ -4,7 +4,6 @@ import {
   BookOpen,
   Code2,
   Cpu,
-  FlaskConical,
   ShieldCheck,
   AlertTriangle,
   CheckCircle2,
@@ -16,7 +15,7 @@ import CyberScene3D from './components/CyberScene3D';
 import TiltGlassCard from './components/TiltGlassCard';
 import RemotionConceptPlayer from './components/RemotionConceptPlayer';
 import CodeDissector from './components/CodeDissector';
-import ExamLab from './components/ExamLab';
+import BidiText from './components/BidiText';
 import { LectureVisuals } from './components/LectureVisuals';
 import { LECTURES } from './data/curriculum';
 
@@ -53,9 +52,8 @@ export default function App() {
 
   const TABS = [
     { id: 'lectures', label: isEn ? 'Lectures' : 'المحاضرات', icon: BookOpen },
-    { id: 'dissector', label: isEn ? 'Code Dissector' : 'مفكك الكود', icon: Code2 },
-    { id: 'remotion', label: isEn ? '3D Motion' : 'استوديو 3D', icon: Cpu },
-    { id: 'exam', label: isEn ? 'Exam Lab' : 'مختبر الامتحان', icon: FlaskConical },
+    { id: 'dissector', label: isEn ? 'Code Dissector (42 pts)' : 'مفكك الكود (42 درجة)', icon: Code2 },
+    { id: 'remotion', label: isEn ? '3D Motion Studio' : 'استوديو 3D', icon: Cpu },
   ];
 
   const activeLecture = LECTURES.find((l) => l.id === activeLectureId) || LECTURES[0];
@@ -131,14 +129,24 @@ export default function App() {
           <div className="flex flex-col justify-between gap-4 md:flex-row md:items-center">
             <div className="max-w-2xl">
               <h1 className="text-xl font-black text-white sm:text-3xl">
-                {isEn
-                  ? 'C++ for Cyber Security — Complete Visual Guide'
-                  : 'منهج C++ للأمن السيبراني — شرح شامل بالرسومات'}
+                <BidiText
+                  isEn={isEn}
+                  text={
+                    isEn
+                      ? 'C++ for Cyber Security — Complete Visual Guide'
+                      : 'منهج C++ للأمن السيبراني — شرح شامل بالرسومات'
+                  }
+                />
               </h1>
               <p className="mt-1.5 text-xs leading-relaxed text-slate-300 sm:text-sm">
-                {isEn
-                  ? 'Full coverage of all 5 lectures, interactive diagrams, 42-point code dissector, and past-exam practice.'
-                  : 'تغطية كاملة لكل تفاصيل المحاضرات الخمس مع رسومات توضيحية، مفكك كود الامتحان، وتدريبات تفاعلية.'}
+                <BidiText
+                  isEn={isEn}
+                  text={
+                    isEn
+                      ? 'Full coverage of all 5 lectures, interactive diagrams, 42-point exam code dissector, and 3D memory motion.'
+                      : 'تغطية كاملة لكل تفاصيل المحاضرات الخمس مع صور ورسومات توضيحية، مفكك كود الامتحان، وعرض متحرك للذاكرة.'
+                  }
+                />
               </p>
             </div>
             <div className="flex flex-wrap gap-2">
@@ -149,10 +157,10 @@ export default function App() {
                 {isEn ? 'Code Dissector (42 pts)' : 'مفكك الكود (42 درجة)'}
               </button>
               <button
-                onClick={() => setActiveTab('exam')}
+                onClick={() => setActiveTab('remotion')}
                 className="cursor-pointer glass-chip rounded-xl px-4 py-2 text-xs font-bold text-slate-200 transition hover:bg-slate-800"
               >
-                {isEn ? 'Exam Lab' : 'مختبر الامتحان'}
+                {isEn ? '3D Motion Studio' : 'استوديو 3D'}
               </button>
             </div>
           </div>
@@ -194,7 +202,7 @@ export default function App() {
                         )}
                       </div>
                       <div className="mt-1 line-clamp-1 text-xs font-extrabold text-white">
-                        {isEn ? lec.titleEn : lec.titleAr}
+                        <BidiText isEn={isEn} text={isEn ? lec.titleEn : lec.titleAr} />
                       </div>
                     </button>
                   );
@@ -209,10 +217,10 @@ export default function App() {
                       LECTURE {activeLecture.number}
                     </span>
                     <h2 className="mt-1 text-xl font-black text-white sm:text-2xl">
-                      {isEn ? activeLecture.titleEn : activeLecture.titleAr}
+                      <BidiText isEn={isEn} text={isEn ? activeLecture.titleEn : activeLecture.titleAr} />
                     </h2>
                     <p className="mt-1 text-xs text-slate-300 sm:text-sm">
-                      {isEn ? activeLecture.subtitleEn : activeLecture.subtitleAr}
+                      <BidiText isEn={isEn} text={isEn ? activeLecture.subtitleEn : activeLecture.subtitleAr} />
                     </p>
                   </div>
                   <button
@@ -231,7 +239,7 @@ export default function App() {
                 </div>
               </div>
 
-              {/* Custom Generated Visual Images (when available) */}
+              {/* Custom Generated Visual Images */}
               {activeLecture.image && (
                 <div className={`grid gap-4 ${activeLecture.secondImage ? 'md:grid-cols-2' : ''}`}>
                   <div className="glass-panel overflow-hidden rounded-2xl p-3">
@@ -241,7 +249,7 @@ export default function App() {
                       className="w-full rounded-xl object-cover"
                     />
                     <p className="mt-2 text-center text-xs font-bold text-slate-300">
-                      {isEn ? activeLecture.imageCaptionEn : activeLecture.imageCaptionAr}
+                      <BidiText isEn={isEn} text={isEn ? activeLecture.imageCaptionEn : activeLecture.imageCaptionAr} />
                     </p>
                   </div>
                   {activeLecture.secondImage && (
@@ -252,25 +260,25 @@ export default function App() {
                         className="w-full rounded-xl object-cover"
                       />
                       <p className="mt-2 text-center text-xs font-bold text-slate-300">
-                        {isEn ? activeLecture.secondImageCaptionEn : activeLecture.secondImageCaptionAr}
+                        <BidiText isEn={isEn} text={isEn ? activeLecture.secondImageCaptionEn : activeLecture.secondImageCaptionAr} />
                       </p>
                     </div>
                   )}
                 </div>
               )}
 
-              {/* Interactive SVG Diagrams */}
+              {/* Lecture Visuals (Flowcharts, Bitwise, Arrays) */}
               <LectureVisuals lectureId={activeLecture.id} lang={lang} />
 
-              {/* Detailed Lecture Sections (Ordered Single-Column Cards for Clean Reading) */}
+              {/* Detailed Lecture Sections */}
               <div className="space-y-4">
                 {activeLecture.sections.map((sec) => (
                   <div key={sec.titleEn} className="glass-panel min-w-0 rounded-3xl p-4 sm:p-6">
                     <h3 className="text-base font-extrabold text-white sm:text-lg">
-                      {isEn ? sec.titleEn : sec.titleAr}
+                      <BidiText isEn={isEn} text={isEn ? sec.titleEn : sec.titleAr} />
                     </h3>
                     <p className="mt-1.5 text-xs leading-relaxed text-slate-300 sm:text-sm">
-                      {isEn ? sec.bodyEn : sec.bodyAr}
+                      <BidiText isEn={isEn} text={isEn ? sec.bodyEn : sec.bodyAr} />
                     </p>
 
                     {sec.bullets && (
@@ -284,7 +292,7 @@ export default function App() {
                               {b.label}
                             </div>
                             <p className="text-xs leading-relaxed text-slate-200">
-                              {isEn ? b.textEn : b.textAr}
+                              <BidiText isEn={isEn} text={isEn ? b.textEn : b.textAr} />
                             </p>
                           </div>
                         ))}
@@ -298,7 +306,7 @@ export default function App() {
                             <tr>
                               {(isEn ? sec.table.headersEn : sec.table.headersAr).map((h) => (
                                 <th key={h} className="p-2.5 font-bold">
-                                  {h}
+                                  <BidiText isEn={isEn} text={h} />
                                 </th>
                               ))}
                             </tr>
@@ -308,7 +316,7 @@ export default function App() {
                               <tr key={idx} className="bg-slate-900/50">
                                 {(isEn ? row.en : row.ar).map((cell, cIdx) => (
                                   <td key={cIdx} className="p-2.5 text-slate-200">
-                                    {cell}
+                                    <BidiText isEn={isEn} text={cell} />
                                   </td>
                                 ))}
                               </tr>
@@ -330,7 +338,12 @@ export default function App() {
                     {(sec.examTrapAr || sec.examTrapEn) && (
                       <div className="mt-3.5 flex items-start gap-2 rounded-xl border border-amber-400/30 bg-amber-500/10 p-3 text-xs leading-relaxed text-amber-100">
                         <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-300" />
-                        <span>{isEn ? sec.examTrapEn : sec.examTrapAr}</span>
+                        <span>
+                          <strong className="text-amber-300">
+                            {isEn ? 'Crocodile Exam Trick 🐊: ' : 'تريكاية تمساحية 🐊: '}
+                          </strong>
+                          <BidiText isEn={isEn} text={isEn ? sec.examTrapEn : sec.examTrapAr} />
+                        </span>
                       </div>
                     )}
                   </div>
@@ -347,7 +360,9 @@ export default function App() {
                   {(isEn ? activeLecture.summaryEn : activeLecture.summaryAr).map((point) => (
                     <li key={point} className="flex items-start gap-2">
                       <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400" />
-                      <span>{point}</span>
+                      <span>
+                        <BidiText isEn={isEn} text={point} />
+                      </span>
                     </li>
                   ))}
                 </ul>
@@ -370,12 +385,14 @@ export default function App() {
                             isEn ? 'text-left' : 'text-right'
                           }`}
                         >
-                          <span>{isEn ? qc.qEn : qc.qAr}</span>
+                          <span>
+                            <BidiText isEn={isEn} text={isEn ? qc.qEn : qc.qAr} />
+                          </span>
                           <ChevronDown className={`h-4 w-4 shrink-0 transition ${isOpen ? 'rotate-180 text-sky-300' : ''}`} />
                         </button>
                         {isOpen && (
                           <p className="mt-2 border-t border-slate-800 pt-2 text-xs text-emerald-300">
-                            {isEn ? qc.aEn : qc.aAr}
+                            <BidiText isEn={isEn} text={isEn ? qc.aEn : qc.aAr} />
                           </p>
                         )}
                       </div>
@@ -407,18 +424,6 @@ export default function App() {
               transition={{ duration: 0.2 }}
             >
               <RemotionConceptPlayer lang={lang} />
-            </motion.div>
-          )}
-
-          {activeTab === 'exam' && (
-            <motion.div
-              key="exam"
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -10 }}
-              transition={{ duration: 0.2 }}
-            >
-              <ExamLab lang={lang} />
             </motion.div>
           )}
         </AnimatePresence>

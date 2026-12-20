@@ -131,6 +131,39 @@ export const LECTURES = [
 //    11.Start -> 1.Input number -> 2.i=2 -> 3.If i<number?
 //    (No -> 10.Display "prime number" -> 12.Stop)
 //    (Yes -> 4.If number%i==0? -> Yes: 8."not a prime" -> 12.Stop | No: 5.i=i+1 -> Loop to 3)`
+      },
+      {
+        titleAr: '7. إزاي ترسم Flowchart أو تكتب Algorithm لأي حاجة في المنهج؟ (تريكات التمثيل)',
+        titleEn: '7. How to Convert ANY C++ Construct into a Flowchart & Algorithm',
+        bodyAr: 'عشان تمثل أي برنامج في الامتحان بـ Flowchart أو Algorithm من غير ما تتلخبط، اتبع القواعد الثابتة دي:',
+        bodyEn: 'Follow these exact mapping rules to turn any C++ construct into a Flowchart or Algorithm:',
+        bullets: [
+          {
+            label: 'if / else (Decision)',
+            textAr: 'تتحول لـ Diamond جواه الشرط، يخرج منه سهمين: سهم Yes/True ينفذ مستطيل أو متوازي أضلاع، وسهم No/False ينفذ فرع الـ else، وبعدين الاتنين يتجمعوا في خط واحد رايح لـ Stop.',
+            textEn: 'Drawn as a Diamond with the condition, branching into Yes/True and No/False paths that merge back before Stop.'
+          },
+          {
+            label: 'switch (Multi-Decision)',
+            textAr: 'كل case عبارة عن Diamond ورا التاني (أو Diamond طالع منه فروع لكل قيمة) وفي الآخر فرع default.',
+            textEn: 'Represented as chained Diamonds checking each case value in order, ending with a default branch.'
+          },
+          {
+            label: 'for / while (Pre-test Loop)',
+            textAr: 'تبدأ بمستطيل فيه قيمة العداد المبدئية (مثلاً i = 1)، بعده Diamond فيه الشرط (i < 4)، سهم Yes يدخل جوا الجسم ومستطيل الزيادة (i++) ثم يرجع بسهم لفوق للـ Diamond، وسهم No يطلع برا اللوب.',
+            textEn: 'Start with a Rectangle for initialization (i = 1) -> Diamond for condition (i < 4) -> Yes runs body & increment (i++) and loops back above the Diamond; No exits.'
+          },
+          {
+            label: 'do...while (Post-test Loop)',
+            textAr: 'العكس تماماً: جسم اللوب (Rectangle) ييجي الأول فوق، وبعده تحت ييجي الـ Diamond بتاع الشرط. لو True يرجع لفوق، ولو False يخرج.',
+            textEn: 'Body Rectangle comes FIRST, followed by the condition Diamond at the bottom; loops back up on True, exits on False.'
+          },
+          {
+            label: 'Algorithm Rules',
+            textAr: 'اكتب خطوات مرقمة: Step 1: Start -> Step 2: Read inputs -> Step 3: If condition then ... (or Repeat while ...) -> Step 4: Print output -> Step 5: Stop.',
+            textEn: 'Write numbered steps: Step 1: Start -> Step 2: Read inputs -> Step 3: If/Repeat logic -> Step 4: Print output -> Step 5: Stop.'
+          }
+        ]
       }
     ],
     summaryAr: [
@@ -379,6 +412,34 @@ for (int i = 0; i < n; i++) {
     sum += arr[i]; // Summation statement
 }
 // العنصر الثالث arr[2] = 33 | العنصر الأخير arr[4] = 25 | index الأخير = 4`
+      },
+      {
+        titleAr: '3. تبسيط المصفوفات وتفاصيل الامتحان (ليش بتلخبط الطلاب؟)',
+        titleEn: '3. Array Deep Dive: Avoiding Common Exam Mistakes',
+        bodyAr: 'أكتر 4 نقاط بتوقع الطلاب في سؤال الـ Array:',
+        bodyEn: 'The 4 most common Array details tested in the exam:',
+        table: {
+          headersAr: ['السؤال المتوقع', 'الطريقة الصح للإجابة', 'مثال'],
+          headersEn: ['Exam Question', 'How to Solve It', 'Example'],
+          rows: [
+            {
+              ar: ['Index of last element', 'العد يبدأ من 0 دائماً، فآخر index = عدد العناصر - 1', '5 عناصر ← آخر index هو 4'],
+              en: ['Index of last element', '0-based indexing: last index = total elements - 1', '5 elements -> last index is 4']
+            },
+            {
+              ar: ['Value of 3rd element', 'الأول [0]، التاني [1]، التالت [2]', 'arr[2] = 33 (مش arr[3]!)'],
+              en: ['Value of 3rd element', '1st is [0], 2nd is [1], 3rd is [2]', 'arr[2] = 33 (not arr[3]!)']
+            },
+            {
+              ar: ['Change initialization', 'اكتب نفس سطر المصفوفة بس غيّر الأرقام اللي جوا { }', 'int arr[] = {1, 2, 3, 4, 5};'],
+              en: ['Change initialization', 'Keep the declaration, replace values inside { }', 'int arr[] = {1, 2, 3, 4, 5};']
+            },
+            {
+              ar: ['2D Array Nested Loop', 'اللوب الخارجي i للصفوف، والداخلي j للأعمدة', 'int m[3][2] ← 3 صفوف × عمودين = 6 لفات'],
+              en: ['2D Array Nested Loop', 'Outer loop i = rows, inner loop j = columns', 'int m[3][2] -> 3 × 2 = 6 iterations']
+            }
+          ]
+        }
       }
     ],
     summaryAr: [
@@ -448,6 +509,24 @@ for (int i = 0; i < n; i++) {
 // factorial(3) -> 3 * factorial(2)
 // factorial(2) -> 2 * factorial(1)
 // factorial(1) -> 1 (Base case)  ==> الناتج: 4 * 3 * 2 * 1 = 24`
+      },
+      {
+        titleAr: '2ب. تبسيط الـ Factorial و الـ Functions خطوة بخطوة',
+        titleEn: '2b. Factorial & Functions Step-by-Step Trace Table',
+        bodyAr: 'عشان متتلخبطش في تتبع أي دالة Recursion زي factorial(n) أو calcPower(a, b)، اعمل جدول تتبع صغير زي ده:',
+        bodyEn: 'Use a quick trace table to solve any Factorial or Recursion question without confusion:',
+        table: {
+          headersAr: ['النداء (Call)', 'الشرط (n > 1)', 'بيرجع إيه؟', 'القيمة النهائية بعد الرجوع'],
+          headersEn: ['Call', 'Condition (n > 1)', 'Returns', 'Unwound Value'],
+          rows: [
+            { ar: ['factorial(4)', '4 > 1 (True)', '4 * factorial(3)', '4 * 6 = 24'], en: ['factorial(4)', '4 > 1 (True)', '4 * factorial(3)', '4 * 6 = 24'] },
+            { ar: ['factorial(3)', '3 > 1 (True)', '3 * factorial(2)', '3 * 2 = 6'], en: ['factorial(3)', '3 > 1 (True)', '3 * factorial(2)', '3 * 2 = 6'] },
+            { ar: ['factorial(2)', '2 > 1 (True)', '2 * factorial(1)', '2 * 1 = 2'], en: ['factorial(2)', '2 > 1 (True)', '2 * factorial(1)', '2 * 1 = 2'] },
+            { ar: ['factorial(1)', '1 > 1 (False - Base Case)', '1', '1'], en: ['factorial(1)', '1 > 1 (False - Base)', '1', '1'] }
+          ]
+        },
+        examTrapAr: 'تريكاية تمساحية 🐊: فرق بين 3 كلمات في الدوال: Declaration (سطر العنوان زي int multiply(int a, int b))، Body (الكود جوا { })، و Calling (استدعاء الدالة من main زي calc.multiply(a, b)).',
+        examTrapEn: 'Crocodile Exam Trick 🐊: Distinguish Declaration (header signature), Body (code inside { }), and Calling (invoking from main like calc.multiply()).'
       },
       {
         titleAr: '3. المؤشرات (Pointers) ومؤشرات الدوال',
