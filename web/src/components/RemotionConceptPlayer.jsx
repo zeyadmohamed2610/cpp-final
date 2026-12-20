@@ -233,7 +233,7 @@ export default function RemotionConceptPlayer({ lang = 'ar' }) {
         </div>
       </div>
 
-      <div className="overflow-hidden rounded-2xl border border-white/15 bg-slate-950 shadow-2xl">
+      <div dir="ltr" className="overflow-hidden rounded-2xl border border-white/15 bg-slate-950 shadow-2xl">
         <Player
           key={`${mode}-${lang}`}
           component={CyberMotionScene}

@@ -126,7 +126,7 @@ export default function App() {
         </div>
       </header>
 
-      <main className="relative z-10 mx-auto max-w-6xl px-3 pb-20 pt-5 sm:px-5 sm:pt-7">
+      <main className="relative z-10 mx-auto max-w-6xl overflow-x-hidden px-3 pb-20 pt-5 sm:px-5 sm:pt-7">
         {/* Compact Calm Hero Banner */}
         <TiltGlassCard className="mb-6 p-5 sm:p-7" glowColor="rgba(56, 189, 248, 0.14)">
           <div className="flex flex-col justify-between gap-4 md:flex-row md:items-center">
@@ -242,7 +242,7 @@ export default function App() {
               {/* Concise Structured Sections */}
               <div className="grid gap-5 lg:grid-cols-2">
                 {activeLecture.sections.map((sec) => (
-                  <div key={sec.titleEn} className="glass-panel flex flex-col justify-between rounded-3xl p-5">
+                  <div key={sec.titleEn} className="glass-panel min-w-0 flex flex-col justify-between rounded-3xl p-4 sm:p-5">
                     <div>
                       <h3 className="text-base font-extrabold text-white sm:text-lg">
                         {isEn ? sec.titleEn : sec.titleAr}

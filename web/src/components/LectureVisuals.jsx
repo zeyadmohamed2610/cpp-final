@@ -9,7 +9,7 @@ export function LectureVisuals({ lectureId, lang = 'ar' }) {
           <div className="mb-3 text-xs font-bold text-sky-300">
             {isEn ? 'Computer Architecture (4 Units)' : 'مخطط مكونات الكمبيوتر (4 وحدات)'}
           </div>
-          <svg viewBox="0 0 420 220" className="w-full h-auto" dir="ltr">
+          <svg viewBox="0 0 420 220" className="w-full h-auto" direction="ltr" style={{ direction: 'ltr' }}>
             <defs>
               <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
                 <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
@@ -50,7 +50,7 @@ export function LectureVisuals({ lectureId, lang = 'ar' }) {
           <div className="mb-3 text-xs font-bold text-amber-300">
             {isEn ? 'Exam Flowchart: Prime Number (Nodes 1–12)' : 'خريطة امتحان الفاينل والسمر: Prime Number'}
           </div>
-          <svg viewBox="0 0 420 220" className="w-full h-auto" dir="ltr">
+          <svg viewBox="0 0 420 220" className="w-full h-auto" direction="ltr" style={{ direction: 'ltr' }}>
             {/* Start */}
             <ellipse cx="140" cy="20" rx="40" ry="13" fill="#0f172a" stroke="#34d399" strokeWidth="1.5" />
             <text x="140" y="24" textAnchor="middle" fill="#6ee7b7" fontSize="10" fontWeight="700">11. Start</text>
@@ -107,7 +107,7 @@ export function LectureVisuals({ lectureId, lang = 'ar' }) {
         <div className="mb-3 text-xs font-bold text-emerald-300">
           {isEn ? 'How C++ Compiles: Portable (.cpp) vs Platform Dependent (.exe)' : 'كيف يشتغل الـ Compiler: الفرق بين Portable و Platform Dependent'}
         </div>
-        <svg viewBox="0 0 680 125" className="w-full h-auto" dir="ltr">
+        <svg viewBox="0 0 680 125" className="w-full h-auto" direction="ltr" style={{ direction: 'ltr' }}>
           <rect x="14" y="25" width="170" height="72" rx="12" fill="#0f172a" stroke="#34d399" strokeWidth="1.5" />
           <text x="99" y="54" textAnchor="middle" fill="#6ee7b7" fontSize="13" fontWeight="700">main.cpp</text>
           <text x="99" y="74" textAnchor="middle" fill="#cbd5e1" fontSize="10">Portable (Works on any OS)</text>
@@ -228,7 +228,7 @@ export function LectureVisuals({ lectureId, lang = 'ar' }) {
         <div className="mb-3 text-xs font-bold text-sky-300">
           {isEn ? 'Class (Blueprint) vs Objects (Instances)' : 'الفرق بين Class (المخطط) و Object (النسخة)'}
         </div>
-        <svg viewBox="0 0 400 135" className="w-full h-auto" dir="ltr">
+        <svg viewBox="0 0 400 135" className="w-full h-auto" direction="ltr" style={{ direction: 'ltr' }}>
           <rect x="14" y="20" width="145" height="92" rx="12" fill="#0f172a" stroke="#818cf8" strokeWidth="1.5" strokeDasharray="5 3" />
           <text x="86" y="45" textAnchor="middle" fill="#c7d2fe" fontSize="11" fontWeight="700">class Calculator</text>
           <text x="86" y="65" textAnchor="middle" fill="#94a3b8" fontSize="9.5">Blueprint (0 bytes)</text>
@@ -251,7 +251,7 @@ export function LectureVisuals({ lectureId, lang = 'ar' }) {
         <div className="mb-3 text-xs font-bold text-emerald-300">
           {isEn ? 'Pointer Reference (&) & Dereference (*)' : 'البوينتر: العنوان (&) والقيمة (*)'}
         </div>
-        <svg viewBox="0 0 400 135" className="w-full h-auto" dir="ltr">
+        <svg viewBox="0 0 400 135" className="w-full h-auto" direction="ltr" style={{ direction: 'ltr' }}>
           <rect x="16" y="30" width="135" height="72" rx="12" fill="#0f172a" stroke="#c084fc" strokeWidth="1.5" />
           <text x="83" y="54" textAnchor="middle" fill="#e9d5ff" fontSize="11" fontWeight="700">int *ptr</text>
           <text x="83" y="74" textAnchor="middle" fill="#38bdf8" fontSize="11">0x7ff0</text>
