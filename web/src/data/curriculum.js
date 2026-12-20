@@ -4,360 +4,407 @@ export const LECTURES = [
     number: '00',
     titleAr: 'أساسيات الكمبيوتر والـ Problem Solving والـ Flowchart',
     titleEn: 'Computer Fundamentals, Problem Solving & Flowcharts',
-    subtitleAr: 'من الصفر: الكمبيوتر بيفكر إزاي؟ وإزاي تحل أي مسألة قبل ما تكتب سطر كود',
-    subtitleEn: 'From scratch: How computers process data, problem-solving models, and reading flowcharts.',
-    color: 'cyan',
-    estimatedMinutes: 20,
-    tldrAr: 'المحاضرة دي هي أساس السؤال الأول والتالت في الفاينل: Hardware/Software، لغات البرمجة، جداول Decision Matrix و Cost-Benefit، وخريطة Prime Number.',
-    tldrEn: 'This lecture covers Question 1 & Question 3 in the final: Hardware/Software, programming paradigms, Decision Matrix & Cost-Benefit tables, and the Prime Number flowchart.',
+    subtitleAr: 'من الصفر: مكونات الكمبيوتر، لغات البرمجة، الـ Problem Solving، الخوارزميات، ورموز الـ Flowchart',
+    subtitleEn: 'Computer architecture, programming paradigms, problem-solving models, algorithms, and flowcharts.',
+    estimatedMinutes: 25,
+    image: 'images/arch_diagram.jpg',
+    imageCaptionAr: 'مخطط تدفق البيانات بين وحدات الكمبيوتر الأربع',
+    imageCaptionEn: 'Data flow across the 4 core computer units',
     sections: [
       {
-        titleAr: '1. مكونات الكمبيوتر الـ 4',
-        titleEn: '1. The 4 Main Units of a Computer',
-        bodyAr: 'الكمبيوتر جهاز إلكتروني بيستقبل بيانات (Input)، يعالجها ويخزنها، ويطلع نتيجة (Output). أي كمبيوتر بيتكون من 4 وحدات:',
-        bodyEn: 'A computer is an electronic device that stores, retrieves, and processes data. Every computer consists of 4 main units:',
+        titleAr: '1. يعني إيه Computer ومكوناته الـ 4؟',
+        titleEn: '1. What is a Computer & Its 4 Core Units?',
+        bodyAr: 'الكمبيوتر جهاز إلكتروني يخزن البيانات ويسترجعها ويعالجها عبر تعليمات مبرمجة (Hardware + Software). كل كمبيوتر يتكون من 4 وحدات:',
+        bodyEn: 'An electronic device that stores, retrieves, and processes data via instructions, composed of hardware and software across 4 core units:',
         bullets: [
           {
             label: 'Input Unit',
-            textAr: 'بتاخد البيانات من اليوزر (Keyboard, Mouse, Scanner, Mic) وتحولها لـ Binary (0 و 1).',
-            textEn: 'Receives data from the user (Keyboard, Mouse, Scanner, Mic) and converts it into binary code (0s and 1s).'
+            textAr: 'تستقبل البيانات من المستخدم (Keyboard, Mouse, Microphone, Scanner, Barcode Reader, Light Pen, Joystick) وتحولها إلى Binary Code (0 و 1).',
+            textEn: 'Gets data from user devices (keyboard, mouse, mic, scanner, barcode reader, light pen, joystick) and converts it into binary code.'
           },
           {
             label: 'Output Unit',
-            textAr: 'بتحول ناتج الـ Binary لصورة يفهمها الإنسان (Screen, Printer, Speakers).',
-            textEn: 'Converts binary processing results into human-understandable form (Screen, Printer, Speakers).'
+            textAr: 'تحول نتائج المعالجة من Binary إلى شكل يفهمه البشر (Screen, Printer, Speakers, Control other devices).',
+            textEn: 'Converts binary processing results into human-readable output (screen, printer, speakers, controlling devices).'
           },
           {
             label: 'Memory Unit',
-            textAr: 'نوعين: Primary Memory زي RAM (سريعة بس بتتمسح بفصل الكهربا - Volatile) و ROM، و Secondary Memory (تخزين دائم ورخيص زي الهارد).',
-            textEn: 'Two types: Primary Memory like RAM (fast, low capacity, volatile) and ROM; Secondary Memory for permanent, cheap, high-capacity storage.'
+            textAr: 'تنقسم قسمين: Primary Memory (داخلية وسريعة وسعة قليلة: RAM متطايرة Volatile تفقد بياناتها بانقطاع الكهرباء، و ROM) و Secondary Memory (خارجية دائمة ورخيصة وبسعة كبيرة).',
+            textEn: 'Divided into Primary Memory (internal, rapid access, low capacity: volatile RAM & ROM) and Secondary Memory (external, permanent, cheap, high capacity).'
           },
           {
             label: 'CPU (Processor)',
-            textAr: 'جزئين: ALU (عمليات حسابية ومنطقية وده الـ Brain) و Control Unit (بينظم ويشرف على التنفيذ).',
-            textEn: 'Two subparts: ALU (Arithmetic & Logic Unit — the "brain" for math & comparisons) and Control Unit (supervises and coordinates execution).'
+            textAr: 'ينفذ كل العمليات الحسابية والمنطقية، ويتكون من: ALU (Arithmetic & Logical Unit: الحسابات + - * / والمقارنات > < ويسمى Brain of the computer) و Control Unit (ينظم ويشرف على تنفيذ المهام وينسق بين المكونات).',
+            textEn: 'Performs all processing via two subparts: ALU (math & logical comparisons, the "brain" of the computer) and Control Unit (organizes, supervises, and coordinates).'
           }
         ],
-        examTrapAr: 'في الـ MCQ: الجزء المسؤول عن الحسابات والقرارات المنطقية هو ALU، والذاكرة المتطايرة Volatile هي RAM.',
-        examTrapEn: 'MCQ Tip: The ALU handles math/logic decisions, and RAM is volatile primary memory.'
+        examTrapAr: 'في الـ MCQ: الذاكرة المتطايرة (Volatile) هي RAM، و"مخ الكمبيوتر" المسؤول عن الحسابات والقرارات المنطقية هو ALU.',
+        examTrapEn: 'Exam Key: RAM is volatile primary memory; the ALU is the "brain" handling math & logical decisions.'
       },
       {
-        titleAr: '2. تصنيفات الكمبيوتر التلاتة',
-        titleEn: '2. Computer Classifications',
-        bodyAr: 'أنواع الكمبيوتر بتتقسم حسب 3 معايير:',
-        bodyEn: 'Computers are classified based on three criteria:',
+        titleAr: '2. Hardware vs Software وأنواع الـ System Software',
+        titleEn: '2. Hardware vs Software & System Software Types',
+        bodyAr: 'الـ Hardware هو الأجزاء المادية الملموسة (Tangible)، أما الـ Software فهو الأجزاء غير الملموسة (Intangible) أي البرامج والتعليمات:',
+        bodyEn: 'Hardware includes all tangible parts; Software includes intangible programs and instructions:',
+        bullets: [
+          { label: 'Operating System', textAr: 'يدير التفاعل بين المستخدم والهاردوير (Windows, Linux).', textEn: 'Manages user-hardware interaction and controls system parts (Windows, Linux).' },
+          { label: 'Language Processors', textAr: 'تحوّل كود المبرمج (Source Code) إلى لغة الآلة (Machine Code).', textEn: 'Converts user source code into machine code.' },
+          { label: 'System Utilities', textAr: 'تحافظ على أمان وكفاءة الجهاز (Antivirus, File Management Tools).', textEn: 'Maintains smooth operation and system safety (Antivirus, File Management).' },
+          { label: 'Device Drivers', textAr: 'تعليمات تشغيل قطع الهاردوير.', textEn: 'Instructions required to run hardware devices.' },
+          { label: 'Application Software', textAr: 'تؤدي مهمة محددة للمستخدم (MS-Excel, PowerPoint, Chrome).', textEn: 'Performs a specific user task (MS-Excel, PowerPoint, Google Chrome).' }
+        ]
+      },
+      {
+        titleAr: '3. تطبيقات الكمبيوتر وتصنيفاته التلاتة',
+        titleEn: '3. Computer Applications & 3 Classifications',
+        bodyAr: 'يُستخدم الكمبيوتر لحل المشكلات المعقدة بسرعة في: المنزل (Games, Tele-working, Banking)، التعليم (CBT, MOOCs, Blended/Adaptive/Synchronous/Asynchronous e-learning)، المكاتب (CAD, Stock Control, Payroll)، والحياة اليومية. ويُصنف حسب 3 معايير:',
+        bodyEn: 'Used in Home, Education (CBT, MOOCs, Blended/Adaptive/Synchronous/Asynchronous e-learning), Office (CAD, Stock Control, Payroll), and Daily Life. Classified by 3 criteria:',
         table: {
-          headersAr: ['التصنيف حسب', 'الأنواع', 'أهم نقطة في الامتحان'],
-          headersEn: ['Classified By', 'Types', 'Key Exam Point'],
+          headersAr: ['التصنيف حسب', 'الأنواع', 'التفاصيل المهمة للامتحان'],
+          headersEn: ['Classified By', 'Types', 'Key Exam Details'],
           rows: [
             {
-              ar: ['الحجم (Size)', 'Supercomputer / Mainframe / Minicomputer / PC', 'Supercomputer يُقاس بالـ MIPS؛ Mainframe يدعم +100 مستخدم معاً'],
-              en: ['Size', 'Supercomputer / Mainframe / Minicomputer / PC', 'Supercomputer measured in MIPS; Mainframe handles 100+ users simultaneously']
+              ar: ['الحجم (Size)', 'Supercomputers / Mainframe / Minicomputers / PCs (Microcomputers)', 'Supercomputer يُقاس بعشرات الملايين من التعليمات في الثانية (MIPS)؛ Mainframe يخدم أكثر من 100 مستخدم معاً؛ Minicomputer به أكثر من CPU.'],
+              en: ['Size', 'Supercomputers / Mainframe / Minicomputers / PCs (Microcomputers)', 'Supercomputers measured in tens of millions of MIPS; Mainframes handle 100+ concurrent users; Minicomputers connect >1 CPU.']
             },
             {
-              ar: ['نوع البيانات (Data Type)', 'Analog / Digital / Hybrid', 'Analog (بيانات متصلة)؛ Digital (0 و 1)؛ Hybrid (يجمع الاتنين)'],
-              en: ['Data Type', 'Analog / Digital / Hybrid', 'Analog (continuous physical signals); Digital (0 & 1); Hybrid (combines both)']
+              ar: ['نوع البيانات (Data Type)', 'Analog / Digital / Hybrid', 'Analog يعالج بيانات متصلة (فولت، تيار، حرارة)؛ Digital يعالج 0 و 1؛ Hybrid يجمع سرعة Analog ودقة وذاكرة Digital.'],
+              en: ['Data Type', 'Analog / Digital / Hybrid', 'Analog processes continuous physical data; Digital processes discrete 0s and 1s; Hybrid combines analog speed with digital accuracy/memory.']
             },
             {
-              ar: ['عدد المستخدمين (Users)', 'Single-user / Multi-user / Network', 'Network: أجهزة مستقلة متصلة ببعض'],
-              en: ['No. of Users', 'Single-user / Multi-user / Network', 'Network: interconnected autonomous computers']
+              ar: ['عدد المستخدمين (Users)', 'Single-user / Multi-user / Network', 'Network عبارة عن أجهزة مستقلة مترابطة يتشاركها عدة مستخدمين.'],
+              en: ['No. of Users', 'Single-user / Multi-user / Network', 'Network: interconnected autonomous computers shared by multiple users.']
             }
           ]
         }
       },
       {
-        titleAr: '3. لغات البرمجة: Low-Level vs High-Level',
-        titleEn: '3. Programming Languages: Low-Level vs High-Level',
-        bodyAr: 'لغة البرمجة هي الوسيط (Mediator) بين الإنسان والكمبيوتر (Man and computer):',
-        bodyEn: 'A programming language is a mediator between Man and computer:',
-        bullets: [
-          {
-            label: 'Machine Language (Low-Level)',
-            textAr: 'أصفار ووحايد فقط (0101000101). يفهمها الكمبيوتر مباشرة.',
-            textEn: 'Uses only binary numbers (0s and 1s). Directly understood by hardware.'
-          },
-          {
-            label: 'Assembly Language (Low-Level)',
-            textAr: 'تستخدم رموز اختصارية اسمها Mnemonics مثل LOAD, CLR, MOV, PUSH.',
-            textEn: 'Uses symbolic mnemonics such as LOAD, CLR, MOV, and PUSH.'
-          },
-          {
-            label: 'High-Level Language',
-            textAr: 'كلمات إنجليزي واضحة، وتنقسم إلى: Structured/Modular (دوال منفصلة مثل C, Pascal) و OOP (كائنات فيها بيانات وسلوك مثل C++, Java, Python, PHP).',
-            textEn: 'Uses English-like words. Divided into Structured/Modular (functions, e.g. C, Pascal) and OOP (objects with data & behavior, e.g. C++, Java, Python, PHP).'
-          }
-        ],
-        examTrapAr: 'سؤال متكرر: "LOAD is command for?" الإجابة: Assembly level language. و "Divides program into functions/modules?" الإجابة: Modular programming.',
-        examTrapEn: 'Exam FAQ: "LOAD is command for?" -> Assembly level language. "Divides program into functions/modules?" -> Modular programming.'
+        titleAr: '4. لغات البرمجة ومقارنة Structured vs OOP',
+        titleEn: '4. Programming Languages: Low-Level vs High-Level (Structured vs OOP)',
+        bodyAr: 'لغة البرمجة هي الوسيط (Mediator) بين الإنسان والكمبيوتر (Man and computer). تنقسم إلى Low-Level (Machine بـ 0 و 1، و Assembly برموز Mnemonics مثل LOAD, CLR, MOV, PUSH) و High-Level (كلمات إنجليزية تنقسم إلى Structured/Modular و OOP):',
+        bodyEn: 'A programming language is a mediator between Man and computer: Low-Level (Machine: 0s/1s; Assembly: mnemonics like LOAD, CLR, MOV, PUSH) and High-Level (English words: Structured/Modular vs OOP):',
+        table: {
+          headersAr: ['وجه المقارنة', 'Structured (Modular) Programming', 'Object-Oriented Programming (OOP)'],
+          headersEn: ['Feature', 'Structured (Modular) Programming', 'Object-Oriented Programming (OOP)'],
+          rows: [
+            { ar: ['المفهوم الأساسي', 'يقسم البرنامج إلى Functions / Modules؛ البيانات منفصلة عن السلوك', 'يعتمد على Object يحتوي البيانات والسلوك (Data + Behavior) من Class'], en: ['Core Concept', 'Divides program into functions/modules; data separated from behavior', 'Based on objects encapsulating data & behavior; Class is blueprint'] },
+            { ar: ['التعديل وإعادة الاستخدام', 'صعب التعديل وصعب إعادة الاستخدام', 'سهل التعديل وسهل إعادة الاستخدام'], en: ['Modify & Reuse', 'Difficult to modify and reuse code', 'Easier to modify and reuse code'] },
+            { ar: ['الأمان و Access Specifiers', 'لا يوجد Access Specifiers — البيانات غير مؤمّنة', 'يوجد public, private, protected — البيانات مؤمّنة (Secure)'], en: ['Security & Access', 'No access specifiers — data is not secured', 'Has public, private, protected — data is secure'] },
+            { ar: ['أمثلة اللغات', 'BASIC, FORTRAN, COBOL, ALGOL, Pascal, C', 'C++, Java, Python, C#, JavaScript, PHP, Ruby, Dart, Swift'], en: ['Examples', 'BASIC, FORTRAN, COBOL, ALGOL, Pascal, C', 'C++, Java, Python, C#, JavaScript, PHP, Ruby, Dart, Swift'] }
+          ]
+        },
+        examTrapAr: 'أسئلة امتحان متكررة بالنص: "LOAD is command for?" ← Assembly. "PHP is?" ← OOP. "Divides program into functions/modules?" ← Modular programming.',
+        examTrapEn: 'Exam FAQ: "LOAD is command for?" -> Assembly. "PHP is?" -> OOP. "Divides program into functions?" -> Modular programming.'
       },
       {
-        titleAr: '4. الـ Problem Solving وجداول الاختيار (سؤال 1)',
-        titleEn: '4. Problem Solving & Evaluation Tables (Question 1)',
-        bodyAr: 'خطوات حل المشكلة 6: Define → RCA → Alternatives → Select → Implement → Evaluate.',
-        bodyEn: 'The 6-step model: Define → Determine Root Cause (RCA) → Develop Alternatives → Select → Implement → Evaluate.',
+        titleAr: '5. الـ Problem Solving وجداول الاختيار (السؤال الأول)',
+        titleEn: '5. Problem Solving Model, RCA, Decision Matrix & Cost-Benefit (Q1)',
+        bodyAr: 'المشكلة (Problem) هي الفجوة بين التوقعات والواقع. خطوات الحل 6: (1) Define the Problem، (2) Determine Root Cause (RCA)، (3) Develop Alternatives، (4) Select a Solution، (5) Implement، (6) Evaluate Outcome.',
+        bodyEn: 'A problem is the gap between expectations and reality. 6-step model: Define -> RCA (identifying problem) -> Alternatives -> Select (Decision Matrix / Cost-Benefit) -> Implement -> Evaluate.',
         bullets: [
-          {
-            label: 'RCA (Root Cause Analysis)',
-            textAr: 'تُستخدم لـ Identifying problem (تحديد المشكلة وجذورها).',
-            textEn: 'Used for identifying the problem and its root causes.'
-          },
-          {
-            label: 'Decision Matrix',
-            textAr: 'تُستخدم لـ Evaluating / Selecting solution. القانون: Score = Weight × Rating، وأفضل حل هو أعلى مجموع Scores.',
-            textEn: 'Used for evaluating/selecting a solution. Formula: Score = Weight × Rating; best solution has highest total score.'
-          },
-          {
-            label: 'Cost-Benefit Ratio',
-            textAr: 'القانون: Ratio = Total Benefits ÷ Total Costs، وأفضل حل هو أعلى Ratio.',
-            textEn: 'Formula: Ratio = Total Benefits ÷ Total Costs; best solution has highest ratio.'
-          }
+          { label: 'Decision Matrix Formula', textAr: 'Score = Weight × Rating. لو ناقص Weight = Score ÷ Rating. أفضل حل هو أعلى مجموع Scores.', textEn: 'Score = Weight × Rating. Missing Weight = Score ÷ Rating. Best solution has the highest total score.' },
+          { label: 'Cost-Benefit Ratio Formula', textAr: 'Ratio = Total Benefits ÷ Total Costs. Benefits = Costs × Ratio. أفضل حل هو أعلى Ratio.', textEn: 'Ratio = Total Benefits ÷ Total Costs. Benefits = Costs × Ratio. Best solution has the highest ratio.' }
         ]
       },
       {
-        titleAr: '5. الـ Algorithm والـ Flowchart (سؤال 3)',
-        titleEn: '5. Algorithms & Flowcharts (Question 3)',
-        bodyAr: 'الـ Algorithm هو خطوات متسلسلة (Sequential steps) بخصائص 5: Finiteness, Definiteness, Effectiveness, I/O, Generality. والـ Flowchart تمثيل رسومي بالأشكال:',
-        bodyEn: 'An algorithm is a set of sequential steps (5 properties: Finiteness, Definiteness, Effectiveness, I/O, Generality). A flowchart represents it graphically:',
+        titleAr: '6. الـ Algorithm ورموز الـ Flowchart (السؤال الثالث)',
+        titleEn: '6. Algorithms, Constructs & Flowchart Symbols (Q3)',
+        bodyAr: 'الـ Algorithm خطوات متسلسلة (Sequential steps) بخصائص 5: Finiteness (ينتهي)، Definiteness (واضح)، Effectiveness (قابل للتنفيذ)، Input/Output، Generality (عام). والتركيبات البرمجية 3: Sequence، Decision (Binary)، Repetition (Pre-test يفحص الشرط أولاً، و Post-test يفحصه في النهاية).',
+        bodyEn: 'An algorithm is sequential steps with 5 properties (Finiteness, Definiteness, Effectiveness, I/O, Generality) and 3 constructs (Sequence, Decision, Repetition: Pre-test vs Post-test).',
         table: {
           headersAr: ['الشكل (Symbol)', 'الاسم', 'الوظيفة'],
           headersEn: ['Symbol', 'Name', 'Function'],
           rows: [
-            { ar: ['بيضاوي', 'Oval', 'Start و Stop للبرنامج'], en: ['Oval', 'Oval', 'Start and Stop of the program'] },
-            { ar: ['متوازي أضلاع', 'Parallelogram', 'Input / Output (قراءة أو طباعة)'], en: ['Parallelogram', 'Parallelogram', 'Input and Output (Read, Print, Display)'] },
-            { ar: ['مستطيل', 'Rectangle', 'Process (حسابات مثل i = 2 أو i = i + 1)'], en: ['Rectangle', 'Rectangle', 'Processing operations (e.g. i = 2, i = i + 1)'] },
-            { ar: ['معيّن', 'Diamond', 'Decision (شرط يخرج منه Yes/No)'], en: ['Diamond', 'Diamond', 'Decision / Condition box (Yes/No branches)'] }
+            { ar: ['بيضاوي (Oval)', 'Start / Stop', 'بداية ونهاية البرنامج'], en: ['Oval', 'Start / Stop', 'Indicates START or STOP of the program'] },
+            { ar: ['متوازي أضلاع (Parallelogram)', 'Input / Output', 'عمليات INPUT, READ, PRINT, Display'], en: ['Parallelogram', 'Input / Output', 'Represents INPUT, READ, PRINT, Display'] },
+            { ar: ['مستطيل (Rectangle)', 'Process', 'العمليات الحسابية مثل Avg = (a+b+c)/3 أو i = 2'], en: ['Rectangle', 'Process', 'Processing & arithmetic operations (e.g. i = 2, i = i + 1)'] },
+            { ar: ['معيّن (Diamond)', 'Decision Box', 'اختبار الشروط والقرارات (Yes/No أو True/False)'], en: ['Diamond', 'Decision Box', 'Tests conditions and branches (Yes/No or True/False)'] },
+            { ar: ['دائرة صغيرة (Circle) + أسهم', 'On-page Connector & Flow Lines', 'ربط أجزاء الخريطة وتحديد اتجاه السير'], en: ['Circle + Arrows', 'On-page Connector & Flow Lines', 'Joins flowchart parts and shows execution direction'] }
           ]
         },
-        code: `// Prime Number Flowchart Logic (Final & Summer Exam)
-1. Start (Oval)
-2. Input number (Parallelogram)
-3. i = 2 (Rectangle - initial value of i is 2)
-4. If i < number? (Diamond)
-   - No  --> Display "prime number" --> Stop
-   - Yes --> If number % i == 0? (Diamond)
-             - Yes --> Display "not a prime number" --> Stop
-             - No  --> i = i + 1 (Rectangle - Loop back to step 4!)`
+        code: `// أمثلة المحاضرة 0 + خريطة Prime Number من الامتحان:
+// 1) Average of 3 numbers: Avg = (a + b + c) / 3
+// 2) Area of triangle: Area = 0.5 * b * c * sin(A)
+// 3) Sum of first 100 integers: sum=0, x=1 -> while(x<=100){ sum+=x; x++; }
+// 4) Largest of 3 numbers (a,b,c): compare a>b -> Big, then compare Big<c
+// 5) Prime Number Flowchart (Exam Q3):
+//    11.Start -> 1.Input number -> 2.i=2 -> 3.If i<number?
+//    (No -> 10.Display "prime number" -> 12.Stop)
+//    (Yes -> 4.If number%i==0? -> Yes: 8."not a prime" -> 12.Stop | No: 5.i=i+1 -> Loop to 3)`
       }
+    ],
+    summaryAr: [
+      'الكمبيوتر 4 وحدات: Input، Output، Memory (RAM متطايرة / ROM / Secondary دائمة)، و CPU (ALU للمنطق والحساب + Control Unit للإدارة).',
+      'لغات البرمجة: Low-Level (Machine 0/1 و Assembly بـ LOAD/MOV) و High-Level (Structured/Modular تقسم دوال vs OOP تعتمد على Class و Object ولها Access Specifiers).',
+      'جداول السؤال الأول: Score = Weight × Rating (Decision Matrix)، و Ratio = Benefits ÷ Costs (Cost-Benefit)، و RCA لتحديد المشكلة (identifying problem).',
+      'رموز Flowchart: Oval (بداية/نهاية)، Parallelogram (إدخال/إخراج)، Rectangle (عملية)، Diamond (شرط/قرار)، وفي خريطة Prime Number يبدأ i=2 وتعود اللوب من i=i+1 إلى i<number.'
+    ],
+    summaryEn: [
+      '4 Computer Units: Input, Output, Memory (Volatile RAM / ROM / Permanent Secondary), and CPU (ALU + Control Unit).',
+      'Languages: Low-Level (Machine 0/1 & Assembly mnemonics LOAD/MOV) vs High-Level (Modular functions vs OOP objects/classes with security).',
+      'Exam Q1 Formulas: Score = Weight × Rating (Decision Matrix), Ratio = Benefits ÷ Costs (Cost-Benefit), RCA = identifying problem.',
+      'Flowchart Symbols: Oval (Start/Stop), Parallelogram (I/O), Rectangle (Process), Diamond (Decision). Prime Number starts i=2 and loops via i=i+1.'
     ],
     quickCheck: [
       {
-        qAr: 'لو جالك سؤال: "LOAD is a command for..." تختار إيه؟',
-        qEn: 'Question: "LOAD is a command for..." — what is the answer?',
-        aAr: 'Assembly level language (تستخدم Mnemonics مثل LOAD و MOV).',
-        aEn: 'Assembly level language (uses mnemonics like LOAD and MOV).'
+        qAr: 'في خريطة Prime Number، لو number = 5، ما محتوى خطوة (3) وما ناتج خطوة (4)؟',
+        qEn: 'In the Prime Number flowchart, if number = 5, what is step (3) and the result of step (4)?',
+        aAr: 'خطوة (3): 2 < 5 (True)، وخطوة (4): 5 % 2 = 1.',
+        aEn: 'Step (3): 2 < 5 (True), and step (4): 5 % 2 = 1.'
       },
       {
-        qAr: 'في خريطة Prime Number، لو number = 5، قيمة الشرط i < number في البداية؟ ونتيجة 5 % 2؟',
-        qEn: 'In the Prime Number flowchart, if number = 5, what is (i < number) initially, and what is 5 % 2?',
-        aAr: 'الشرط 2 < 5 (True)، وباقي القسمة 5 % 2 = 1.',
-        aEn: 'Condition is 2 < 5 (True), and 5 % 2 = 1.'
+        qAr: 'ما الفرق بين Pre-test loop و Post-test loop؟',
+        qEn: 'What is the difference between Pre-test and Post-test loops?',
+        aAr: 'Pre-test تفحص الشرط في البداية (for / while)؛ Post-test تفحصه في النهاية (do...while).',
+        aEn: 'Pre-test checks condition at the start (for/while); Post-test checks at the end (do...while).'
       }
     ]
   },
   {
     id: 'lec-2',
     number: '02',
-    titleAr: 'دخول عالم C++: المميزات، التطبيقات، وأنواع الأخطاء',
-    titleEn: 'C++ Overview: Features, Applications & Errors',
-    subtitleAr: 'ليه C++ أسرع من بايثون وجافا؟ والفرق بين Portable و Platform Dependent',
-    subtitleEn: 'Why C++ is faster than Python/Java, Portable vs Platform Dependent, and Error types.',
-    color: 'emerald',
-    estimatedMinutes: 18,
-    tldrAr: 'المحاضرة دي بتغطي أسئلة الـ MCQ في السؤال الأول + سؤال نوع الخطأ لو حذفنا سطر من الكود.',
-    tldrEn: 'Covers C++ MCQs in Question 1 plus error-type questions when removing lines like using namespace std; or int main().',
+    titleAr: 'لغة C++: التطبيقات، المميزات، المكتبات، وأنواع الأخطاء',
+    titleEn: 'C++ Language: Applications, Features, Libraries & Errors',
+    subtitleAr: 'كل تفاصيل المحاضرة الثانية: الـ 10 تطبيقات، الـ 12 ميزة، المكتبات، المتغيرات، وأنواع الأخطاء',
+    subtitleEn: 'All 10 C++ applications, 12 core features, libraries, namespaces, variables, and error types.',
+    estimatedMinutes: 22,
     sections: [
       {
-        titleAr: '1. نبذة عن C++ وتطبيقاتها',
-        titleEn: '1. C++ Background & Real-World Applications',
-        bodyAr: 'ابتكرها Bjarne Stroustrup سنة 1979 في Bell Labs كتطوير للغة C (وسميت C with classes). اللغة Case-sensitive (الحروف الكبيرة تختلف عن الصغيرة).',
-        bodyEn: 'Created by Bjarne Stroustrup in 1979 at Bell Labs as an extension of C ("C with classes"). C++ is case-sensitive.',
+        titleAr: '1. تعريف C++ وتطبيقاتها الـ 10 في الواقع',
+        titleEn: '1. C++ Definition & 10 Real-World Applications',
+        bodyAr: 'أنشأها Bjarne Stroustrup عام 1979 في Bell Labs كتطوير للغة C (سُميت C with classes). هي لغة Case-sensitive (الحروف الكبيرة تختلف عن الصغيرة) ومصممة للأنظمة الكبيرة والمحدودة الموارد. أهم تطبيقاتها:',
+        bodyEn: 'Created by Bjarne Stroustrup in 1979 at Bell Labs as "C with classes". It is case-sensitive and built for large, resource-constrained systems:',
         bullets: [
-          { label: 'Operating Systems', textAr: 'Windows و macOS و Linux مبنيين بـ C/C++ لقربها من الهاردوير.', textEn: 'Windows, macOS, and Linux kernels use C/C++ for low-level speed.' },
-          { label: 'Machine Learning', textAr: 'مكتبة TensorFlow تستخدم C++ في الـ Backend لحساب المصفوفات.', textEn: 'TensorFlow uses C++ as its backend language for fast matrix math.' },
-          { label: 'Networking & Telecom', textAr: 'برمجة الـ Routers و Telephone switches و Space probes.', textEn: 'Used in routers, telephone switches, and space probes.' },
-          { label: 'Browsers & DBMS', textAr: 'محركات المتصفحات وقواعد البيانات مثل MySQL و Postgres.', textEn: 'Browser rendering engines and databases like MySQL & Postgres.' }
+          { label: '1. Operating Systems', textAr: 'Windows و macOS و Linux مبنيون بـ C/C++ لقربهما من الهاردوير.', textEn: 'Windows, macOS, and Linux kernels are built in C/C++.' },
+          { label: '2. Browsers & 3. Graphics', textAr: 'محركات المتصفحات والألعاب وبرامج الرؤية الحاسوبية لتقليل الـ Latency.', textEn: 'Browser rendering engines, heavy graphics, and computer vision for low latency.' },
+          { label: '4. ML Libraries (TensorFlow)', textAr: 'مكتبة TensorFlow تستخدم C++ في الـ Backend لسرعة ضرب المصفوفات الضخمة.', textEn: 'TensorFlow uses C++ as its backend language for fast matrix computations.' },
+          { label: '5. Banking & 6. Cloud Systems', textAr: 'الأنظمة البنكية (Infosys Finacle) والأنظمة السحابية والموزعة لدعم الـ Multithreading.', textEn: 'Core banking (Infosys Finacle) and cloud/distributed storage with multithreading.' },
+          { label: '7. Databases (DBMS)', textAr: 'أشهر قواعد البيانات مثل Postgres و MySQL مكتوبة بـ C/C++.', textEn: 'Postgres and MySQL are written in C and C++.' },
+          { label: '8. Embedded & 9. Telecom & 10. Compilers', textAr: 'الأجهزة الطبية، الساعات الذكية، Routers و Telephone switches و Space probes و Compilers.', textEn: 'Embedded systems, routers, telephone switches, space probes, and compilers.' }
         ],
-        examTrapAr: 'في الامتحان: أشهر مكتبة ML بـ C++ هي TensorFlow، ومن تطبيقات C++ المشهورة: the routers.',
-        examTrapEn: 'Exam FAQ: ML library using C++ backend -> TensorFlow. Application -> the routers.'
+        examTrapAr: 'أسئلة MCQ مباشرة من الامتحان: "ML library using C++ as backend?" ← TensorFlow. "Widely used in?" ← routers.',
+        examTrapEn: 'Exam MCQs: ML library with C++ backend -> TensorFlow; Networking application -> routers.'
       },
       {
-        titleAr: '2. أهم خصائص C++ (Portable vs Platform Dependent)',
-        titleEn: '2. Key C++ Features (Portable vs Platform Dependent)',
-        bodyAr: 'الفرق الدقيق بين المصطلحين دول مهم جداً في الامتحان:',
-        bodyEn: 'Watch out for the distinction between these two features:',
+        titleAr: '2. مميزات C++ الـ 12 (انتبه للفرق بين Portable و Platform Dependent!)',
+        titleEn: '2. The 12 Features of C++ (Portable vs Platform Dependent)',
+        bodyAr: 'تحفظ المميزات دي كويس لأنها بتيجي في الاختيارات بالنص:',
+        bodyEn: 'Every feature below appears frequently in exam MCQs:',
+        table: {
+          headersAr: ['الميزة', 'المعنى الدقيق في المحاضرة'],
+          headersEn: ['Feature', 'Exact Meaning in Lecture'],
+          rows: [
+            { ar: ['Simple & High-Level', 'سهلة التعلم وقريبة من الكلمات الإنجليزية'], en: ['Simple & High-Level', 'Beginner-friendly and closely associated with English words'] },
+            { ar: ['Object Oriented', 'تدعم Abstraction, Encapsulation, Inheritance, Polymorphism, Data hiding'], en: ['Object Oriented', 'Supports abstraction, encapsulation, inheritance, polymorphism, data hiding'] },
+            { ar: ['Compiler Based', 'تترجم الكود كله بالـ Compiler لذا هي أسرع من Python و Java (Interpreter-based)'], en: ['Compiler Based', 'Compiled language, making it much faster than Python or Java'] },
+            { ar: ['Portable', 'ملف الكود (.cpp) يعمل على أجهزة وأنظمة مختلفة بتعديل بسيط أو بدون تعديل'], en: ['Portable', 'Source code (.cpp) runs across different machines with little or no change'] },
+            { ar: ['Platform Dependent', 'الملف التنفيذي (.exe) المترجم على Windows لا يعمل على Mac بل على نفس الـ OS فقط'], en: ['Platform Dependent', 'Compiled executable (.exe) only runs on the same OS where it was compiled'] },
+            { ar: ['Pointers & Dynamic Memory', 'حجز وإدارة الذاكرة ديناميكياً والتعامل المباشر مع عناوين الذاكرة'], en: ['Pointers & Dynamic Memory', 'Direct memory address access and dynamic memory allocation'] },
+            { ar: ['Operator Overloading & Exception Handling & Case Sensitive', 'تخصيص معنى جديد للعوامل، اصطياد الأخطاء، والتفريق بين الحروف الكبيرة والصغيرة'], en: ['Operator Overloading, Exceptions & Case Sensitive', 'Custom operator meanings, error catching, and distinct upper/lower case'] }
+          ]
+        }
+      },
+      {
+        titleAr: '3. المكتبات (Libraries) وملفات .cpp و .exe و namespace',
+        titleEn: '3. Libraries, .cpp vs .exe, and Namespaces',
+        bodyAr: 'الكود يُحفظ بامتداد .cpp، والـ Compiler يحوله لملف تنفيذي .exe. لاستيراد مكتبة نستخدم #include:',
+        bodyEn: 'Source files use .cpp; compilers build .exe executables. Use #include to import libraries:',
         bullets: [
-          { label: 'Compiler-based', textAr: 'تترجم الكود مرة واحدة لملف تنفيذي (.exe)، لذلك هي أسرع من Python و Java.', textEn: 'Compiled directly to machine code, making it much faster than Python or Java.' },
-          { label: 'Portable', textAr: 'ملف الكود (.cpp) يشتغل على أجهزة مختلفة بتعديل بسيط أو بدون تعديل.', textEn: 'Source code (.cpp) can be executed on different machines with little or no change.' },
-          { label: 'Platform Dependent', textAr: 'الملف التنفيذي (.exe) يعمل على نفس نظام التشغيل الذي تترجم عليه فقط.', textEn: 'Compiled executable (.exe) runs only on the same OS where it was compiled.' },
-          { label: 'Source vs Executable', textAr: 'ملف الكود .cpp يتحول بالـ Compiler إلى .exe.', textEn: '.cpp source files are compiled into .exe executable files.' }
+          { label: 'Based on Definition', textAr: 'Built-in/Standard (تأتي مع اللغة مثل iostream) مقابل User-defined (يطورها آخرون).', textEn: 'Built-in/Standard (included by default) vs User-defined (external/custom).' },
+          { label: 'Based on Loading', textAr: 'Static (تُربط وقت Compile وتُدمج في .exe، أسرع) مقابل Dynamic (تُحمّل وقت Runtime).', textEn: 'Static (linked at compile time, self-contained, faster) vs Dynamic (loaded at runtime).' },
+          { label: 'C++ Standard Library', textAr: 'Standard Function Library (دوال عامة موروثة من C) و Object Oriented Class Library (كلاسات I/O, String, STL).', textEn: 'Standard Function Library (inherited from C) & Object Oriented Class Library (I/O, String, STL).' },
+          { label: 'namespace', textAr: 'نطاق (Scope) يبدأ بكلمة namespace ويضم دوال وكلاسات ومتغيرات (مثل using namespace std;).', textEn: 'A scope declared with namespace containing functions, classes, and variables (e.g. using namespace std;).' }
         ]
       },
       {
-        titleAr: '3. المكتبات (Libraries) والـ Namespace',
-        titleEn: '3. Libraries & Namespaces',
-        bodyAr: 'نستورد المكتبة بـ #include لاستخدام دوال جاهزة:',
-        bodyEn: 'Libraries provide pre-written reusable code imported via #include:',
-        bullets: [
-          { label: 'Built-in vs User-defined', textAr: 'مكتبات قياسية جاهزة (مثل iostream) مقابل مكتبات يكتبها مطورون.', textEn: 'Standard/Built-in libraries (e.g. iostream) vs User-defined libraries.' },
-          { label: 'Static vs Dynamic', textAr: 'Static تُربط وقت الـ Compile؛ Dynamic تُحمّل وقت الـ Runtime.', textEn: 'Static libraries are linked at compile time; Dynamic libraries are loaded at runtime.' },
-          { label: 'namespace std', textAr: 'نطاق يضم أدوات المكتبة القياسية مثل cout و cin.', textEn: 'Scope containing standard library identifiers like cout and cin.' }
-        ],
-        code: `#include <iostream>      // Import I/O library
-using namespace std;     // Removing this causes a Syntax Error
-
-int main() {             // Entry point (removing it causes a Linker/Syntax Error)
-    cout << "Cyber\\tSecurity\\n";
-    return 0;            // Removing return 0 requires changing int main() to void main()
-}`
-      },
-      {
-        titleAr: '4. أنواع الأخطاء في البرمجة',
-        titleEn: '4. Types of Programming Errors',
-        bodyAr: 'الأخطاء 3 أنواع:',
-        bodyEn: 'Programming errors fall into 3 categories:',
+        titleAr: '4. المتغيرات في الذاكرة وأنواع الأخطاء',
+        titleEn: '4. Variables in Memory & Types of Errors',
+        bodyAr: 'المتغير (Variable) هو حجز مكان في الذاكرة لتخزين قيمة محددة بنوع بيانات محدد (Name, Value, Type). وعند وجود خطأ في البرنامج يكون واحداً من 3:',
+        bodyEn: 'A variable reserves a memory location with a Name, Value, and Data Type. Errors fall into 3 types:',
         table: {
-          headersAr: ['نوع الخطأ', 'متى يحدث؟', 'مثال'],
-          headersEn: ['Error Type', 'When It Happens', 'Example'],
+          headersAr: ['نوع الخطأ', 'متى يظهر؟', 'أمثلة الامتحان'],
+          headersEn: ['Error Type', 'When?', 'Exam Examples'],
           rows: [
-            { ar: ['Syntax / Compile-time', 'أثناء الترجمة (Compile)', 'نسيان ; أو حذف using namespace std;'], en: ['Syntax / Compile-time', 'During compilation', 'Missing ; or removing using namespace std;'] },
-            { ar: ['Runtime Error', 'أثناء التشغيل', 'القسمة على صفر (Division by Zero)'], en: ['Runtime Error', 'During execution', 'Division by zero'] },
-            { ar: ['Logical Error', 'يعمل لكن بناتج خطأ', 'استخدام + بدل * في معادلة'], en: ['Logical Error', 'Runs with wrong output', 'Using + instead of * in a formula'] }
+            { ar: ['Syntax / Compile-time Error', 'أثناء الترجمة', 'حذف using namespace std; أو نسيان ; أو حذف int main() (يمنع البناء)'], en: ['Syntax / Compile-time', 'Compilation', 'Removing using namespace std;, missing ;, or removing int main()'] },
+            { ar: ['Runtime Error', 'أثناء التشغيل', 'القسمة على صفر (Division by zero)'], en: ['Runtime Error', 'Execution', 'Division by zero'] },
+            { ar: ['Logical Error', 'يعمل لكن النتيجة خاطئة', 'خطأ في معادلة حسابية (+ بدل *)'], en: ['Logical Error', 'Wrong output', 'Incorrect formula logic (+ instead of *)'] }
           ]
-        }
+        },
+        examTrapAr: 'تذكر سؤال السمر: لو حذفنا "return 0;" من البرنامج، نغيّر int main() إلى void main().',
+        examTrapEn: 'Summer Exam Question: If we remove return 0 from the program, we change main to void main().'
       }
+    ],
+    summaryAr: [
+      'C++ ابتكرها Bjarne Stroustrup (1979)، وهي لغة Case-sensitive و Compiler-based (أسرع من Python و Java).',
+      'ملف الكود .cpp يكون Portable (يعمل على أنظمة مختلفة)، بينما الملف التنفيذي .exe يكون Platform Dependent (نفس نظام التشغيل فقط).',
+      'أهم تطبيقات الامتحان: TensorFlow (ML Backend)، Routers & Telephone switches، Operating Systems، و DBMS (MySQL/Postgres).',
+      'المكتبات نوعان حسب التحميل: Static (Compile-time) و Dynamic (Runtime). وحذف using namespace std; يسبب Syntax Error.'
+    ],
+    summaryEn: [
+      'C++ was created by Bjarne Stroustrup (1979); it is case-sensitive and compiler-based (faster than Python/Java).',
+      '.cpp source files are Portable; .exe compiled files are Platform Dependent.',
+      'Key exam apps: TensorFlow (ML backend), Routers/Telephone switches, OS kernels, and MySQL/Postgres.',
+      'Libraries: Static (compile-time) vs Dynamic (runtime). Removing "using namespace std;" causes a Syntax Error.'
     ],
     quickCheck: [
       {
-        qAr: 'لو شيلنا return 0 من الـ main، نغير int main() لإيه؟',
-        qEn: 'If we remove return 0 from main, what do we change int main() to?',
-        aAr: 'void main()',
-        aEn: 'void main()'
+        qAr: 'ما الفرق بين Static Library و Dynamic Library؟',
+        qEn: 'What is the difference between Static and Dynamic libraries?',
+        aAr: 'Static تُربط وقت الـ Compile داخل الـ .exe، بينما Dynamic تُحمّل وقت الـ Runtime.',
+        aEn: 'Static libraries are linked at compile time; Dynamic libraries are loaded at runtime.'
       },
       {
-        qAr: 'ليه C++ أسرع من Python و Java؟',
-        qEn: 'Why is C++ faster than Python or Java?',
-        aAr: 'لأنها Compiler-based language.',
-        aEn: 'Because C++ is a compiler-based language.'
+        qAr: 'لو حذفنا return 0; من دالة main، ماذا نغير في السطر الأول للدالة؟',
+        qEn: 'If we remove return 0 from main, what do we change int main() to?',
+        aAr: 'نغيّر int main() إلى void main().',
+        aEn: 'Change int main() to void main().'
       }
     ]
   },
   {
     id: 'lec-3',
     number: '03',
-    titleAr: 'التحكم في المسار (if / switch) والـ Bitwise Operators',
+    titleAr: 'التحكم في المسار (if / switch) وجميع معاملات الـ Bitwise',
     titleEn: 'Control Flow (if / switch) & Bitwise Operators',
-    subtitleAr: 'فخ الـ switch بدون break، وحسابات & و | و ^ بالباينري',
-    subtitleEn: 'Switch fall-through without break, optional default, and binary & | ^ operations.',
-    color: 'violet',
+    subtitleAr: 'شروط if المتعددة، أسرار switch (break & default)، وجداول الحقيقة للـ 5 Bitwise Operators',
+    subtitleEn: 'if/else-if grading, switch optional keywords & fall-through, and all 5 bitwise operators with truth tables.',
     estimatedMinutes: 22,
-    tldrAr: 'المحاضرة دي بتفسر الجزء التاني من سؤال تشريح الكود: حساب الـ Output مع & و | وفخ الـ switch بدون break.',
-    tldrEn: 'Explains how to trace switch outputs, the missing-break trap in Calculator, and bitwise & | ^ math.',
     sections: [
       {
-        titleAr: '1. جملة if و switch',
-        titleEn: '1. if & switch Statements',
-        bodyAr: 'جملة if تعطي إجابتين أو أكثر (two or more answers). أما switch فتقارن قيمة واحدة بعدة cases:',
-        bodyEn: 'An if statement handles two or more answers. A switch evaluates an expression once and matches cases:',
+        titleAr: '1. جملة if و switch (والمقارنة بينهما)',
+        titleEn: '1. if Statement vs switch Statement',
+        bodyAr: 'جملة if يجب أن تحتوي على إجابتين أو أكثر (two or more answers). أما switch فتقيّم تعبيراً مرة واحدة وتقارنه بكل case:',
+        bodyEn: 'An if statement handles two or more answers. A switch evaluates an expression once and matches it against each case:',
         bullets: [
-          { label: 'break & default اختياريين!', textAr: 'في switch، كلمتي break و default اختياريتان (Optional). حذف default لا يسبب Error (No).', textEn: 'Both break and default are optional in switch. Removing default gives NO error.' },
-          { label: 'فخ Fall-through', textAr: 'غياب break بعد case يجعل التنفيذ يكمل للسطر أو الـ case التالية.', textEn: 'Without break, execution falls through to the next statements.' }
+          { label: 'قواعد switch في المحاضرة', textAr: '(1) يتم تقييم التعبير مرة واحدة، (2) يُقارن مع كل case، (3) عند التطابق يُنفذ الكود، (4) كلمتا break و default اختياريتان (Optional).', textEn: 'Evaluated once -> compared with cases -> matching block runs. Both break and default are optional.' },
+          { label: 'حذف default لا يسبب خطأ', textAr: 'سؤال امتحان مضمون: If we remove "default" from the code, does the code give error? الإجابة: No.', textEn: 'Exam Question: Removing "default" from switch does NOT cause an error (No).' },
+          { label: 'فخ Fall-through بدون break', textAr: 'في كود Calculator بالامتحان، case \'*\': لا تحتوي على break; بعد أول cout، لذا تطبع ناتج multiply() ثم multiply(a,b,c) معاً!', textEn: 'Exam Trap: In Calculator, case \'*\' omits break after the first cout, so BOTH multiply() and multiply(a,b,c) execute!' }
         ],
-        examTrapAr: 'في كود Calculator بالفاينل والسمر، case \'*\': لا تحتوي على break; بعد السطر الأول، فتُنفذ calc.multiply() ثم calc.multiply(a,b,c)!',
-        examTrapEn: 'In the exam Calculator code, case \'*\' has no break after the first cout, so BOTH calc.multiply() and calc.multiply(a,b,c) execute!'
+        code: `// مثال الدرجات بـ if / else if (المحاضرة 3):
+if (marks > 80) grade = 'A';
+else if (marks > 60 && marks <= 80) grade = 'B';
+else if (marks >= 40 && marks <= 60) grade = 'C';
+else cout << "Failed";`
       },
       {
-        titleAr: '2. الـ Bitwise Operators (على البتات 0 و 1)',
-        titleEn: '2. Bitwise Operators',
-        bodyAr: 'حوّل الأرقام لـ Binary الأول ثم طبّق القاعدة:',
-        bodyEn: 'Convert operands to 4-bit binary first, then apply bit-by-bit:',
+        titleAr: '2. معاملات البتات الـ 5 (Bitwise Operators)',
+        titleEn: '2. All 5 Bitwise Operators & Truth Tables',
+        bodyAr: 'تعمل على البتات الثنائية (0 و 1) مباشرة. لتحويل أي رقم عشري إلى 4 بتات استخدم الأوزان (8 - 4 - 2 - 1):',
+        bodyEn: 'Operate bit-by-bit on binary representations (weights 8, 4, 2, 1):',
         table: {
-          headersAr: ['العامل', 'الاسم', 'القاعدة', 'مثال (5=0101, 6=0110)'],
-          headersEn: ['Operator', 'Name', 'Rule', 'Example (5=0101, 6=0110)'],
+          headersAr: ['المعامل', 'الاسم', 'القاعدة الذهبية', 'مثال المحاضرة (5 = 0101, 6 = 0110)'],
+          headersEn: ['Operator', 'Name', 'Rule', 'Lecture Example (5 = 0101, 6 = 0110)'],
           rows: [
-            { ar: ['&', 'Bitwise AND', '1 لو الاتنين 1، غير كده 0', '0101 & 0110 = 0100 (4)'], en: ['&', 'Bitwise AND', '1 only if both bits are 1', '0101 & 0110 = 0100 (4)'] },
-            { ar: ['|', 'Bitwise OR', '1 لو واحد على الأقل 1', '0101 | 0110 = 0111 (7)'], en: ['|', 'Bitwise OR', '1 if at least one bit is 1', '0101 | 0110 = 0111 (7)'] },
-            { ar: ['^', 'Bitwise XOR', '1 لو مختلفين، 0 لو متشابهين', '0101 ^ 0110 = 0011 (3)'], en: ['^', 'Bitwise XOR', '1 if bits differ, 0 if same', '0101 ^ 0110 = 0011 (3)'] },
-            { ar: ['>>', 'Right Shift', 'إزاحة يمين (قسمة على 2)', '5 >> 1 = 0010 (2)'], en: ['>>', 'Right Shift', 'Shifts bits right (÷ 2)', '5 >> 1 = 0010 (2)'] },
-            { ar: ['<<', 'Left Shift', 'إزاحة شمال (ضرب في 2)', '5 << 1 = 1010 (10)'], en: ['<<', 'Left Shift', 'Shifts bits left (× 2)', '5 << 1 = 1010 (10)'] }
+            { ar: ['&', 'Bitwise AND', 'يعطي 1 فقط إذا كان البتان 1 (1 & 1 = 1)', '0101 & 0110 = 0100 (4)'], en: ['&', 'Bitwise AND', 'Returns 1 only if both bits are 1', '0101 & 0110 = 0100 (4)'] },
+            { ar: ['|', 'Bitwise OR', 'يعطي 1 إذا كان واحد على الأقل 1', '0101 | 0110 = 0111 (7)'], en: ['|', 'Bitwise OR', 'Returns 1 if at least one bit is 1', '0101 | 0110 = 0111 (7)'] },
+            { ar: ['^', 'Bitwise XOR', 'يعطي 1 إذا اختلفا، و 0 إذا تشابها', '0101 ^ 0110 = 0011 (3)'], en: ['^', 'Bitwise XOR', 'Returns 1 if bits differ, 0 if identical', '0101 ^ 0110 = 0011 (3)'] },
+            { ar: ['>>', 'Right Shift', 'يزيح البتات يميناً ويضيف 0 من اليسار (يحذف اليمين)', '5 >> 1: 0101 -> 0010 (2)'], en: ['>>', 'Right Shift', 'Shifts bits right, discards LSB, pads 0 on left', '5 >> 1: 0101 -> 0010 (2)'] },
+            { ar: ['<<', 'Left Shift', 'يزيح البتات يساراً ويضيف 0 من اليمين', '5 << 1: 0101 -> 1010 (10)'], en: ['<<', 'Left Shift', 'Shifts bits left, pads 0 on right', '5 << 1: 0101 -> 1010 (10)'] }
           ]
         },
-        code: `// Final Exam Example: a = 7 (0111), b = 2 (0010)
-case '&': cout << (a & b); break;  // 0111 & 0010 = 0010 => 2
-case '|': cout << (a | b); break;  // 0111 | 0010 = 0111 => 7`
+        code: `// تطبيق مباشر على أسئلة الفاينل (a = 7, b = 2) و (a = 3, b = 2):
+// 7 = 0111,  2 = 0010  ==>  (7 & 2) = 0010 = 2   |   (7 | 2) = 0111 = 7
+// 3 = 0011,  2 = 0010  ==>  (3 & 2) = 0010 = 2   |   (3 | 2) = 0011 = 3
+// لو دخلنا space في op: يذهب إلى default ويطبع "Invalid operator ...."`
       }
+    ],
+    summaryAr: [
+      'جملة if لها إجابتان أو أكثر (two or more answers). في switch كلمتا break و default اختياريتان، وحذف default لا يسبب Error.',
+      'انتبه لفخ case \'*\': في كود Calculator بالامتحان — عدم وجود break بعد السطر الأول يطبع النتيجتين معاً.',
+      'الـ 5 Bitwise Operators: (&) كلاهما 1، (|) أحدهما 1، (^) مختلفان، (>>) إزاحة يمين، (<<) إزاحة شمال.'
+    ],
+    summaryEn: [
+      'if statements take two or more answers. In switch, break and default are optional (removing default gives NO error).',
+      'Watch out for the missing break in case \'*\' of Calculator: both multiply() and multiply(a,b,c) print.',
+      '5 Bitwise Operators: & (both 1), | (at least one 1), ^ (different), >> (right shift), << (left shift).'
     ],
     quickCheck: [
       {
-        qAr: 'لو شيلنا كلمة default من switch، هل يظهر Error؟',
-        qEn: 'If we remove "default" from switch, does it give an error?',
-        aAr: 'لا (No) — لأن break و default اختياريين.',
-        aEn: 'No — break and default are optional in C++.'
+        qAr: 'ما ناتج (5 ^ 6) و (5 >> 1) و (5 << 1)؟',
+        qEn: 'What are (5 ^ 6), (5 >> 1), and (5 << 1)?',
+        aAr: '(5 ^ 6) = 3، و (5 >> 1) = 2، و (5 << 1) = 10.',
+        aEn: '(5 ^ 6) = 3, (5 >> 1) = 2, and (5 << 1) = 10.'
       },
       {
-        qAr: 'احسب ناتج: a = 3, b = 2 لـ (a & b) و (a | b)؟',
-        qEn: 'For a = 3, b = 2, what are (a & b) and (a | b)?',
-        aAr: '3 = 011 و 2 = 010 ← (3 & 2) = 2، و (3 | 2) = 3.',
-        aEn: '3 = 011, 2 = 010 -> (3 & 2) = 2, and (3 | 2) = 3.'
+        qAr: 'في كود Calculator، ماذا يُطبع إذا أدخل المستخدم مسافة (space) كـ operator؟',
+        qEn: 'In Calculator, what prints if the user enters a space for op?',
+        aAr: 'يدخل في default ويطبع Invalid operator ....',
+        aEn: 'It hits default and prints Invalid operator ....'
       }
     ]
   },
   {
     id: 'lec-4',
     number: '04',
-    titleAr: 'الحلقات التكرارية (Loops) والمصفوفات (Arrays)',
-    titleEn: 'Loops (for / while / do..while) & Arrays',
-    subtitleAr: 'الفرق بين break و continue، وحساب index وآخر عنصر في الـ Array',
-    subtitleEn: 'Pre-test vs Post-test loops, break vs continue, and 1D/2D Array indexing.',
-    color: 'amber',
+    titleAr: 'الحلقات التكرارية (Loops) والمصفوفات (1D & 2D Arrays)',
+    titleEn: 'Loops (for / while / do..while) & 1D/2D Arrays',
+    subtitleAr: 'جداول تتبع المعالج، Nested Loops، break و continue، وحسابات الـ Array كاملة',
+    subtitleEn: 'Processor trace tables, nested loops, break vs continue, and 1D/2D array operations.',
     estimatedMinutes: 25,
-    tldrAr: 'نصف أسئلة تشريح الكود تسأل عن الـ for loop والـ Array: التعريف، تغيير القيم، index آخر عنصر، وجملة الجمع.',
-    tldrEn: 'Covers loop types and array dissection questions: declaration, initialization, last index (size - 1), and summation.',
     sections: [
       {
-        titleAr: '1. أنواع الـ Loops: Pre-test vs Post-test',
-        titleEn: '1. Loop Types: Pre-test vs Post-test',
-        bodyAr: 'في C++ توجد 3 حلقات تكرارية:',
-        bodyEn: 'C++ has three loop constructs:',
+        titleAr: '1. الحلقات التكرارية: for / while / do...while',
+        titleEn: '1. Loops: for, while, do...while & Control',
+        bodyAr: 'تنقسم الحلقات إلى Pre-test (for و while: تفحص الشرط قبل التنفيذ، وتعمل على القيمة المبدئية للعداد) و Post-test (do...while: تنفذ مرة على الأقل ثم تفحص الشرط، وتعمل على آخر قيمة للعداد).',
+        bodyEn: 'Loops are Pre-test (for, while: check condition before body) or Post-test (do...while: executes body at least once before checking condition).',
         bullets: [
-          { label: 'for loop', textAr: 'تُستخدم عند معرفة عدد التكرارات (Pre-test).', textEn: 'Used when iteration count is known (Pre-test loop).' },
-          { label: 'while loop', textAr: 'تفحص الشرط قبل التنفيذ (Pre-test). قد لا تنفذ ولا مرة.', textEn: 'Checks condition before body (Pre-test). May run 0 times.' },
-          { label: 'do...while loop', textAr: 'تنفذ ثم تفحص الشرط (Post-test). تنفذ مرة واحدة على الأقل.', textEn: 'Executes body first then checks condition (Post-test). Runs at least once.' },
-          { label: 'break vs continue', textAr: 'break تخرج من اللوب نهائياً؛ continue تتخطى اللفة الحالية فقط.', textEn: 'break exits the loop completely; continue skips only the current iteration.' }
-        ]
+          { label: 'Nested Loops', textAr: 'حلقة داخل حلقة: الحلقة الداخلية (Inner) تتكرر بالكامل مع كل لفة من الحلقة الخارجية (Outer). مثال: outer=9 مرات و inner=5 مرات ← 45 مرة.', textEn: 'Inner loop runs completely for each outer loop iteration (e.g. 9 × 5 = 45 executions).' },
+          { label: 'break Statement', textAr: 'تخرج من الحلقة نهائياً بمجرد تحقق الشرط (jump out of loop).', textEn: 'Jumps completely out of the loop when condition is met.' },
+          { label: 'continue Statement', textAr: 'تتخطى اللفة الحالية فقط (breaks one iteration) وتكمل اللفة التالية.', textEn: 'Skips only the current iteration and continues with the next.' }
+        ],
+        code: `// تحويل for إلى while و do...while (من المحاضرة 4):
+for (int i = 1; i < 4; i++) { cout << i * i; } // يطبع: 1  4  9
+
+int i = 0;
+while (i < 3) { i++; cout << i * i; } // Pre-test
+
+int j = 0;
+do { j++; cout << j * j; } while (j < 3); // Post-test`
       },
       {
-        titleAr: '2. المصفوفات (Arrays)',
-        titleEn: '2. Arrays (1D & 2D)',
-        bodyAr: 'الـ Array مجموعة خانات متساوية في الذاكرة من نفس النوع، والترقيم (Index) يبدأ من 0:',
-        bodyEn: 'An array stores homogeneous elements in contiguous memory, indexed starting from 0:',
+        titleAr: '2. المصفوفات أحادية وثنائية الأبعاد (1D & 2D Arrays)',
+        titleEn: '2. 1D & 2D Arrays (Declaration, Indexing & Size)',
+        bodyAr: 'الـ Array مكان في الذاكرة يتكون من خلايا متساوية الحجم ومن نفس نوع البيانات (Homogeneous data type). الترقيم (Index) يبدأ من 0 وينتهي عند (Size - 1).',
+        bodyEn: 'An array is a contiguous memory block of equal-sized cells of homogeneous data type. Indexing starts at 0 and ends at (Size - 1).',
         bullets: [
-          { label: 'Array Declaration', textAr: 'int arr[] = {11, 23, 33, 54, 25};', textEn: 'int arr[] = {11, 23, 33, 54, 25};' },
-          { label: 'Index of Last Element', textAr: 'عدد العناصر ناقص 1 (5 عناصر ← آخر index هو 4).', textEn: 'Always (size - 1). For 5 elements, last index is 4.' },
-          { label: 'Array Size Formula', textAr: 'int n = sizeof(arr) / sizeof(arr[0]);', textEn: 'int n = sizeof(arr) / sizeof(arr[0]);' },
-          { label: '2D Array (Matrix)', textAr: 'مثل int x[3][2]; (3 صفوف × عمودين) وتُقرأ بـ Nested loop.', textEn: 'e.g. int x[3][2]; (3 rows × 2 columns), traversed using nested loops.' }
+          { label: '1D Array Declaration & Init', textAr: 'int x[5] = {5, -9, 90, 60, 1}; أو int arr[] = {11, 23, 33, 54, 25};', textEn: 'int x[5] = {5, -9, 90, 60, 1}; or int arr[] = {11, 23, 33, 54, 25};' },
+          { label: 'Size & Last Index', textAr: 'int n = sizeof(arr) / sizeof(arr[0]); وآخر index دائماً (n - 1).', textEn: 'int n = sizeof(arr) / sizeof(arr[0]); and last index is always (n - 1).' },
+          { label: '2D Array (Matrix)', textAr: 'data_type name[rows][cols]; مثل int x[3][2]; (3 صفوف × عمودين = 6 عناصر).', textEn: 'data_type name[rows][cols]; e.g. int x[3][2]; (3 rows, 2 columns).' }
         ],
-        code: `int arr[] = {11, 23, 33, 54, 25}; // 5 elements: index 0..4
-// arr[2] = 33 (3rd element), arr[4] = 25 (last element, index = 4)
-
-int n = sizeof(arr) / sizeof(arr[0]); // 5
+        code: `// كود جمع عناصر مصفوفة (مماثل لسؤال الفاينل والسمر):
+int arr[] = {11, 23, 33, 54, 25}; // 5 عناصر: index من 0 إلى 4
 int sum = 0;
+int n = sizeof(arr) / sizeof(arr[0]); // 5
 for (int i = 0; i < n; i++) {
     sum += arr[i]; // Summation statement
-}`
+}
+// العنصر الثالث arr[2] = 33 | العنصر الأخير arr[4] = 25 | index الأخير = 4`
       }
+    ],
+    summaryAr: [
+      'for و while هما Pre-test loops، بينما do...while هي Post-test loop (تُنفذ مرة على الأقل).',
+      'break تكسر اللوب بالكامل وتخرج؛ continue تتخطى اللفة الحالية فقط.',
+      'الـ Array تخزن عناصر من نفس النوع (Homogeneous)، وترقيمها يبدأ من 0؛ więc آخر index = (عدد العناصر - 1).',
+      'حساب حجم المصفوفة ديناميكياً: sizeof(arr) / sizeof(arr[0])، والمصفوفة ثنائية الأبعاد arr[rows][cols] تحتاج Nested loops.'
+    ],
+    summaryEn: [
+      'for & while are Pre-test loops; do...while is a Post-test loop (executes at least once).',
+      'break exits the loop entirely; continue skips only the current iteration.',
+      'Arrays store homogeneous elements with 0-based indexing; last index = (size - 1).',
+      'Array size formula: sizeof(arr) / sizeof(arr[0]). 2D arrays [rows][cols] use nested loops.'
     ],
     quickCheck: [
       {
-        qAr: 'في المصفوفة {11, 23, 33, 54, 25}، قيمة التالت والأخير، و index الأخير؟',
-        qEn: 'In {11, 23, 33, 54, 25}, what are the 3rd & last values, and the last index?',
-        aAr: 'التالت = 33، الأخير = 25، و index الأخير = 4.',
-        aEn: '3rd = 33, Last = 25, Last index = 4.'
+        qAr: 'في المصفوفة int x[5][3]، ما عدد الصفوف وما عدد الأعمدة؟',
+        qEn: 'In int x[5][3], how many rows and columns are there?',
+        aAr: '5 صفوف (Rows) و 3 أعمدة (Columns).',
+        aEn: '5 rows and 3 columns.'
       },
       {
-        qAr: 'أي Loop تنفذ مرة على الأقل حتى لو الشرط غلط؟',
-        qEn: 'Which loop executes at least once even if the condition is false?',
-        aAr: 'do...while (لأنها Post-test).',
-        aEn: 'do...while (Post-test loop).'
+        qAr: 'ما ناتج اللوب: for(int i=0; i<5; i++){ if(i==3) continue; cout<<i; } ؟',
+        qEn: 'What does for(int i=0; i<5; i++){ if(i==3) continue; cout<<i; } print?',
+        aAr: 'يطبع 0 1 2 4 (يتخطى 3 فقط).',
+        aEn: 'Prints 0 1 2 4 (skips only 3).'
       }
     ]
   },
@@ -366,80 +413,93 @@ for (int i = 0; i < n; i++) {
     number: '06',
     titleAr: 'الدوال، الـ Overloading، الـ Recursion، الـ Pointers والـ OOP',
     titleEn: 'Functions, Overloading, Recursion, Pointers & OOP',
-    subtitleAr: 'المحاضرة الأهم: 80% من أسئلة كود الفاينل مبنية عليها',
-    subtitleEn: 'The core lecture behind 80% of the code dissection questions in the exam.',
-    color: 'rose',
+    subtitleAr: 'قلب امتحان الفاينل (42 درجة): كل تفاصيل الدوال والمؤشرات والكلاسات والـ Constructors',
+    subtitleEn: 'The core of the 42-point final exam question: Functions, Overloading, Recursion, Pointers, and OOP.',
     estimatedMinutes: 30,
-    tldrAr: 'تغطي: Return vs Void، Overloading، Recursion، Pointers (* و &)، Class vs Object، والـ Constructors.',
-    tldrEn: 'Covers Return vs Void functions, Overloading, Recursion, Pointers (* &), Class vs Object, and Constructors.',
+    image: 'images/pointers_memory.jpg',
+    imageCaptionAr: 'تمثيل المؤشر (Pointer) وعلاقته بعناوين المصفوفة في الذاكرة',
+    imageCaptionEn: 'Pointer referencing array memory addresses',
+    secondImage: 'images/oop_blueprint.jpg',
+    secondImageCaptionAr: 'العلاقة بين الـ Class (المخطط) والـ Objects (النسخ في الذاكرة)',
+    secondImageCaptionEn: 'Class blueprint instantiating multiple Objects in RAM',
     sections: [
       {
-        titleAr: '1. الدوال: Void vs Return',
-        titleEn: '1. Functions: Void vs Return',
-        bodyAr: 'الدالة كتلة كود باسم محدد لتنفيذ مهمة معينة:',
-        bodyEn: 'A function is a named block of code that performs a specific task:',
+        titleAr: '1. الدوال (Functions): Non-return (void) vs Return',
+        titleEn: '1. Functions: Non-return (void) vs Return',
+        bodyAr: 'الدالة قطعة كود مسماة تؤدي مهمة محددة لتسهيل البرامج الكبيرة وتقليل حجمها وتتبع الأخطاء. تتكون من: Type, function_name, (parameters), { Body }, Return value.',
+        bodyEn: 'A function is a named block of code that simplifies large programs and error tracking. Parts: Type, name, parameters, body, return value.',
         bullets: [
-          { label: 'Non-return (void)', textAr: 'لا ترجع قيمة، وتبدأ بـ void. استدعاؤها: calc.sum();', textEn: 'Returns nothing, declared with void. Call: calc.sum();' },
-          { label: 'Return Function', textAr: 'تبدأ بنوع بيانات (int, float) وتستخدم return. استدعاؤها: calc.multiply()', textEn: 'Starts with a data type (int, float) and returns a value. Call: calc.multiply()' }
+          { label: 'Non-return Function (void)', textAr: 'تبدأ بالكلمة المحجوزة void ولا ترجع قيمة. استدعاؤها سطر مستقل: calc.sum();', textEn: 'Uses reserved keyword void; returns nothing. Called standalone: calc.sum();' },
+          { label: 'Return Function', textAr: 'تبدأ بنوع بيانات (int, float, double) وترجع قيمة بـ return. استدعاؤها داخل تعبير أو cout.', textEn: 'Starts with a data type (int, float, double) and returns a value via return.' },
+          { label: 'Parameters', textAr: 'متغيرات نمررها للدالة مثل void matrix(int arrmat[3][2])، ويمكن أن تكون بدون باراميترات ().', textEn: 'Variables passed into the function (can also be empty ()).' }
         ]
       },
       {
-        titleAr: '2. الـ Function Overloading & Recursion',
+        titleAr: '2. Function Overloading & Recursion',
         titleEn: '2. Function Overloading & Recursion',
-        bodyAr: 'مفهومان أساسيان في سؤال 2 وسؤال 4:',
-        bodyEn: 'Two core concepts tested directly in Q2 and Q4:',
+        bodyAr: 'أهم سؤالين في بداية تشريح الكود:',
+        bodyEn: 'Tested directly in Q2 (1–6) and Q4 (1–6):',
         bullets: [
-          { label: 'Function Overloading', textAr: 'دالتان أو أكثر بنفس الاسم وباراميترات مختلفة.', textEn: 'Multiple functions sharing the same name with different parameter lists.' },
-          { label: 'Recursion', textAr: 'دالة تستدعي نفسها داخل جسمها حتى تصل لشرط التوقف.', textEn: 'A function that calls itself inside its own body until reaching a base case.' }
+          { label: 'Function Overloading', textAr: 'نفس اسم الدالة لأكثر من دالة مع اختلاف عدد أو نوع الـ Parameters (مثل float multiply() و int multiply(int a, int b, int c)).', textEn: 'Same function name with different parameter counts/types (e.g. float multiply() & int multiply(int a, int b, int c)).' },
+          { label: 'Recursion', textAr: 'دالة تستدعي نفسها داخل جسمها حتى شرط التوقف (مثل factorial(n) و calcPower(a, b)).', textEn: 'Technique of a function calling itself until a base condition (e.g. factorial(n), calcPower(a, b)).' }
         ],
-        code: `// Overloading: same name, different parameters
-float multiply() { return a * b; }
-int multiply(int a, int b, int c) { return a * b * c; }
-
-// Recursion: function calling itself
-int calcPower(int a, int b) {
-    if (b != 0) return (a * calcPower(a, b - 1));
-    else return 1;
-}`
+        code: `// تتبع factorial(4) من المحاضرة 6:
+// factorial(4) -> 4 * factorial(3)
+// factorial(3) -> 3 * factorial(2)
+// factorial(2) -> 2 * factorial(1)
+// factorial(1) -> 1 (Base case)  ==> الناتج: 4 * 3 * 2 * 1 = 24`
       },
       {
-        titleAr: '3. المؤشرات (Pointers): * و &',
-        titleEn: '3. Pointers (* and &)',
-        bodyAr: 'الـ Pointer متغير يخزن عنوان ذاكرة (Memory Address) لمتغير آخر:',
-        bodyEn: 'A pointer is a variable that stores the memory address of another variable:',
+        titleAr: '3. المؤشرات (Pointers) ومؤشرات الدوال',
+        titleEn: '3. Pointers, Arrays & Function Pointers',
+        bodyAr: 'الـ Pointer متغير يخزن عنوان ذاكرة (Memory Address) لمتغير آخر. فوائده 5: Efficiency, Dynamic memory allocation, Improved functionality (linked lists/trees), Greater control, Enhanced readability.',
+        bodyEn: 'A pointer stores the memory address of another variable. 5 benefits: Efficiency, Dynamic memory allocation, Improved functionality, Greater control, Enhanced readability.',
         bullets: [
-          { label: 'Syntax Alternatives', textAr: 'int *ptr; أو int* ptr; أو int * ptr;', textEn: 'int *ptr;  or  int* ptr;  or  int * ptr;' },
-          { label: 'Reference (&)', textAr: 'ترجع عنوان المتغير في الذاكرة.', textEn: 'Returns the memory address of a variable.' },
-          { label: 'Dereference (*)', textAr: 'ترجع القيمة المخزنة داخل العنوان.', textEn: 'Returns the value stored at that memory address.' },
-          { label: 'Function Pointer', textAr: 'void (*fptr)(int, int);', textEn: 'void (*fptr)(int, int);' }
+          { label: 'طرق التعريف (3 صيغ صحيحة)', textAr: 'type *ptr;  أو  type* ptr;  أو  type * ptr;', textEn: 'type *ptr;  or  type* ptr;  or  type * ptr;' },
+          { label: 'Reference (&) vs Dereference (*)', textAr: '(&) يعطي عنوان المتغير في الذاكرة؛ (*) يعطي القيمة المخزنة في العنوان.', textEn: '& returns the variable address; * returns the value stored at that address.' },
+          { label: 'Pointers & Arrays', textAr: 'int x[6]; int *y = x; (y يحمل عنوان x[0]، و *y = x[0]، و y++ ينقله للعنصر التالي بمقدار 4 bytes للـ int).', textEn: 'int *y = x; points to x[0]. *y gets value, y++ moves to next element.' },
+          { label: 'Function Pointer', textAr: 'return_type (*pointer_name)(parameter_list); مثال: void (*fptr)(int, int); ثم fptr = add; fptr(5, 7);', textEn: 'return_type (*pointer_name)(parameter_list); e.g. void (*fptr)(int, int); fptr = add; fptr(5, 7);' }
         ]
       },
       {
-        titleAr: '4. الـ OOP: Class، Object & Constructors',
-        titleEn: '4. OOP: Class, Object & Constructors',
-        bodyAr: 'الـ Class هو المخطط (Blueprint) ولا يحجز ذاكرة، والـ Object هو النسخة الفعلية (Instance) ويحجز ذاكرة:',
-        bodyEn: 'A Class is a blueprint (takes no memory), while an Object is an instance of a class (takes memory):',
+        titleAr: '4. الكلاسات والكائنات والـ Constructors (OOP)',
+        titleEn: '4. Classes, Objects, Access Specifiers & Constructors',
+        bodyAr: 'الـ Class هو المخطط (Blueprint/Skeleton) ولا يأخذ مساحة في الذاكرة. الـ Object هو نسخة من الكلاس (Instance) ويأخذ مساحة في الذاكرة.',
+        bodyEn: 'A Class is a blueprint (takes no memory); an Object is an instance of a class (takes space in memory).',
         bullets: [
-          { label: 'Access Specifiers', textAr: 'public (عام), private (خاص بالكلاس), protected (للكلاس والوراثة).', textEn: 'public (accessible outside), private (inside class only), protected (class + derived).' },
-          { label: 'Constructor', textAr: 'دالة بنفس اسم الكلاس بدون return type وتعمل تلقائياً عند إنشاء Object.', textEn: 'Special method with the same name as the class, no return type, called automatically when an object is created.' },
-          { label: 'Constructor Types', textAr: 'Default / Parameterized / Copy / Dynamic (new) + Destructor (~ClassName).', textEn: 'Default (non-parametric), Parameterized, Copy, Dynamic (new), and Destructor (~ClassName).' }
+          { label: 'Access Specifiers', textAr: 'public (متاح خارج الكلاس)، private (داخل الكلاس فقط)، protected (للكلاس والوراثة).', textEn: 'public (outside access), private (inside only), protected (class & inherited classes).' },
+          { label: 'Inside vs Outside Class', textAr: 'الدالة داخل الكلاس تُعرف مباشرة؛ وخارج الكلاس تُربط بـ Scope Resolution Operator (::).', textEn: 'Methods can be defined inside the class or outside using the scope resolution operator (::).' },
+          { label: 'Constructor (Special Method)', textAr: 'نفس اسم الكلاس، بدون Return type، يُستدعى تلقائياً عند إنشاء Object.', textEn: 'Same name as class, no return type, called automatically on object creation.' },
+          { label: '5 أنواع Constructors + Destructor', textAr: 'Default، Parameterized، Copy (ClassName(const ClassName &obj))، Dynamic (يحجز بـ new)، Overloaded، و Destructor (~ClassName()) لحذف الكائن من الذاكرة.', textEn: 'Default, Parameterized, Copy (const ClassName &obj), Dynamic (uses new), Overloaded, and Destructor (~ClassName()).' }
         ],
-        examTrapAr: 'سؤال متكرر: "To get the results of class, what is the thing created?" الإجابة: Object! ولإنشاء واحد إضافي: Calculator calc2;',
-        examTrapEn: 'Exam FAQ: "To get the results of class, what is created?" -> Object (Calculator calc;). Create another -> Calculator calc2;'
+        examTrapAr: 'في امتحان الفاينل: Class: class Calculator | Created to get results: Object (Calculator calc;) | Another object: Calculator calc2;',
+        examTrapEn: 'Final Exam: Class declaration -> class Calculator | Created to get results -> Object | Another one -> Calculator calc2;'
       }
+    ],
+    summaryAr: [
+      'الدوال نوعان: Non-return تبدأ بـ void، و Return تبدأ بنوع بيانات وترجع قيمة بـ return.',
+      'Overloading = نفس الاسم وباراميترات مختلفة؛ Recursion = دالة تستدعي نفسها حتى Base case.',
+      'الـ Pointer يخزن عنوان ذاكرة: (&) للعنوان، (*) للقيمة، وصيغ تعريفه: int *ptr; أو int* ptr; أو int * ptr;.',
+      'الـ Class لا يحجز ذاكرة، والـ Object يحجز ذاكرة. الـ Constructor بنفس اسم الكلاس بدون return type ويُستدعى تلقائياً عند إنشاء Object.'
+    ],
+    summaryEn: [
+      'Functions: void (non-return) vs typed return functions.',
+      'Overloading = same name, different parameters. Recursion = function calling itself.',
+      'Pointers store addresses: & gets address, * gets value. Valid syntax: int *ptr;, int* ptr;, int * ptr;.',
+      'Class = blueprint (0 memory); Object = instance (uses memory). Constructor has class name, no return type, auto-called.'
     ],
     quickCheck: [
       {
-        qAr: 'ما هي الصيغة البديلة لتعريف البوينتر int *ptr;؟',
-        qEn: 'What is another valid syntax for "int *ptr;"?',
-        aAr: 'int* ptr; (أو int * ptr;)',
-        aEn: 'int* ptr; (or int * ptr;)'
+        qAr: 'ما وظيفة الـ Destructor (~Flat())؟',
+        qEn: 'What is the purpose of a Destructor (~Flat())?',
+        aAr: 'إزالة الكائن/الـ Constructor وتحريره من الذاكرة.',
+        aEn: 'To destroy/remove the object from memory.'
       },
       {
-        qAr: 'ما الذي يُنشأ من الكلاس للحصول على نتائجه؟',
-        qEn: 'What is created from a class to get its results?',
-        aAr: 'Object (مثل Calculator calc;).',
-        aEn: 'An Object (e.g., Calculator calc;).'
+        qAr: 'متى يكون من الضروري كتابة Copy Constructor في الكلاس؟',
+        qEn: 'When is it a must to define a Copy Constructor?',
+        aAr: 'عندما يحتوي الكلاس على Pointers و Dynamic memory allocation.',
+        aEn: 'When the class has pointer variables and dynamic memory allocations.'
       }
     ]
   }

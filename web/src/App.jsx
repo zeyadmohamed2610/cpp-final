@@ -10,6 +10,7 @@ import {
   CheckCircle2,
   ChevronDown,
   Globe,
+  BookmarkCheck,
 } from 'lucide-react';
 import CyberScene3D from './components/CyberScene3D';
 import TiltGlassCard from './components/TiltGlassCard';
@@ -59,12 +60,12 @@ export default function App() {
 
   const activeLecture = LECTURES.find((l) => l.id === activeLectureId) || LECTURES[0];
   const progressPct = Math.round((completed.length / LECTURES.length) * 100);
+  const baseUrl = import.meta.env.BASE_URL || '/';
 
   return (
     <div className="relative min-h-screen text-slate-100">
       <CyberScene3D />
 
-      {/* Clean Responsive Navbar */}
       <header className="sticky top-2 z-40 mx-auto max-w-6xl px-3 sm:px-5">
         <div className="glass-panel rounded-2xl px-3.5 py-2.5 sm:px-5 sm:py-3">
           <div className="flex items-center justify-between gap-2">
@@ -102,7 +103,6 @@ export default function App() {
             </div>
           </div>
 
-          {/* Mobile-friendly horizontal tab bar */}
           <nav className="no-scrollbar mt-2.5 flex gap-1.5 overflow-x-auto border-t border-slate-800/80 pt-2.5">
             {TABS.map((tab) => {
               const Icon = tab.icon;
@@ -127,19 +127,18 @@ export default function App() {
       </header>
 
       <main className="relative z-10 mx-auto max-w-6xl overflow-x-hidden px-3 pb-20 pt-5 sm:px-5 sm:pt-7">
-        {/* Compact Calm Hero Banner */}
         <TiltGlassCard className="mb-6 p-5 sm:p-7" glowColor="rgba(56, 189, 248, 0.14)">
           <div className="flex flex-col justify-between gap-4 md:flex-row md:items-center">
             <div className="max-w-2xl">
               <h1 className="text-xl font-black text-white sm:text-3xl">
                 {isEn
                   ? 'C++ for Cyber Security — Complete Visual Guide'
-                  : 'منهج C++ للأمن السيبراني — شرح بصري متكامل'}
+                  : 'منهج C++ للأمن السيبراني — شرح شامل بالرسومات'}
               </h1>
               <p className="mt-1.5 text-xs leading-relaxed text-slate-300 sm:text-sm">
                 {isEn
-                  ? 'Diagrams, memory animations, 42-point exam code dissector, and past-paper drills.'
-                  : 'رسومات توضيحية، أنيميشن للذاكرة، مفكك كود الامتحان، وتدريبات على نمط أسئلة د. عبير.'}
+                  ? 'Full coverage of all 5 lectures, interactive diagrams, 42-point code dissector, and past-exam practice.'
+                  : 'تغطية كاملة لكل تفاصيل المحاضرات الخمس مع رسومات توضيحية، مفكك كود الامتحان، وتدريبات تفاعلية.'}
               </p>
             </div>
             <div className="flex flex-wrap gap-2">
@@ -169,7 +168,7 @@ export default function App() {
               transition={{ duration: 0.2 }}
               className="space-y-5"
             >
-              {/* Clean Horizontal Lecture Strip (Works great on Mobile & Desktop) */}
+              {/* Lecture Selector */}
               <div className="no-scrollbar flex gap-2.5 overflow-x-auto pb-1">
                 {LECTURES.map((lec) => {
                   const isActive = lec.id === activeLecture.id;
@@ -178,7 +177,7 @@ export default function App() {
                     <button
                       key={lec.id}
                       onClick={() => setActiveLectureId(lec.id)}
-                      className={`cursor-pointer min-w-[210px] flex-1 rounded-2xl border p-3.5 transition ${
+                      className={`cursor-pointer min-w-[205px] flex-1 rounded-2xl border p-3.5 transition ${
                         isEn ? 'text-left' : 'text-right'
                       } ${
                         isActive
@@ -202,7 +201,7 @@ export default function App() {
                 })}
               </div>
 
-              {/* Lecture Header + Visuals First */}
+              {/* Lecture Header */}
               <div className="glass-panel rounded-3xl p-5 sm:p-6">
                 <div className="flex flex-wrap items-start justify-between gap-3">
                   <div>
@@ -230,81 +229,103 @@ export default function App() {
                       : isEn ? 'Mark Done' : 'علّم كمكتمل'}
                   </button>
                 </div>
-
-                <div className="mt-4 rounded-2xl border border-sky-400/20 bg-sky-500/10 p-3.5 text-xs leading-relaxed text-sky-100 sm:text-sm">
-                  {isEn ? activeLecture.tldrEn : activeLecture.tldrAr}
-                </div>
               </div>
 
-              {/* Visual Diagrams & Graphs */}
+              {/* Custom Generated Visual Images (when available) */}
+              {activeLecture.image && (
+                <div className={`grid gap-4 ${activeLecture.secondImage ? 'md:grid-cols-2' : ''}`}>
+                  <div className="glass-panel overflow-hidden rounded-2xl p-3">
+                    <img
+                      src={`${baseUrl}${activeLecture.image}`}
+                      alt={isEn ? activeLecture.imageCaptionEn : activeLecture.imageCaptionAr}
+                      className="w-full rounded-xl object-cover"
+                    />
+                    <p className="mt-2 text-center text-xs font-bold text-slate-300">
+                      {isEn ? activeLecture.imageCaptionEn : activeLecture.imageCaptionAr}
+                    </p>
+                  </div>
+                  {activeLecture.secondImage && (
+                    <div className="glass-panel overflow-hidden rounded-2xl p-3">
+                      <img
+                        src={`${baseUrl}${activeLecture.secondImage}`}
+                        alt={isEn ? activeLecture.secondImageCaptionEn : activeLecture.secondImageCaptionAr}
+                        className="w-full rounded-xl object-cover"
+                      />
+                      <p className="mt-2 text-center text-xs font-bold text-slate-300">
+                        {isEn ? activeLecture.secondImageCaptionEn : activeLecture.secondImageCaptionAr}
+                      </p>
+                    </div>
+                  )}
+                </div>
+              )}
+
+              {/* Interactive SVG Diagrams */}
               <LectureVisuals lectureId={activeLecture.id} lang={lang} />
 
-              {/* Concise Structured Sections */}
-              <div className="grid gap-5 lg:grid-cols-2">
+              {/* Detailed Lecture Sections (Ordered Single-Column Cards for Clean Reading) */}
+              <div className="space-y-4">
                 {activeLecture.sections.map((sec) => (
-                  <div key={sec.titleEn} className="glass-panel min-w-0 flex flex-col justify-between rounded-3xl p-4 sm:p-5">
-                    <div>
-                      <h3 className="text-base font-extrabold text-white sm:text-lg">
-                        {isEn ? sec.titleEn : sec.titleAr}
-                      </h3>
-                      <p className="mt-1.5 text-xs leading-relaxed text-slate-300 sm:text-sm">
-                        {isEn ? sec.bodyEn : sec.bodyAr}
-                      </p>
+                  <div key={sec.titleEn} className="glass-panel min-w-0 rounded-3xl p-4 sm:p-6">
+                    <h3 className="text-base font-extrabold text-white sm:text-lg">
+                      {isEn ? sec.titleEn : sec.titleAr}
+                    </h3>
+                    <p className="mt-1.5 text-xs leading-relaxed text-slate-300 sm:text-sm">
+                      {isEn ? sec.bodyEn : sec.bodyAr}
+                    </p>
 
-                      {sec.bullets && (
-                        <div className="mt-3.5 space-y-2">
-                          {sec.bullets.map((b) => (
-                            <div
-                              key={b.label}
-                              className="rounded-xl border border-slate-800 bg-slate-900/70 p-3"
-                            >
-                              <div className="ltr-inline mb-0.5 font-mono text-xs font-bold text-sky-300">
-                                {b.label}
-                              </div>
-                              <p className="text-xs leading-relaxed text-slate-200">
-                                {isEn ? b.textEn : b.textAr}
-                              </p>
+                    {sec.bullets && (
+                      <div className="mt-3.5 grid gap-2.5 sm:grid-cols-2">
+                        {sec.bullets.map((b) => (
+                          <div
+                            key={b.label}
+                            className="rounded-xl border border-slate-800 bg-slate-900/70 p-3"
+                          >
+                            <div className="ltr-inline mb-0.5 font-mono text-xs font-bold text-sky-300">
+                              {b.label}
                             </div>
-                          ))}
-                        </div>
-                      )}
+                            <p className="text-xs leading-relaxed text-slate-200">
+                              {isEn ? b.textEn : b.textAr}
+                            </p>
+                          </div>
+                        ))}
+                      </div>
+                    )}
 
-                      {sec.table && (
-                        <div className="mt-3.5 overflow-x-auto rounded-xl border border-slate-800">
-                          <table className={`w-full text-xs ${isEn ? 'text-left' : 'text-right'}`}>
-                            <thead className="bg-slate-800/80 text-sky-300">
-                              <tr>
-                                {(isEn ? sec.table.headersEn : sec.table.headersAr).map((h) => (
-                                  <th key={h} className="p-2.5 font-bold">
-                                    {h}
-                                  </th>
+                    {sec.table && (
+                      <div className="mt-3.5 overflow-x-auto rounded-xl border border-slate-800">
+                        <table className={`w-full text-xs ${isEn ? 'text-left' : 'text-right'}`}>
+                          <thead className="bg-slate-800/80 text-sky-300">
+                            <tr>
+                              {(isEn ? sec.table.headersEn : sec.table.headersAr).map((h) => (
+                                <th key={h} className="p-2.5 font-bold">
+                                  {h}
+                                </th>
+                              ))}
+                            </tr>
+                          </thead>
+                          <tbody className="divide-y divide-slate-800">
+                            {sec.table.rows.map((row, idx) => (
+                              <tr key={idx} className="bg-slate-900/50">
+                                {(isEn ? row.en : row.ar).map((cell, cIdx) => (
+                                  <td key={cIdx} className="p-2.5 text-slate-200">
+                                    {cell}
+                                  </td>
                                 ))}
                               </tr>
-                            </thead>
-                            <tbody className="divide-y divide-slate-800">
-                              {sec.table.rows.map((row, idx) => (
-                                <tr key={idx} className="bg-slate-900/50">
-                                  {(isEn ? row.en : row.ar).map((cell, cIdx) => (
-                                    <td key={cIdx} className="p-2.5 text-slate-200">
-                                      {cell}
-                                    </td>
-                                  ))}
-                                </tr>
-                              ))}
-                            </tbody>
-                          </table>
-                        </div>
-                      )}
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                    )}
 
-                      {sec.code && (
-                        <pre
-                          dir="ltr"
-                          className="mt-3.5 overflow-x-auto rounded-xl border border-slate-800 bg-[#060a14] p-3.5 text-left font-mono text-xs leading-relaxed text-emerald-300"
-                        >
-                          {sec.code}
-                        </pre>
-                      )}
-                    </div>
+                    {sec.code && (
+                      <pre
+                        dir="ltr"
+                        className="mt-3.5 overflow-x-auto rounded-xl border border-slate-800 bg-[#060a14] p-3.5 text-left font-mono text-xs leading-relaxed text-emerald-300"
+                      >
+                        {sec.code}
+                      </pre>
+                    )}
 
                     {(sec.examTrapAr || sec.examTrapEn) && (
                       <div className="mt-3.5 flex items-start gap-2 rounded-xl border border-amber-400/30 bg-amber-500/10 p-3 text-xs leading-relaxed text-amber-100">
@@ -314,6 +335,22 @@ export default function App() {
                     )}
                   </div>
                 ))}
+              </div>
+
+              {/* End-of-Lecture Summary */}
+              <div className="glass-panel rounded-3xl border-emerald-400/30 bg-emerald-950/20 p-5 sm:p-6">
+                <div className="mb-3 flex items-center gap-2 text-sm font-black text-emerald-300 sm:text-base">
+                  <BookmarkCheck className="h-5 w-5" />
+                  <span>{isEn ? `Lecture ${activeLecture.number} Summary` : `خلاصة المحاضرة ${activeLecture.number}`}</span>
+                </div>
+                <ul className="space-y-2 text-xs leading-relaxed text-slate-100 sm:text-sm">
+                  {(isEn ? activeLecture.summaryEn : activeLecture.summaryAr).map((point) => (
+                    <li key={point} className="flex items-start gap-2">
+                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400" />
+                      <span>{point}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
 
               {/* Quick Check */}
