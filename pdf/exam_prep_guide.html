@@ -277,9 +277,11 @@
 
   <!-- COVER & EXAM MAP -->
   <div class="cover">
-    <span class="cover-badge">Programming for Cyber Security (C++) • Final Exam Blueprint</span>
-    <h1>دليل الاستعداد النهائي للامتحان (الأسئلة 2 إلى 7)</h1>
-    <p>مبني بالكامل على مواصفات الامتحان النهائي المكون من 7 أسئلة — لتجهيزك لكل سؤال عملي ونظري من الفلوشارت وحتى سؤال الهدية.</p>
+    <span class="cover-badge">Programming for Cyber Security • Year 2 • DR. ABEER HASSAN</span>
+    <h1 dir="ltr" style="text-align:right; font-family:'JetBrains Mono','Cairo',sans-serif;">C++ Final</h1>
+    <p style="margin-bottom:10px; font-weight:700; color:#7dd3fc;">
+      Prepared by: <span class="ltr" style="color:#ffffff;">ZEYAD ELTMSAH</span> — الفرقة الثانية
+    </p>
     <div class="exam-map">
       <div class="map-card">
         <strong>Q1 &amp; Q2 (Bubble Sheet)</strong>
@@ -350,9 +352,22 @@
   </div>
 
   <div class="card">
-    <strong>نموذج تطبيقي: خريطة <span class="ltr">Prime Number</span> (من الامتحانات السابقة)</strong>
-    <p style="margin:4px 0;">الخطوات المرقمة: <span class="ltr">(11) Start</span> &rarr; <span class="ltr">(1) Input number</span> &rarr; <span class="ltr">(2) i = 2</span> &rarr; <span class="ltr">(3) If i &lt; number?</span> [No &rarr; <span class="ltr">(10) Display "prime"</span> &rarr; <span class="ltr">(12) Stop</span>] | [Yes &rarr; <span class="ltr">(4) If number % i == 0?</span> (Yes &rarr; <span class="ltr">(8) "not prime"</span> &rarr; Stop | No &rarr; <span class="ltr">(5) i = i + 1</span> &rarr; Loop to 3)].</p>
-    <p style="margin:4px 0;"><strong>أسئلة سريعة:</strong> <span class="ltr">Includes loop?</span> <span class="ans">yes</span> | <span class="ltr">Initial i?</span> <span class="ans">2</span> | <span class="ltr">If number=5, content of (3)?</span> <span class="ans">2 &lt; 5</span> | <span class="ltr">Result of (4)?</span> <span class="ans">1</span> | <span class="ltr">(3),(4) shapes?</span> <span class="ans">diamonds</span></p>
+    <strong>نموذج تطبيقي بالصورة: خريطة <span class="ltr">Prime Number</span> (من الامتحانات السابقة)</strong>
+    <div style="margin:6px 0 8px 0; padding:7px 10px; border-radius:8px; background:#e0f2fe; color:#0c4a6e; font-size:12px;">
+      <strong>ما الفرق بين الـ Flowchart العادي وخريطة Prime Number؟</strong><br />
+      الـ <span class="ltr">Flowchart</span> العادي هو اللغة والأشكال الأساسية (الـ 5 أشكال في الجدول أعلاه)، أما <span class="ltr">Prime Number</span> فهي مجرد <strong>مثال</strong> مرسوم بتلك الأشكال وجاء في الامتحانات السابقة — وأي رسمة أخرى في الامتحان تُقرأ بنفس القواعد.
+    </div>
+    <div style="text-align:center; margin:8px 0;">
+      <img src="file:///c:/Users/eltmsah/Desktop/Github/montage/web/public/images/prime_flowchart.jpg" alt="Prime Number Flowchart" style="width:100%; max-height:220px; object-fit:contain; border-radius:10px; background:#0b1120;" />
+    </div>
+    <div style="margin-top:6px; font-size:12px; line-height:1.9;">
+      <strong>أسئلة سريعة على الرسمة:</strong><br />
+      • <span class="ltr">Includes loop?</span> <span class="ans">yes</span> &nbsp;|&nbsp;
+      • <span class="ltr">Initial value of i?</span> <span class="ans">2</span> &nbsp;|&nbsp;
+      • <span class="ltr">Shapes (3) &amp; (4)?</span> <span class="ans">diamonds</span><br />
+      • <span class="ltr">If number = 5, content of (3)?</span> <span class="ans">2 &lt; 5</span> &nbsp;|&nbsp;
+      • <span class="ltr">Result of (4): 5 % 2?</span> <span class="ans">1</span>
+    </div>
   </div>
 
   <!-- ========================================================= -->
@@ -541,13 +556,22 @@ Step 6: Stop</pre>
 
   <div class="grid-2">
     <div class="alert alert-danger" style="margin:0;">
-      <strong>تريكاية تمساحية 🐊 — فخ <span class="ltr">switch</span> بدون <span class="ltr">break</span>:</strong><br />
-      إذا رأيت <span class="ltr"><code>case '*': cout &lt;&lt; calc.multiply();</code></span> بدون <code>break;</code> ثم بعدها <span class="ltr"><code>cout &lt;&lt; calc.multiply(a,b,c); break;</code></span>، فهذا يعني عند إدخال <code>*</code> سيُطبع <strong>الناتجان معاً</strong>!
+      <strong>تريكاية تمساحية 🐊 — فخ <span class="ltr">switch</span> بدون <span class="ltr">break</span>:</strong>
+      <div dir="ltr" style="margin:6px 0; padding:7px 9px; border-radius:7px; background:#0b1120; color:#e2e8f0; font-family:'JetBrains Mono',monospace; font-size:11px; text-align:left;">
+        case '*': cout &lt;&lt; calc.multiply(); <span style="color:#f87171;">// NO break!</span><br />
+        cout &lt;&lt; calc.multiply(a,b,c); break;
+      </div>
+      <div>عند إدخال <code>*</code> لا يتوقف عند السطر الأول، بل يطبع <strong>الناتجين معاً</strong> بالترتيب!</div>
     </div>
     <div class="alert alert-tip" style="margin:0;">
-      <strong>حساب <span class="ltr">Bitwise (&amp; / | / ^)</span> في ثواني:</strong><br />
-      حوّل الرقمين إلى 4 بتات (<span class="ltr">8 4 2 1</span>): مثلاً <span class="ltr">7 = 0111</span>، <span class="ltr">2 = 0010</span>:<br />
-      <span class="ltr">7 &amp; 2 = 0010 = <strong>2</strong></span> | <span class="ltr">7 | 2 = 0111 = <strong>7</strong></span> | <span class="ltr">7 ^ 2 = 0101 = <strong>5</strong></span>.
+      <strong>حساب <span class="ltr">Bitwise (&amp; / | / ^)</span> في ثواني:</strong>
+      <div style="margin-top:4px;">حوّل الرقمين إلى 4 بتات بأوزان (<span class="ltr">8 4 2 1</span>):</div>
+      <div dir="ltr" style="margin:6px 0; padding:7px 9px; border-radius:7px; background:#0b1120; color:#e2e8f0; font-family:'JetBrains Mono',monospace; font-size:11px; text-align:left;">
+        7 = 0111 &nbsp;|&nbsp; 2 = 0010<br />
+        7 &amp; 2 = 0010 = 2 &nbsp;(Both 1)<br />
+        7 | 2 = 0111 = 7 &nbsp;(At least one 1)<br />
+        7 ^ 2 = 0101 = 5 &nbsp;(Different bits)
+      </div>
     </div>
   </div>
 
@@ -572,33 +596,33 @@ Step 6: Stop</pre>
     <pre style="margin:6px 0; font-size:11px;"><span class="tp">int</span> arr[] = {<span class="num">11</span>, <span class="num">23</span>, <span class="num">33</span>, <span class="num">54</span>, <span class="num">25</span>}; <span class="tp">int</span> sum = <span class="num">0</span>; <span class="tp">int</span> n = <span class="num">5</span>;
 <span class="kw">for</span> (<span class="tp">int</span> i = <span class="num">0</span>; i &lt; n; i++)
     sum += arr[i];</pre>
-    <table>
+    <table dir="ltr" style="text-align:left;">
       <thead>
         <tr>
-          <th>Iteration No</th>
-          <th>i value</th>
-          <th>Condition (<span class="ltr">i &lt; 5</span>)</th>
-          <th>Condition Status</th>
-          <th>Action / <span class="ltr">sum</span> update</th>
-          <th>Counter Update (<span class="ltr">i++</span>)</th>
+          <th style="text-align:left;">Iteration No</th>
+          <th style="text-align:left;">i value</th>
+          <th style="text-align:left;">Condition (i &lt; 5)</th>
+          <th style="text-align:left;">Condition Status</th>
+          <th style="text-align:left;">Action / sum update</th>
+          <th style="text-align:left;">Counter Update (i++)</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td><strong>1st Iteration</strong></td>
-          <td><code>i = 0</code></td>
-          <td><code>0 &lt; 5</code></td>
-          <td><span class="ans">True</span></td>
-          <td><code>sum = 0 + arr[0] = 0 + 11 = 11</code></td>
-          <td><code>i = 1</code></td>
+          <td style="text-align:left;"><strong>1st Iteration</strong></td>
+          <td style="text-align:left;"><code>i = 0</code></td>
+          <td style="text-align:left;"><code>0 &lt; 5</code></td>
+          <td style="text-align:left;"><span class="ans">True</span></td>
+          <td style="text-align:left;"><code>sum = 0 + arr[0] = 0 + 11 = 11</code></td>
+          <td style="text-align:left;"><code>i = 1</code></td>
         </tr>
         <tr>
-          <td><strong>2nd Iteration</strong></td>
-          <td><code>i = 1</code></td>
-          <td><code>1 &lt; 5</code></td>
-          <td><span class="ans">True</span></td>
-          <td><code>sum = 11 + arr[1] = 11 + 23 = 34</code></td>
-          <td><code>i = 2</code></td>
+          <td style="text-align:left;"><strong>2nd Iteration</strong></td>
+          <td style="text-align:left;"><code>i = 1</code></td>
+          <td style="text-align:left;"><code>1 &lt; 5</code></td>
+          <td style="text-align:left;"><span class="ans">True</span></td>
+          <td style="text-align:left;"><code>sum = 11 + arr[1] = 11 + 23 = 34</code></td>
+          <td style="text-align:left;"><code>i = 2</code></td>
         </tr>
       </tbody>
     </table>
@@ -606,30 +630,30 @@ Step 6: Stop</pre>
 
   <div class="card">
     <strong>مثال 2 (محلول): تتبع دالة <span class="ltr">Recursion</span> مثل <span class="ltr">calcPower(3, 2)</span> أو <span class="ltr">factorial(4)</span></strong>
-    <table>
+    <table dir="ltr" style="text-align:left;">
       <thead>
         <tr>
-          <th>Iteration / Call</th>
-          <th>Parameters</th>
-          <th>Condition (<span class="ltr">b != 0</span>)</th>
-          <th>Condition Status</th>
-          <th>Return Expression</th>
+          <th style="text-align:left;">Iteration / Call</th>
+          <th style="text-align:left;">Parameters</th>
+          <th style="text-align:left;">Condition (b != 0)</th>
+          <th style="text-align:left;">Condition Status</th>
+          <th style="text-align:left;">Return Expression</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td><strong>1st Iteration</strong></td>
-          <td><code>a = 3, b = 2</code></td>
-          <td><code>2 != 0</code></td>
-          <td><span class="ans">True</span></td>
-          <td><code>3 * calcPower(3, 1)</code></td>
+          <td style="text-align:left;"><strong>1st Iteration</strong></td>
+          <td style="text-align:left;"><code>a = 3, b = 2</code></td>
+          <td style="text-align:left;"><code>2 != 0</code></td>
+          <td style="text-align:left;"><span class="ans">True</span></td>
+          <td style="text-align:left;"><code>3 * calcPower(3, 1)</code></td>
         </tr>
         <tr>
-          <td><strong>2nd Iteration</strong></td>
-          <td><code>a = 3, b = 1</code></td>
-          <td><code>1 != 0</code></td>
-          <td><span class="ans">True</span></td>
-          <td><code>3 * calcPower(3, 0)</code> &rarr; <code>3 * 1 = 3</code></td>
+          <td style="text-align:left;"><strong>2nd Iteration</strong></td>
+          <td style="text-align:left;"><code>a = 3, b = 1</code></td>
+          <td style="text-align:left;"><code>1 != 0</code></td>
+          <td style="text-align:left;"><span class="ans">True</span></td>
+          <td style="text-align:left;"><code>3 * calcPower(3, 0) &rarr; 3 * 1 = 3</code></td>
         </tr>
       </tbody>
     </table>
@@ -638,21 +662,21 @@ Step 6: Stop</pre>
   <div class="card">
     <strong>مثال 3 (محلول): تتبع <span class="ltr">Nested Loop</span> (مصفوفة ثنائية الأبعاد <span class="ltr">int a[3][2]</span>)</strong>
     <p style="margin:3px 0 6px 0;">لو الكود فيه لوب خارجي (<span class="ltr">i &lt; 3</span>) ولوب داخلي (<span class="ltr">j &lt; 2</span>)، ففي اللفة الأولى للخارجي يدخل الداخلي ويكمل لفاته:</p>
-    <table>
+    <table dir="ltr" style="text-align:left;">
       <thead>
         <tr>
-          <th>Loop</th>
-          <th>Iteration No</th>
-          <th>Variable Value</th>
-          <th>Condition</th>
-          <th>Status</th>
-          <th>Counter Update</th>
+          <th style="text-align:left;">Loop</th>
+          <th style="text-align:left;">Iteration No</th>
+          <th style="text-align:left;">Variable Value</th>
+          <th style="text-align:left;">Condition</th>
+          <th style="text-align:left;">Status</th>
+          <th style="text-align:left;">Counter Update</th>
         </tr>
       </thead>
       <tbody>
-        <tr><td>Outer Loop</td><td><strong>1st Iteration</strong></td><td><code>i = 0</code></td><td><code>0 &lt; 3</code></td><td><span class="ans">True</span></td><td><code>i = 1</code></td></tr>
-        <tr><td>Inner Loop</td><td><strong>1st Iteration</strong></td><td><code>j = 0</code></td><td><code>0 &lt; 2</code></td><td><span class="ans">True</span></td><td><code>j = 1</code></td></tr>
-        <tr><td>Inner Loop</td><td><strong>2nd Iteration</strong></td><td><code>j = 1</code></td><td><code>1 &lt; 2</code></td><td><span class="ans">True</span></td><td><code>j = 2</code></td></tr>
+        <tr><td style="text-align:left;">Outer Loop</td><td style="text-align:left;"><strong>1st Iteration</strong></td><td style="text-align:left;"><code>i = 0</code></td><td style="text-align:left;"><code>0 &lt; 3</code></td><td style="text-align:left;"><span class="ans">True</span></td><td style="text-align:left;"><code>i = 1</code></td></tr>
+        <tr><td style="text-align:left;">Inner Loop</td><td style="text-align:left;"><strong>1st Iteration</strong></td><td style="text-align:left;"><code>j = 0</code></td><td style="text-align:left;"><code>0 &lt; 2</code></td><td style="text-align:left;"><span class="ans">True</span></td><td style="text-align:left;"><code>j = 1</code></td></tr>
+        <tr><td style="text-align:left;">Inner Loop</td><td style="text-align:left;"><strong>2nd Iteration</strong></td><td style="text-align:left;"><code>j = 1</code></td><td style="text-align:left;"><code>1 &lt; 2</code></td><td style="text-align:left;"><span class="ans">True</span></td><td style="text-align:left;"><code>j = 2</code></td></tr>
       </tbody>
     </table>
   </div>
@@ -765,8 +789,8 @@ Step 6: Stop</pre>
     </div>
   </div>
 
-  <div class="footer-note">
-    C++ Final Exam Prep Guide (Q2 – Q7) • Programming for Cyber Security • بالتوفيق في الامتحان! 🚀
+  <div class="footer-note" style="font-weight:800; font-size:13px; color:#0f172a;">
+    التمساح بيحبكم 🐊
   </div>
 
 </body>
