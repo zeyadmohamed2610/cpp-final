@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CST301 - دليل الاستعداد النهائي للامتحان | Programming for Cyber Security</title>
+  <title>دليل الاستعداد النهائي للامتحان • C++ Final (Q2 – Q7)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
@@ -15,22 +15,22 @@
       --border: #cbd5e1;
       --primary: #0284c7;
       --primary-soft: #e0f2fe;
-      --accent: #7c3aed;
-      --accent-soft: #ede9fe;
+      --indigo: #4f46e5;
+      --indigo-soft: #eef2ff;
       --emerald: #059669;
       --emerald-soft: #d1fae5;
       --amber: #d97706;
       --amber-soft: #fef3c7;
       --danger: #dc2626;
       --danger-soft: #fee2e2;
-      --code-bg: #0f172a;
+      --code-bg: #0b1120;
       --code-fg: #e2e8f0;
     }
 
     * { box-sizing: border-box; }
     @page {
       size: A4;
-      margin: 14mm 14mm 16mm 14mm;
+      margin: 12mm 13mm 14mm 13mm;
     }
 
     body {
@@ -39,77 +39,104 @@
       font-family: 'Cairo', sans-serif;
       color: var(--ink);
       background: var(--bg);
-      line-height: 1.7;
-      font-size: 13.5px;
+      line-height: 1.68;
+      font-size: 13px;
+    }
+
+    .ltr, code {
+      font-family: 'JetBrains Mono', monospace;
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline-block;
+    }
+
+    code {
+      background: #e2e8f0;
+      color: #0f172a;
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 11.5px;
+      font-weight: 700;
     }
 
     .cover {
-      border: 2px solid #0f172a;
       border-radius: 16px;
-      padding: 28px 26px;
-      background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 55%, #0c4a6e 100%);
+      padding: 24px 24px 20px;
+      background: linear-gradient(135deg, #0b1120 0%, #1e293b 55%, #0c4a6e 100%);
       color: #f8fafc;
-      margin-bottom: 22px;
-      position: relative;
-      overflow: hidden;
+      margin-bottom: 16px;
     }
 
     .cover-badge {
       display: inline-block;
-      background: rgba(34, 211, 238, 0.18);
-      border: 1px solid rgba(34, 211, 238, 0.5);
-      color: #67e8f9;
-      padding: 4px 12px;
+      background: rgba(56, 189, 248, 0.18);
+      border: 1px solid rgba(56, 189, 248, 0.5);
+      color: #7dd3fc;
+      padding: 3px 12px;
       border-radius: 999px;
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 700;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     .cover h1 {
-      margin: 0 0 8px 0;
-      font-size: 26px;
+      margin: 0 0 6px 0;
+      font-size: 24px;
       font-weight: 900;
       line-height: 1.3;
     }
 
     .cover p {
-      margin: 0 0 14px 0;
+      margin: 0 0 12px 0;
       color: #cbd5e1;
-      font-size: 14px;
-    }
-
-    .cover-meta {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-      margin-top: 14px;
-    }
-
-    .meta-box {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      border-radius: 10px;
-      padding: 10px 12px;
-    }
-
-    .meta-box strong {
-      display: block;
-      color: #38bdf8;
       font-size: 13px;
     }
 
-    .meta-box span {
+    .exam-map {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .map-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 10px;
+      padding: 9px 11px;
+    }
+
+    .map-card strong {
+      display: block;
+      color: #38bdf8;
       font-size: 12px;
+      margin-bottom: 2px;
+    }
+
+    .map-card span {
+      font-size: 11.5px;
       color: #e2e8f0;
+      display: block;
+      line-height: 1.45;
+    }
+
+    .note-q1 {
+      background: #fffbeb;
+      border: 1px solid #f59e0b;
+      border-right: 5px solid #d97706;
+      border-radius: 10px;
+      padding: 9px 13px;
+      margin-bottom: 14px;
+      font-size: 12.5px;
+      color: #78350f;
     }
 
     .section-header {
-      margin-top: 22px;
-      margin-bottom: 12px;
-      padding: 12px 16px;
-      border-radius: 12px;
-      background: linear-gradient(90deg, #0f172a, #1e293b);
+      margin-top: 18px;
+      margin-bottom: 10px;
+      padding: 10px 15px;
+      border-radius: 11px;
+      background: linear-gradient(90deg, #0b1120, #1e293b);
       color: #ffffff;
       display: flex;
       justify-content: space-between;
@@ -119,64 +146,66 @@
 
     .section-header h2 {
       margin: 0;
-      font-size: 18px;
+      font-size: 16.5px;
       font-weight: 800;
     }
 
     .section-tag {
-      background: #22d3ee;
-      color: #0f172a;
+      background: #38bdf8;
+      color: #0b1120;
       font-weight: 800;
-      font-size: 12px;
+      font-size: 11.5px;
       padding: 3px 10px;
       border-radius: 999px;
     }
 
     h3 {
-      margin: 16px 0 8px 0;
-      font-size: 15.5px;
+      margin: 13px 0 6px 0;
+      font-size: 14.5px;
       font-weight: 800;
       color: #0f172a;
       border-right: 4px solid var(--primary);
-      padding-right: 10px;
+      padding-right: 9px;
       page-break-after: avoid;
     }
 
     .card {
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px 16px;
-      margin-bottom: 12px;
+      border-radius: 11px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
       background: #f8fafc;
       break-inside: avoid;
     }
 
     .alert {
       border-radius: 10px;
-      padding: 11px 14px;
-      margin: 10px 0;
+      padding: 10px 13px;
+      margin: 8px 0;
       border-right: 4px solid;
       break-inside: avoid;
+      font-size: 12.5px;
     }
 
-    .alert-tip { background: var(--emerald-soft); border-color: var(--emerald); }
-    .alert-warn { background: var(--amber-soft); border-color: var(--amber); }
-    .alert-danger { background: var(--danger-soft); border-color: var(--danger); }
-    .alert-info { background: var(--primary-soft); border-color: var(--primary); }
-
-    .alert strong { display: block; margin-bottom: 3px; font-size: 13.5px; }
+    .alert-tip { background: var(--emerald-soft); border-color: var(--emerald); color: #064e3b; }
+    .alert-warn { background: var(--amber-soft); border-color: var(--amber); color: #78350f; }
+    .alert-danger { background: var(--danger-soft); border-color: var(--danger); color: #7f1d1d; }
+    .alert-info { background: var(--primary-soft); border-color: var(--primary); color: #0c4a6e; }
 
     table {
       width: 100%;
       border-collapse: collapse;
-      margin: 10px 0 14px 0;
-      font-size: 12.5px;
+      margin: 8px 0 12px 0;
+      font-size: 12px;
+    }
+
+    tr {
       break-inside: avoid;
     }
 
     th, td {
       border: 1px solid var(--border);
-      padding: 7px 10px;
+      padding: 6px 9px;
       text-align: right;
       vertical-align: top;
     }
@@ -191,34 +220,19 @@
       background: #f1f5f9;
     }
 
-    code, .ltr {
-      font-family: 'JetBrains Mono', monospace;
-      direction: ltr;
-      unicode-bidi: embed;
-    }
-
-    code {
-      background: #e2e8f0;
-      color: #0f172a;
-      padding: 1px 5px;
-      border-radius: 5px;
-      font-size: 12px;
-      font-weight: 600;
-    }
-
     pre {
       background: var(--code-bg);
       color: var(--code-fg);
-      padding: 13px 15px;
+      padding: 11px 13px;
       border-radius: 10px;
-      overflow-x: auto;
       direction: ltr;
       text-align: left;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 11.8px;
-      line-height: 1.55;
-      margin: 10px 0;
+      font-size: 11.2px;
+      line-height: 1.5;
+      margin: 8px 0;
       break-inside: avoid;
+      white-space: pre-wrap;
     }
 
     .kw { color: #c084fc; font-weight: 700; }
@@ -230,7 +244,7 @@
     .grid-2 {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 12px;
+      gap: 10px;
       break-inside: avoid;
     }
 
@@ -238,361 +252,521 @@
       page-break-before: always;
     }
 
-    .mcq-item {
-      border-bottom: 1px dashed var(--border);
-      padding: 6px 0;
-      break-inside: avoid;
-    }
-    .mcq-item:last-child { border-bottom: none; }
     .ans {
       display: inline-block;
       background: var(--emerald-soft);
       color: #065f46;
       border: 1px solid #10b981;
-      padding: 1px 8px;
+      padding: 1px 7px;
       border-radius: 6px;
       font-weight: 700;
-      font-size: 12px;
-      margin-right: 6px;
+      font-size: 11.5px;
     }
 
     .footer-note {
-      margin-top: 18px;
+      margin-top: 14px;
       text-align: center;
-      font-size: 12px;
+      font-size: 11.5px;
       color: var(--muted);
       border-top: 1px solid var(--border);
-      padding-top: 10px;
+      padding-top: 8px;
     }
   </style>
 </head>
 <body>
 
-  <!-- COVER -->
+  <!-- COVER & EXAM MAP -->
   <div class="cover">
-    <span class="cover-badge">HITU • Cyber Security Year 2 • CST301</span>
-    <h1>دليل الاستعداد الكامل لامتحان الفاينل (C++ for Cyber Security)</h1>
-    <p>ملف مقسّم بنفس خريطة أسئلة <strong>د. عبير حسن البقلي</strong> في امتحانات الفاينل والسمر — شرح مباشر مع المصطلحات الإنجليزية كما تأتي في ورقة الامتحان.</p>
-    <div class="cover-meta">
-      <div class="meta-box">
-        <strong>القسم 1: السؤال الأول</strong>
-        <span>جداول Cost-Benefit و Decision Matrix + بنك MCQs المنهج</span>
+    <span class="cover-badge">Programming for Cyber Security (C++) • Final Exam Blueprint</span>
+    <h1>دليل الاستعداد النهائي للامتحان (الأسئلة 2 إلى 7)</h1>
+    <p>مبني بالكامل على مواصفات الامتحان النهائي المكون من 7 أسئلة — لتجهيزك لكل سؤال عملي ونظري من الفلوشارت وحتى سؤال الهدية.</p>
+    <div class="exam-map">
+      <div class="map-card">
+        <strong>Q1 &amp; Q2 (Bubble Sheet)</strong>
+        <span>Q1: بنك أسئلة (مستبعد هنا) • Q2: <span class="ltr">Flowchart</span> وعليها <span class="ltr">MCQ</span></span>
       </div>
-      <div class="meta-box">
-        <strong>القسم 2: تشريح الكود (الأهم)</strong>
-        <span>أكبر درجات (40-42 درجة) — Declaration / Calling / Output / Errors</span>
+      <div class="map-card">
+        <strong>Q3: تحويل لـ Algorithm</strong>
+        <span>تحويل رسمة الـ <span class="ltr">Flowchart</span> في Q2 إلى خطوات <span class="ltr">Algorithm</span></span>
       </div>
-      <div class="meta-box">
-        <strong>القسم 3: الـ Flowchart</strong>
-        <span>رموز الخريطة + تتبع Prime Number خطوة بخطوة</span>
+      <div class="map-card">
+        <strong>Q4 &amp; Q6: تشريح الكود</strong>
+        <span>كود <span class="ltr">C++</span> وعليه أسئلة استخراج وأخطاء ومخرجات</span>
+      </div>
+      <div class="map-card">
+        <strong>Q5: Tracing Table</strong>
+        <span>جدول تتبع المعالج لـ <span class="ltr">1st &amp; 2nd Iteration</span></span>
+      </div>
+      <div class="map-card">
+        <strong>Q7: سؤال الهدية</strong>
+        <span>تحويل <span class="ltr">Constructor &harr; Function</span> بالكامل</span>
+      </div>
+      <div class="map-card">
+        <strong>ملاحظة الحل</strong>
+        <span>Q1 و Q2 في الـ <span class="ltr">Bubble Sheet</span>، وباقي الأسئلة في ورقة الإجابة</span>
       </div>
     </div>
   </div>
 
-  <!-- ========================================================= -->
-  <!-- SECTION 1: QUESTION 1 -->
-  <!-- ========================================================= -->
-  <div class="section-header">
-    <h2>القسم الأول: السؤال الأول في الامتحان (الجداول + أساسيات و MCQs)</h2>
-    <span class="section-tag">Question (1)</span>
+  <div class="note-q1">
+    <strong>تنويه مهم بخصوص السؤال الأول (Q1):</strong> السؤال الأول هو <span class="ltr">MCQ</span> مباشر من بنك الأسئلة الخاص به، ولذلك تم استبعاده من هذا الدليل للتركيز الكامل على الأسئلة من <strong>Q2 إلى Q7</strong>.
   </div>
 
-  <h3>1. مسائل الجداول المضمونة في أول ورقة</h3>
+  <!-- ========================================================= -->
+  <!-- SECTION 1: Q2 FLOWCHART -->
+  <!-- ========================================================= -->
+  <div class="section-header">
+    <h2>أولاً (Q2): سؤال الـ Flowchart والـ MCQ عليه (في الـ Bubble Sheet)</h2>
+    <span class="section-tag">Question 2</span>
+  </div>
+
   <div class="grid-2">
     <div class="card">
-      <strong>أ) جدول <span class="ltr">Decision Matrix</span> (زي امتحان الفاينل)</strong>
-      <p style="margin:6px 0;">كل صف فيه معيار <span class="ltr">Criteria</span> وله وزن <span class="ltr">Weight</span>، ولكل حل فيه تقييم <span class="ltr">Rating</span> ودرجة <span class="ltr">Score</span>.</p>
-      <p style="margin:4px 0;"><strong>القانون الذهبي:</strong> <code>Score = Weight × Rating</code></p>
-      <ul style="margin:4px 0; padding-right:18px;">
-        <li>لو ناقص <code>Score</code> &larr; اضرب <code>Weight × Rating</code></li>
-        <li>لو ناقص <code>Weight</code> &larr; اقسم <code>Score ÷ Rating</code></li>
-        <li>لو ناقص <code>Rating</code> &larr; اقسم <code>Score ÷ Weight</code></li>
-        <li><strong>أفضل حل (<span class="ltr">Best Solution</span>):</strong> اجمع الـ Scores لكل عمود، والعمود صاحب <strong>أعلى مجموع</strong> هو الأفضل.</li>
-      </ul>
+      <strong>1. رموز الـ <span class="ltr">Flowchart</span> (تُسأل عن اسم الشكل ووظيفته)</strong>
+      <table>
+        <thead>
+          <tr><th>الشكل</th><th>الاسم بالإنجليزي</th><th>الوظيفة</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>بيضاوي</td><td><code>Oval</code></td><td>بداية ونهاية (<span class="ltr">Start / Stop</span>)</td></tr>
+          <tr><td>متوازي أضلاع</td><td><code>Parallelogram</code></td><td>إدخال وإخراج (<span class="ltr">Input / Print / Display</span>)</td></tr>
+          <tr><td>مستطيل</td><td><code>Rectangle</code></td><td>عمليات حسابية وتعيين قيم (<span class="ltr">Process</span>)</td></tr>
+          <tr><td>معيّن</td><td><code>Diamond</code></td><td>قرار وشرط (<span class="ltr">Decision</span>) يخرج منه <span class="ltr">Yes / No</span></td></tr>
+          <tr><td>أسهم</td><td><code>Flow lines</code></td><td>اتجاه سير الخطوات</td></tr>
+        </tbody>
+      </table>
     </div>
 
     <div class="card">
-      <strong>ب) جدول <span class="ltr">Cost-Benefit Ratio</span> (زي امتحان السمر)</strong>
-      <p style="margin:6px 0;">كل عمود بيمثل حل (<span class="ltr">Solution 1..5</span>) وفيه التكلفة والعائد والنسبة.</p>
-      <p style="margin:4px 0;"><strong>القانون الذهبي:</strong> <code>Ratio = Total Benefits ÷ Total Costs</code></p>
-      <ul style="margin:4px 0; padding-right:18px;">
-        <li>لو ناقص <code>Benefits</code> &larr; <code>Costs × Ratio</code></li>
-        <li>لو ناقص <code>Costs</code> &larr; <code>Benefits ÷ Ratio</code></li>
-        <li>لو ناقص <code>Ratio</code> &larr; <code>Benefits ÷ Costs</code></li>
-        <li><strong>أفضل حل (<span class="ltr">Best Solution</span>):</strong> الحل صاحب <strong>أعلى Ratio</strong> (عائد مقابل تكلفة).</li>
+      <strong>2. إزاي تقرأ أي <span class="ltr">Flowchart</span> وتجاوب أسئلته فوراً؟</strong>
+      <ul style="margin:6px 0; padding-right:18px; font-size:12.5px;">
+        <li><strong>هل يوجد <span class="ltr">Loop</span>؟</strong> لو لقيت سهم راجع لفوق (من خطوة متأخرة لخطوة قبلها) ← الإجابة <span class="ans">yes</span>.</li>
+        <li><strong>الشكل الفلاني ناتج من إيه؟</strong> ابص للأسهم اللي داخلة للشكل ده، والخطوات اللي قبله مباشرة.</li>
+        <li><strong>لو أدخلنا رقم معين، إيه محتوى الـ <span class="ltr">Diamond</span>؟</strong> عوّض بالرقم جوا الشرط (مثلاً <span class="ltr">i=2, number=5</span> ← <span class="ltr">2 &lt; 5</span>).</li>
+        <li><strong>حساب باقي القسمة (<code>%</code>):</strong> مثلاً <span class="ltr">5 % 2 = 1</span> (الباقي من قسمة 5 على 2).</li>
+        <li><strong>القيمة المبدئية للعداد:</strong> ابص لأول مستطيل قبل الشرط (مثل <span class="ltr">i = 2</span> أو <span class="ltr">i = 1</span>).</li>
       </ul>
     </div>
   </div>
 
   <div class="card">
-    <strong>حل مثال الفاينل (السؤال الأول - 6 درجات):</strong>
-    <table>
-      <thead>
-        <tr>
-          <th>Criteria</th><th>Weight</th>
-          <th>Sol 1 Rating</th><th>Sol 1 Score</th>
-          <th>Sol 2 Rating</th><th>Sol 2 Score</th>
-          <th>Sol 3 Rating</th><th>Sol 3 Score</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td>C1</td><td>6</td><td>5</td><td><strong>Q1 = 30</strong> (6×5)</td><td>3</td><td><strong>Q3 = 18</strong> (6×3)</td><td>9</td><td>54</td></tr>
-        <tr><td>C2</td><td><strong>Q2 = 3</strong> (12÷4)</td><td>4</td><td>12</td><td>2</td><td>6</td><td>5</td><td><strong>Q4 = 15</strong> (3×5)</td></tr>
-        <tr><td>C3</td><td>5</td><td>3</td><td>15</td><td>7</td><td>35</td><td>1</td><td><strong>Q5 = 5</strong> (5×1)</td></tr>
-        <tr><td><strong>Total Score</strong></td><td>—</td><td>—</td><td><strong>57</strong></td><td>—</td><td><strong>59</strong></td><td>—</td><td><strong>74 (Best!)</strong></td></tr>
-      </tbody>
-    </table>
-    <div class="alert alert-tip">
-      <strong>حل مثال السمر بسرعة:</strong>
-      <code>Q1 = 15×5 = 75</code> | <code>Q2 = 45÷9 = 5</code> | <code>Q3 = 55÷5 = 11</code> | <code>Q4 = 14÷7 = 2</code> | <code>Q5 = 5×3 = 15</code> &larr; والـ Best Solution هو أعلى Ratio (هنا 5: Solution 1 و 2 و 3 متساويين في أعلى Ratio = 5).
-    </div>
-  </div>
-
-  <h3>2. بنك أسئلة الـ MCQs المتكررة من المحاضرات والامتحانات</h3>
-  <div class="card">
-    <div class="mcq-item"><strong>1.</strong> <code>Decision matrix</code> technique is used for: <span class="ans">evaluating solution</span> (أو <span class="ans">selecting alternative</span> حسب الاختيارات في سؤال 7 و 9).</div>
-    <div class="mcq-item"><strong>2.</strong> <code>RCA</code> (Root Cause Analysis) is a method for: <span class="ans">identifying problem</span> (تحديد السبب الجذري للمشكلة).</div>
-    <div class="mcq-item"><strong>3.</strong> <code>Algorithm</code> is a technique for solving the problem which is: <span class="ans">a sequential steps for solving the problem</span></div>
-    <div class="mcq-item"><strong>4.</strong> A programming language is a mediator between: <span class="ans">Man and computer</span></div>
-    <div class="mcq-item"><strong>5.</strong> <code>Machine language</code> is: <span class="ans">low level language</span> (تعتمد على <code>0</code> و <code>1</code> فقط).</div>
-    <div class="mcq-item"><strong>6.</strong> <code>Assembly level language</code> depends on: <span class="ans">Specific symbols (mnemonics)</span> — مثل أمر <code>LOAD</code>, <code>CLR</code>, <code>MOV</code>, <code>PUSH</code>.</div>
-    <div class="mcq-item"><strong>7.</strong> A <code>high level language</code> includes: <span class="ans">English words</span></div>
-    <div class="mcq-item"><strong>8.</strong> Divides a program into functions or modules: <span class="ans">Modular programming</span> (Structured — مثل C, Pascal).</div>
-    <div class="mcq-item"><strong>9.</strong> Depends on the concept of <code>object</code> (data + behaviour): <span class="ans">Object Oriented Programming (OOP)</span> — مثل C++, Java, Python, PHP.</div>
-    <div class="mcq-item"><strong>10.</strong> C++ is much faster than Python or Java because it is: <span class="ans">a compiler based</span></div>
-    <div class="mcq-item"><strong>11.</strong> Programs can be executed in different machines with little/no change in code: <span class="ans">portable</span></div>
-    <div class="mcq-item"><strong>12.</strong> C++ program executes in the same OS where it was compiled: <span class="ans">Platform dependent</span></div>
-    <div class="mcq-item"><strong>13.</strong> Widely used ML library with C++ backend: <span class="ans">TensorFlow</span> — ومن تطبيقات C++ أيضاً: <span class="ans">routers &amp; telephone switches</span>.</div>
-    <div class="mcq-item"><strong>14.</strong> To import library in C++, we use: <span class="ans">#include</span></div>
-    <div class="mcq-item"><strong>15.</strong> If we remove <code>return 0;</code> from main, we change it to: <span class="ans">void main()</span></div>
-    <div class="mcq-item"><strong>16.</strong> <code>if</code> statement should have: <span class="ans">two or more answers</span></div>
+    <strong>نموذج تطبيقي: خريطة <span class="ltr">Prime Number</span> (من الامتحانات السابقة)</strong>
+    <p style="margin:4px 0;">الخطوات المرقمة: <span class="ltr">(11) Start</span> &rarr; <span class="ltr">(1) Input number</span> &rarr; <span class="ltr">(2) i = 2</span> &rarr; <span class="ltr">(3) If i &lt; number?</span> [No &rarr; <span class="ltr">(10) Display "prime"</span> &rarr; <span class="ltr">(12) Stop</span>] | [Yes &rarr; <span class="ltr">(4) If number % i == 0?</span> (Yes &rarr; <span class="ltr">(8) "not prime"</span> &rarr; Stop | No &rarr; <span class="ltr">(5) i = i + 1</span> &rarr; Loop to 3)].</p>
+    <p style="margin:4px 0;"><strong>أسئلة سريعة:</strong> <span class="ltr">Includes loop?</span> <span class="ans">yes</span> | <span class="ltr">Initial i?</span> <span class="ans">2</span> | <span class="ltr">If number=5, content of (3)?</span> <span class="ans">2 &lt; 5</span> | <span class="ltr">Result of (4)?</span> <span class="ans">1</span> | <span class="ltr">(3),(4) shapes?</span> <span class="ans">diamonds</span></p>
   </div>
 
   <!-- ========================================================= -->
-  <!-- SECTION 2: CODE DISSECTION -->
+  <!-- SECTION 2: Q3 ALGORITHM -->
   <!-- ========================================================= -->
-  <div class="page-break"></div>
   <div class="section-header">
-    <h2>القسم الثاني: سؤال تشريح الكود — قلب الامتحان (40 - 42 درجة)</h2>
-    <span class="section-tag">Question (2) &amp; (4)</span>
+    <h2>ثانياً (Q3): تحويل الـ Flowchart في السؤال التاني إلى Algorithm</h2>
+    <span class="section-tag">Question 3</span>
   </div>
 
   <div class="alert alert-info">
-    <strong>فكرة السؤال في الامتحان:</strong>
-    الدكتور بتديك كود C++ طويل شوية جواه <code>class</code> (زي <code>Calculator</code> أو <code>ProcessNumbers</code>)، وبتسألك أسئلة سريعة ومحددة جداً: "طلعلي السطر الفلاني" أو "إيه نوع الخطأ لو شيلنا كذا" أو "احسب الـ Output". الجدول ده بيغطي كل صيغ الأسئلة اللي جت في الفاينل والسمر!
+    <strong>الفكرة ببساطة:</strong> السؤال التالت يطلب منك أخذ نفس رسمة الـ <span class="ltr">Flowchart</span> الموجودة في السؤال التاني وتحويلها إلى خطوات <span class="ltr">Algorithm</span> مرقمة بالترتيب. اتبع جدول التحويل التالي لتضمن الدرجة كاملة:
   </div>
 
-  <h3>1. القاموس الفوري لأسئلة تشريح الكود</h3>
   <table>
     <thead>
       <tr>
-        <th style="width:36%;">صيغة سؤال الدكتور في الامتحان</th>
-        <th style="width:34%;">تدور على إيه في الكود؟</th>
-        <th style="width:30%;">مثال من امتحان الفاينل</th>
+        <th style="width:28%;">الشكل في الـ Flowchart</th>
+        <th style="width:36%;">تكتبه إزاي في الـ Algorithm؟</th>
+        <th style="width:36%;">مثال تطبيقي</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td><code>Declaration statement for the class</code></td>
-        <td>سطر كلمة <code>class</code> واسمها</td>
+        <td><code>Oval</code> (<span class="ltr">Start / Stop</span>)</td>
+        <td>أول خطوة <code>Start</code> وآخر خطوة <code>Stop</code> (أو <code>End</code>)</td>
+        <td><code>Step 1: Start</code> / <code>Step 7: Stop</code></td>
+      </tr>
+      <tr>
+        <td><code>Parallelogram</code> (<span class="ltr">Input</span>)</td>
+        <td>تستخدم كلمة <code>Read</code> أو <code>Input</code> متبوعة بالمتغيرات</td>
+        <td><code>Step 2: Read number</code></td>
+      </tr>
+      <tr>
+        <td><code>Rectangle</code> (<span class="ltr">Process</span>)</td>
+        <td>تستخدم <code>Set</code> أو تكتب المعادلة مباشرة</td>
+        <td><code>Step 3: Set i = 2</code></td>
+      </tr>
+      <tr>
+        <td><code>Diamond</code> (شرط عادي <span class="ltr">if / else</span>)</td>
+        <td>تكتب <code>if (condition) then ... else ...</code></td>
+        <td><code>if (a &gt; b) then Big = a else Big = b</code></td>
+      </tr>
+      <tr>
+        <td><code>Diamond</code> + سهم راجع (<span class="ltr">Loop</span>)</td>
+        <td>تكتب <code>Repeat while (condition):</code> وتحتها خطوات اللوب أو <code>go to step ...</code></td>
+        <td><code>Repeat while i &lt; number: ...</code></td>
+      </tr>
+      <tr>
+        <td><code>Parallelogram</code> (<span class="ltr">Print / Display</span>)</td>
+        <td>تكتب <code>Print</code> أو <code>Display</code> متبوعة بالرسالة/المتغير</td>
+        <td><code>Display "prime number"</code></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="grid-2">
+    <div class="card">
+      <strong>مثال 1: تحويل خريطة <span class="ltr">Prime Number</span> إلى <span class="ltr">Algorithm</span></strong>
+      <pre style="margin:6px 0 0 0; font-size:11px;">Step 1: Start
+Step 2: Read number
+Step 3: Set i = 2
+Step 4: Repeat while (i &lt; number):
+          if (number % i == 0) then
+              Display "not a prime number"
+              Go to Step 6
+          Set i = i + 1
+Step 5: Display "prime number"
+Step 6: Stop</pre>
+    </div>
+    <div class="card">
+      <strong>مثال 2: خوارزمية مجموع الأعداد من 1 إلى 100 (من المنهج)</strong>
+      <pre style="margin:6px 0 0 0; font-size:11px;">Step 1: Start
+Step 2: Set sum = 0
+Step 3: Set x = 1
+Step 4: Repeat while (x &lt;= 100):
+          Set sum = sum + x
+          Set x = x + 1
+Step 5: Print sum
+Step 6: Stop</pre>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 3: Q4 & Q6 CODE DISSECTION -->
+  <!-- ========================================================= -->
+  <div class="page-break"></div>
+  <div class="section-header">
+    <h2>ثالثاً (Q4 &amp; Q6): تشريح أكواد C++ واستخراج الأسطر والمخرجات</h2>
+    <span class="section-tag">Questions 4 &amp; 6</span>
+  </div>
+
+  <p style="margin:4px 0 8px 0;">في السؤالين الرابع والسادس، تأتي قطعة كود <span class="ltr">C++</span> متكاملة وتُطلب منك أسئلة مباشرة. هذا القاموس يغطي كل الصيغ التي وردت في امتحانات الدكتورة:</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width:36%;">صيغة السؤال في ورقة الامتحان</th>
+        <th style="width:34%;">تستخرج إيه من الكود؟</th>
+        <th style="width:30%;">مثال الإجابة الصحيحة</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>Declaration statement of class</code></td>
+        <td>سطر كلمة <span class="ltr">class</span> واسمها</td>
         <td><code>class Calculator</code></td>
       </tr>
       <tr>
-        <td><code>Declaration statement of array</code></td>
-        <td>السطر اللي عرّف الـ Array</td>
+        <td><code>To get results of class, what is created?</code> / <code>Create another one</code></td>
+        <td>ننشئ <span class="ltr">Object</span> من الكلاس — ولإنشاء آخر غيّر الاسم</td>
+        <td><code>Object</code> &rarr; <span class="ltr"><code>Calculator calc;</code> / <code>Calculator calc2;</code></span></td>
+      </tr>
+      <tr>
+        <td><code>Declaration / Initialization of array</code> / <code>Change it</code></td>
+        <td>سطر المصفوفة / القيم داخل <span class="ltr">{ }</span> / غيّر الأرقام</td>
         <td><code>int arr[] = {11, 23, 33, 54, 25};</code></td>
       </tr>
       <tr>
-        <td><code>Initialization of array</code> / <code>Change it</code></td>
-        <td>القيم اللي بين <code>{ ... }</code> — وللتغيير اكتب أرقام جديدة</td>
-        <td><code>{11, 23, 33, 54, 25}</code> &larr; غيّرها مثلاً <code>{1,2,3,4,5}</code></td>
+        <td><code>Index of last element</code> / <code>Value of 3rd &amp; last</code></td>
+        <td>العد يبدأ من 0؛ آخر <span class="ltr">index = size - 1</span></td>
+        <td>3rd = <code>33</code> (<span class="ltr">arr[2]</span>), Last = <code>25</code>, Index = <code>4</code></td>
       </tr>
       <tr>
-        <td><code>Index of last element</code></td>
-        <td>عدد العناصر ناقص 1 (لأن العد يبدأ من 0)</td>
-        <td><code>4</code> (لأنهم 5 عناصر: 0,1,2,3,4)</td>
+        <td><code>Loop statement</code> / <code>Summation statement</code></td>
+        <td>سطر <span class="ltr">for / while</span> وسطر الجمع</td>
+        <td><code>for (int i = 0; i &lt; n; i++)</code> / <code>sum += arr[i];</code></td>
       </tr>
       <tr>
-        <td><code>Value of 3rd and last element</code></td>
-        <td>التالت = <code>arr[2]</code>، الأخير = <code>arr[last]</code></td>
-        <td><code>33</code> و <code>25</code></td>
+        <td><code>Special method / Constructor</code> &amp; <code>Type?</code></td>
+        <td>دالة بنفس اسم الكلاس بدون <span class="ltr">return type</span></td>
+        <td><code>Calculator()</code> — نوعه: <code>Default / Non-parametric</code></td>
       </tr>
       <tr>
-        <td><code>Loop statement</code></td>
-        <td>سطر الـ <code>for</code> أو <code>while</code></td>
-        <td><code>for (int i = 0; i &lt; n; i++)</code></td>
-      </tr>
-      <tr>
-        <td><code>Summation statement</code></td>
-        <td>سطر الجمع جوا اللوب</td>
-        <td><code>sum += arr[i];</code></td>
-      </tr>
-      <tr>
-        <td><code>Special method / Constructor</code></td>
-        <td>دالة بنفس اسم الكلاس بدون return type</td>
-        <td><code>Calculator() { ... }</code> — نوعه: <code>Default / Non-parametric</code></td>
-      </tr>
-      <tr>
-        <td><code>Is code include parameter constructor?</code></td>
-        <td>هل الـ Constructor بياخد متغيرات جوا <code>()</code>؟</td>
-        <td><code>No</code> (لأنه <code>Calculator()</code> فاضي)</td>
-      </tr>
-      <tr>
-        <td><code>Non-return function (decl / calling)</code></td>
-        <td>تبدأ بـ <code>void</code> / الاستدعاء باسمها من الـ object</td>
+        <td><code>Non-return function</code> (Decl / Calling / Reserved word)</td>
+        <td>تبدأ بـ <code>void</code>؛ استدعاؤها <span class="ltr">obj.func();</span></td>
         <td>Decl: <code>void sum()</code> | Call: <code>calc.sum();</code></td>
       </tr>
       <tr>
-        <td><code>Return function (decl / calling)</code></td>
-        <td>تبدأ بنوع (<code>int</code>, <code>float</code>) وترجع قيمة بـ <code>return</code></td>
+        <td><code>Return function</code> (Decl / Calling / Type)</td>
+        <td>تبدأ بنوع (<span class="ltr">int, float</span>) وترجع قيمة بـ <code>return</code></td>
         <td>Decl: <code>float multiply()</code> | Call: <code>calc.multiply()</code></td>
       </tr>
       <tr>
-        <td><code>Overload function (decl / body / call)</code></td>
-        <td>دالتين <strong>بنفس الاسم</strong> وباراميترات مختلفة</td>
-        <td><code>float multiply()</code> و <code>int multiply(int a, int b, int c)</code></td>
+        <td><code>Overload function</code> (Decl / Body / Calling)</td>
+        <td>دالتان بنفس الاسم وباراميترات مختلفة</td>
+        <td><code>float multiply()</code> &amp; <code>int multiply(int a,int b,int c)</code></td>
       </tr>
       <tr>
-        <td><code>Recursion function (decl / body / call)</code></td>
-        <td>دالة <strong>بتنده على نفسها</strong> جوا جسمها</td>
-        <td><code>int calcPower(int a, int b)</code> | Call: <code>calc.calcPower(a, b)</code></td>
-      </tr>
-      <tr>
-        <td><code>To get results of class, what is created?</code></td>
-        <td>لازم نعمل <strong>Object</strong> من الكلاس</td>
-        <td><code>Object</code> &larr; في الكود: <code>Calculator calc;</code> (تاني: <code>Calculator calc2;</code>)</td>
+        <td><code>Recursion function</code> (Decl / Body / Calling)</td>
+        <td>دالة تستدعي نفسها داخل جسمها</td>
+        <td><code>int calcPower(int a, int b)</code> | Call: <code>calcPower(a, b-1)</code></td>
       </tr>
       <tr>
         <td><code>Declaration of pointer</code> &amp; <code>another syntax</code></td>
-        <td>متغير فيه نجمة <code>*</code> يخزن عنوان ذاكرة</td>
-        <td><code>int *ptr;</code> &larr; صيغة أخرى: <code>int* ptr;</code> أو <code>int * ptr;</code></td>
+        <td>متغير بنجمة <code>*</code> يخزن عنوان ذاكرة</td>
+        <td><code>int *ptr;</code> &rarr; صيغة أخرى: <code>int* ptr;</code> أو <code>int * ptr;</code></td>
       </tr>
       <tr>
-        <td><code>Comment statement</code> &amp; <code>types</code></td>
-        <td>السطر اللي بيبدأ بـ <code>//</code> أو <code>/* */</code></td>
-        <td><code>// size of the array</code> | الأنواع: <code>Single-line (//)</code> &amp; <code>Multi-line (/* */)</code></td>
+        <td><code>Comment statement</code> &amp; <code>Types of comments</code></td>
+        <td>السطر بعد <code>//</code> أو بين <code>/* */</code></td>
+        <td><code>Single-line (//)</code> &amp; <code>Multi-line (/* */)</code></td>
       </tr>
       <tr>
         <td><code>Symbols for new line and tabs</code></td>
-        <td>الـ Escape sequences جوا النص</td>
+        <td>رموز الهروب داخل النص</td>
         <td>New line: <code>\n</code> (أو <code>endl</code>) | Tab: <code>\t</code></td>
       </tr>
       <tr>
         <td><code>Remove "default" from switch: error?</code></td>
-        <td>هل حذف <code>default</code> بيعمل Error؟</td>
-        <td><strong>No</strong> (لأن <code>default</code> و <code>break</code> اختياريين)</td>
+        <td>هل حذف <code>default</code> يسبب خطأ؟</td>
+        <td><strong>No</strong> (<span class="ltr">break</span> و <span class="ltr">default</span> اختياريان)</td>
       </tr>
       <tr>
-        <td><code>Remove "using namespace std;"</code></td>
-        <td>نوع الخطأ لو حذفناها؟</td>
-        <td><strong>Syntax / Compile-time error</strong> (<code>cout</code>/<code>cin</code> غير معروفين)</td>
+        <td><code>Remove "using namespace std;"</code> / <code>"int main()"</code></td>
+        <td>نوع الخطأ عند حذف أي منهما؟</td>
+        <td><code>Syntax / Compile-time error</code> (والـ main: <code>Linker error</code>)</td>
       </tr>
       <tr>
-        <td><code>Remove "int main()"</code></td>
-        <td>نوع الخطأ لو حذفناها؟</td>
-        <td><strong>Linker / Compile-time error</strong> (مفيش نقطة بداية للبرنامج)</td>
+        <td><code>Remove "return 0;" from main</code></td>
+        <td>كيف نغير <span class="ltr">int main()</span>؟</td>
+        <td>نغيرها إلى <code>void main()</code></td>
       </tr>
     </tbody>
   </table>
 
-  <h3>2. فخاخ الـ Output وحسابات الـ Bitwise &amp; Recursion</h3>
-  <div class="alert alert-danger">
-    <strong>انتبه للفخ القاتل في كود Calculator (جه في الفاينل والسمر!):</strong>
-    بص في سطر <code>case '*':</code> جوا الـ <code>switch(op)</code>:<br />
-    <code>case '*': cout &lt;&lt; "Result: " &lt;&lt; calc.multiply() &lt;&lt; endl;</code> <strong>(مفيش <code>break;</code> هنا!)</strong><br />
-    <code>cout &lt;&lt; "Result: " &lt;&lt; calc.multiply(a,b,c) &lt;&lt; endl; break;</code><br />
-    معنى كده لما <code>op = '*'</code> البرنامج هيطبع <strong>النتيجتين</strong> ورا بعض (<code>a*b</code> وبعدها <code>a*b*c</code>)!
-    <br />مثال الفاينل (<code>a=3, b=2, c=5</code>): هيطبع <code>Result: 6</code> ثم <code>Result: 30</code>!
-  </div>
-
   <div class="grid-2">
-    <div class="card">
-      <strong>حساب الـ Bitwise (<code>&amp;</code> و <code>|</code>) في ثواني:</strong>
-      <p style="margin:4px 0;">حوّل الرقمين لـ Binary (4 خانات: <code>8 4 2 1</code>):</p>
-      <ul style="margin:4px 0; padding-right:18px;">
-        <li><code>&amp;</code> (AND): 1 لو الاتنين 1، غير كده 0.</li>
-        <li><code>|</code> (OR): 1 لو واحد على الأقل 1.</li>
-        <li><strong>مثال الفاينل (<code>a=7, b=2</code>):</strong><br />
-          <code>7 = 0111</code> ، <code>2 = 0010</code><br />
-          <code>7 &amp; 2 = 0010 = 2</code> | <code>7 | 2 = 0111 = 7</code>
-        </li>
-        <li><strong>لو دخلنا <code>space</code> في <code>op</code>:</strong> بتروح للـ <code>default:</code> وتطبع <code>Invalid operator ....</code></li>
-      </ul>
+    <div class="alert alert-danger" style="margin:0;">
+      <strong>تريكاية تمساحية 🐊 — فخ <span class="ltr">switch</span> بدون <span class="ltr">break</span>:</strong><br />
+      إذا رأيت <span class="ltr"><code>case '*': cout &lt;&lt; calc.multiply();</code></span> بدون <code>break;</code> ثم بعدها <span class="ltr"><code>cout &lt;&lt; calc.multiply(a,b,c); break;</code></span>، فهذا يعني عند إدخال <code>*</code> سيُطبع <strong>الناتجان معاً</strong>!
     </div>
-    <div class="card">
-      <strong>تتبع الـ Recursion (<code>calcPower(a, b)</code>):</strong>
-      <pre style="margin:6px 0; font-size:11px;"><span class="tp">int</span> calcPower(<span class="tp">int</span> a, <span class="tp">int</span> b) {
-  <span class="kw">if</span> (b != <span class="num">0</span>) <span class="kw">return</span> (a * calcPower(a, b - <span class="num">1</span>));
-  <span class="kw">else return</span> <span class="num">1</span>;
-}</pre>
-      <p style="margin:4px 0;">دي ببساطة بتحسب <code>a<sup>b</sup></code>! لما <code>a=3, b=2</code>: ترجع <code>3 * 3 * 1 = 9</code>. ولما <code>a=5, b=3</code>: ترجع <code>5 * 5 * 5 * 1 = 125</code>.</p>
+    <div class="alert alert-tip" style="margin:0;">
+      <strong>حساب <span class="ltr">Bitwise (&amp; / | / ^)</span> في ثواني:</strong><br />
+      حوّل الرقمين إلى 4 بتات (<span class="ltr">8 4 2 1</span>): مثلاً <span class="ltr">7 = 0111</span>، <span class="ltr">2 = 0010</span>:<br />
+      <span class="ltr">7 &amp; 2 = 0010 = <strong>2</strong></span> | <span class="ltr">7 | 2 = 0111 = <strong>7</strong></span> | <span class="ltr">7 ^ 2 = 0101 = <strong>5</strong></span>.
     </div>
   </div>
 
   <!-- ========================================================= -->
-  <!-- SECTION 3: FLOWCHART & ALGORITHMS -->
+  <!-- SECTION 4: Q5 TRACING TABLE -->
   <!-- ========================================================= -->
   <div class="page-break"></div>
   <div class="section-header">
-    <h2>القسم الثالث: سؤال الـ Flowchart والخوارزميات</h2>
-    <span class="section-tag">Question (3)</span>
+    <h2>رابعاً (Q5): جدول التتبع — Tracing Table (First &amp; Second Iteration)</h2>
+    <span class="section-tag">Question 5</span>
   </div>
 
-  <h3>1. رموز الـ Flowchart الأساسية (من المحاضرة 0)</h3>
-  <table>
-    <thead>
-      <tr>
-        <th>الشكل (Symbol)</th>
-        <th>الاسم (Name)</th>
-        <th>الوظيفة في الامتحان</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>شكل بيضاوي</td><td><strong>Oval</strong></td><td>بداية ونهاية البرنامج (<code>Start</code> / <code>Stop</code>)</td></tr>
-      <tr><td>متوازي أضلاع</td><td><strong>Parallelogram</strong></td><td>الإدخال والإخراج (<code>Input</code>, <code>Read</code>, <code>Print</code>, <code>Display</code>)</td></tr>
-      <tr><td>مستطيل</td><td><strong>Rectangle</strong></td><td>العمليات الحسابية وتعيين القيم (<code>Process</code> مثل <code>i = 2</code>, <code>i = i + 1</code>)</td></tr>
-      <tr><td>معيّن</td><td><strong>Diamond</strong></td><td>القرارات والشروط (<code>Decision</code> مثل <code>If i &lt; number</code>) يخرج منه Yes/No</td></tr>
-      <tr><td>أسهم</td><td><strong>Flow lines</strong></td><td>اتجاه سير الخطوات في الخريطة</td></tr>
-    </tbody>
-  </table>
+  <div class="alert alert-info">
+    <strong>كيف يُطلب السؤال الخامس؟</strong> الدكتورة تطلب عمل <strong><span class="ltr">Tracing Table</span></strong> للكود الموجود في السؤال الرابع لأول لفتين فقط: <strong><span class="ltr">First Iteration</span> و <span class="ltr">Second Iteration</span></strong> (نفس أسلوب جداول <span class="ltr">"In the processor"</span> في المحاضرات!).
+  </div>
 
-  <h3>2. تتبع خريطة العدد الأولي (Prime Number Flowchart) — سؤال الفاينل والسمر بالنص!</h3>
+  <h3>1. الشكل القياسي لجدول التتبع (الأعمدة المطلوبة في الورقة)</h3>
+  <p style="margin:2px 0 6px 0;">ارسم هذا الجدول بالضبط واكتب فيه قيم المتغيرات في اللفة الأولى والثانية:</p>
+
   <div class="card">
-    <p style="margin-top:0;">في الامتحان بتيجي الخريطة مرقمة من <code>1</code> لحد <code>12</code>، ودي خريطة حل كل سؤال عليها:</p>
-    <div class="grid-2">
-      <div>
-        <strong>ترقيم الخطوات في الرسمة:</strong>
-        <ul style="margin:4px 0; padding-right:18px;">
-          <li><strong>11 &amp; 12:</strong> <code>start</code> و <code>stop</code> (Ovals).</li>
-          <li><strong>1:</strong> <code>Input number</code> (Parallelogram).</li>
-          <li><strong>2:</strong> <code>i = 2</code> (Initial value of <code>i</code> is <strong>2</strong>).</li>
-          <li><strong>3:</strong> <code>If i &lt; number</code> (Diamond — ناتج عن الخطوتين 1, 2 وبيرجعله Loop من 5).</li>
-          <li><strong>4:</strong> <code>If number % i == 0</code> (Diamond — باقي القسمة).</li>
-          <li><strong>5:</strong> <code>i = i + 1</code> (زيادة العداد — Loop!).</li>
-          <li><strong>8 &amp; 10:</strong> <code>Display "not a prime"</code> / <code>"prime"</code>.</li>
-        </ul>
-      </div>
-      <div>
-        <strong>إجابات الـ MCQs المضمونة على الرسمة:</strong>
-        <div class="mcq-item"><strong>• Includes loop?</strong> <span class="ans">a) yes</span></div>
-        <div class="mcq-item"><strong>• Let number = 5, content of 3 is:</strong> <span class="ans">a) 2 &lt; 5</span></div>
-        <div class="mcq-item"><strong>• Number 11, 12 are:</strong> <span class="ans">c) start program and stop</span></div>
-        <div class="mcq-item"><strong>• Initial value for i is:</strong> <span class="ans">c) 2</span></div>
-        <div class="mcq-item"><strong>• Let number = 5, result of 4 (5 % 2) is:</strong> <span class="ans">c) 1</span></div>
-        <div class="mcq-item"><strong>• Number 3, 4 are:</strong> <span class="ans">a) diamonds</span></div>
-      </div>
-    </div>
+    <strong>مثال 1 (محلول): تتبع حلقة <span class="ltr">for</span> لجمع مصفوفة <span class="ltr">Calculator::sum()</span></strong>
+    <pre style="margin:6px 0; font-size:11px;"><span class="tp">int</span> arr[] = {<span class="num">11</span>, <span class="num">23</span>, <span class="num">33</span>, <span class="num">54</span>, <span class="num">25</span>}; <span class="tp">int</span> sum = <span class="num">0</span>; <span class="tp">int</span> n = <span class="num">5</span>;
+<span class="kw">for</span> (<span class="tp">int</span> i = <span class="num">0</span>; i &lt; n; i++)
+    sum += arr[i];</pre>
+    <table>
+      <thead>
+        <tr>
+          <th>Iteration No</th>
+          <th>i value</th>
+          <th>Condition (<span class="ltr">i &lt; 5</span>)</th>
+          <th>Condition Status</th>
+          <th>Action / <span class="ltr">sum</span> update</th>
+          <th>Counter Update (<span class="ltr">i++</span>)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1st Iteration</strong></td>
+          <td><code>i = 0</code></td>
+          <td><code>0 &lt; 5</code></td>
+          <td><span class="ans">True</span></td>
+          <td><code>sum = 0 + arr[0] = 0 + 11 = 11</code></td>
+          <td><code>i = 1</code></td>
+        </tr>
+        <tr>
+          <td><strong>2nd Iteration</strong></td>
+          <td><code>i = 1</code></td>
+          <td><code>1 &lt; 5</code></td>
+          <td><span class="ans">True</span></td>
+          <td><code>sum = 11 + arr[1] = 11 + 23 = 34</code></td>
+          <td><code>i = 2</code></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <strong>مثال 2 (محلول): تتبع دالة <span class="ltr">Recursion</span> مثل <span class="ltr">calcPower(3, 2)</span> أو <span class="ltr">factorial(4)</span></strong>
+    <table>
+      <thead>
+        <tr>
+          <th>Iteration / Call</th>
+          <th>Parameters</th>
+          <th>Condition (<span class="ltr">b != 0</span>)</th>
+          <th>Condition Status</th>
+          <th>Return Expression</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1st Iteration</strong></td>
+          <td><code>a = 3, b = 2</code></td>
+          <td><code>2 != 0</code></td>
+          <td><span class="ans">True</span></td>
+          <td><code>3 * calcPower(3, 1)</code></td>
+        </tr>
+        <tr>
+          <td><strong>2nd Iteration</strong></td>
+          <td><code>a = 3, b = 1</code></td>
+          <td><code>1 != 0</code></td>
+          <td><span class="ans">True</span></td>
+          <td><code>3 * calcPower(3, 0)</code> &rarr; <code>3 * 1 = 3</code></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <strong>مثال 3 (محلول): تتبع <span class="ltr">Nested Loop</span> (مصفوفة ثنائية الأبعاد <span class="ltr">int a[3][2]</span>)</strong>
+    <p style="margin:3px 0 6px 0;">لو الكود فيه لوب خارجي (<span class="ltr">i &lt; 3</span>) ولوب داخلي (<span class="ltr">j &lt; 2</span>)، ففي اللفة الأولى للخارجي يدخل الداخلي ويكمل لفاته:</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Loop</th>
+          <th>Iteration No</th>
+          <th>Variable Value</th>
+          <th>Condition</th>
+          <th>Status</th>
+          <th>Counter Update</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Outer Loop</td><td><strong>1st Iteration</strong></td><td><code>i = 0</code></td><td><code>0 &lt; 3</code></td><td><span class="ans">True</span></td><td><code>i = 1</code></td></tr>
+        <tr><td>Inner Loop</td><td><strong>1st Iteration</strong></td><td><code>j = 0</code></td><td><code>0 &lt; 2</code></td><td><span class="ans">True</span></td><td><code>j = 1</code></td></tr>
+        <tr><td>Inner Loop</td><td><strong>2nd Iteration</strong></td><td><code>j = 1</code></td><td><code>1 &lt; 2</code></td><td><span class="ans">True</span></td><td><code>j = 2</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 5: Q7 THE GIFT (CONSTRUCTOR <-> FUNCTION) -->
+  <!-- ========================================================= -->
+  <div class="page-break"></div>
+  <div class="section-header">
+    <h2>خامساً (Q7 — سؤال الهدية): تحويل Constructor &harr; Function</h2>
+    <span class="section-tag">Question 7 (Gift)</span>
   </div>
 
   <div class="alert alert-tip">
-    <strong>ملخص سريع لأنواع الـ Loops والـ Statements في C++:</strong>
-    <strong>Pre-test loop:</strong> الشرط يتفحص في البداية قبل التنفيذ (زي <code>for</code> و <code>while</code>) — ممكن متتنفذش ولا مرة لو الشرط غلط من الأول.<br />
-    <strong>Post-test loop:</strong> الشرط يتفحص في النهاية بعد التنفيذ (زي <code>do...while</code>) — بتتنفذ على الأقل مرة واحدة.<br />
-    <strong><code>break</code> vs <code>continue</code>:</strong> الـ <code>break</code> بتكسر اللوب وتطلع براها خالص، أما <code>continue</code> بتتخطى اللفة الحالية بس وتكمل اللفة اللي بعدها.
+    <strong>قواعد التحويل الثلاث الذهبية (اضمن درجة السؤال السابع في جيبك!):</strong><br />
+    1. <strong>الاسم:</strong> الـ <span class="ltr">Constructor</span> لازم اسمه يطابق اسم الـ <span class="ltr">class</span> بالظبط؛ الـ <span class="ltr">Function</span> تأخذ أي اسم عادي (مثل <span class="ltr">getData</span> أو <span class="ltr">readData</span>).<br />
+    2. <strong>نوع الإرجاع (<span class="ltr">Return Type</span>):</strong> الـ <span class="ltr">Constructor</span> <strong>ممنوع</strong> يكتب قبله <span class="ltr">void</span> أو أي نوع؛ الـ <span class="ltr">Function</span> <strong>لازم</strong> يكتب قبلها <span class="ltr">void</span> (أو نوع الإرجاع).<br />
+    3. <strong>الاستدعاء في <span class="ltr">main()</span>:</strong> الـ <span class="ltr">Constructor</span> يشتغل <strong>تلقائياً</strong> بمجرد كتابة <span class="ltr">ClassName obj;</span> (بدون استدعاء)؛ الـ <span class="ltr">Function</span> لازم تستدعيها صراحةً في <span class="ltr">main()</span> هكذا: <span class="ltr">obj.funcName();</span>
+  </div>
+
+  <h3>الحالة الأولى: تحويل Function إلى Constructor (مثال المحاضرة 6 - StudentClass)</h3>
+  <div class="grid-2">
+    <div class="card">
+      <strong>قبل التحويل (كـ <span class="ltr">Function</span>):</strong>
+      <pre style="margin:6px 0 0 0; font-size:11px;"><span class="kw">class</span> <span class="tp">StudentClass</span> {
+<span class="kw">public</span>:
+  <span class="tp">char</span> name[<span class="num">20</span>]; <span class="tp">int</span> regNo;
+  <span class="tp">void</span> readStudMarks() {
+    cout &lt;&lt; <span class="str">"Enter Name: "</span>; cin &gt;&gt; name;
+    cout &lt;&lt; <span class="str">"Enter RegNo: "</span>; cin &gt;&gt; regNo;
+  }
+};
+<span class="tp">int</span> main() {
+  <span class="tp">StudentClass</span> stud1;
+  stud1.readStudMarks(); <span class="cm">// explicit call required</span>
+  <span class="kw">return</span> <span class="num">0</span>;
+}</pre>
+    </div>
+    <div class="card">
+      <strong>بعد التحويل (كـ <span class="ltr">Constructor</span>):</strong>
+      <pre style="margin:6px 0 0 0; font-size:11px;"><span class="kw">class</span> <span class="tp">StudentClass</span> {
+<span class="kw">public</span>:
+  <span class="tp">char</span> name[<span class="num">20</span>]; <span class="tp">int</span> regNo;
+  StudentClass() { <span class="cm">// removed void &amp; matched class name</span>
+    cout &lt;&lt; <span class="str">"Enter Name: "</span>; cin &gt;&gt; name;
+    cout &lt;&lt; <span class="str">"Enter RegNo: "</span>; cin &gt;&gt; regNo;
+  }
+};
+<span class="tp">int</span> main() {
+  <span class="tp">StudentClass</span> stud1; <span class="cm">// runs automatically!</span>
+  <span class="cm">// removed stud1.readStudMarks();</span>
+  <span class="kw">return</span> <span class="num">0</span>;
+}</pre>
+    </div>
+  </div>
+
+  <h3>الحالة الثانية: تحويل Constructor إلى Function (مثال Calculator في الامتحان)</h3>
+  <div class="grid-2">
+    <div class="card">
+      <strong>قبل التحويل (كـ <span class="ltr">Constructor</span>):</strong>
+      <pre style="margin:6px 0 0 0; font-size:11px;"><span class="kw">class</span> <span class="tp">Calculator</span> {
+<span class="kw">public</span>:
+  Calculator() {
+    cout &lt;&lt; <span class="str">"Enter First Number: "</span>; cin &gt;&gt; a;
+    cout &lt;&lt; <span class="str">"Enter Second Number: "</span>; cin &gt;&gt; b;
+    cout &lt;&lt; <span class="str">"Enter operator: "</span>; cin &gt;&gt; op;
+  }
+};
+<span class="tp">int</span> main() {
+  <span class="tp">Calculator</span> calc; <span class="cm">// runs automatically</span>
+  <span class="kw">return</span> <span class="num">0</span>;
+}</pre>
+    </div>
+    <div class="card">
+      <strong>بعد التحويل (كـ <span class="ltr">Function</span>):</strong>
+      <pre style="margin:6px 0 0 0; font-size:11px;"><span class="kw">class</span> <span class="tp">Calculator</span> {
+<span class="kw">public</span>:
+  <span class="tp">void</span> insertData() { <span class="cm">// added void &amp; changed name</span>
+    cout &lt;&lt; <span class="str">"Enter First Number: "</span>; cin &gt;&gt; a;
+    cout &lt;&lt; <span class="str">"Enter Second Number: "</span>; cin &gt;&gt; b;
+    cout &lt;&lt; <span class="str">"Enter operator: "</span>; cin &gt;&gt; op;
+  }
+};
+<span class="tp">int</span> main() {
+  <span class="tp">Calculator</span> calc;
+  calc.insertData(); <span class="cm">// must call in main()!</span>
+  <span class="kw">return</span> <span class="num">0</span>;
+}</pre>
+    </div>
+  </div>
+
+  <h3>الحالة الثالثة: لو كان فيه Parameters (Parameterized Constructor &harr; Parameterized Function)</h3>
+  <div class="card">
+    <p style="margin:0 0 6px 0;">نفس القواعد الـ 3 بالظبط، مع الإبقاء على الـ <span class="ltr">Parameters</span> كما هي، وتمريرها عند إنشاء الـ <span class="ltr">Object</span> (في حالة الـ <span class="ltr">Constructor</span>) أو عند استدعاء الـ <span class="ltr">Function</span>:</p>
+    <div class="grid-2">
+      <pre style="margin:0; font-size:11px;"><span class="cm">// Parameterized Constructor</span>
+<span class="kw">class</span> <span class="tp">Flat</span> {
+<span class="kw">public</span>:
+  <span class="tp">double</span> L, B;
+  Flat(<span class="tp">double</span> l, <span class="tp">double</span> b) { L = l; B = b; }
+};
+<span class="tp">int</span> main() { <span class="tp">Flat</span> f(<span class="num">10</span>, <span class="num">20</span>); }</pre>
+      <pre style="margin:0; font-size:11px;"><span class="cm">// Parameterized Function</span>
+<span class="kw">class</span> <span class="tp">Flat</span> {
+<span class="kw">public</span>:
+  <span class="tp">double</span> L, B;
+  <span class="tp">void</span> setDim(<span class="tp">double</span> l, <span class="tp">double</span> b) { L = l; B = b; }
+};
+<span class="tp">int</span> main() { <span class="tp">Flat</span> f; f.setDim(<span class="num">10</span>, <span class="num">20</span>); }</pre>
+    </div>
   </div>
 
   <div class="footer-note">
-    CST301 — Programming for Cyber Security • HITU • بالتوفيق في الفاينل! 🚀
+    C++ Final Exam Prep Guide (Q2 – Q7) • Programming for Cyber Security • بالتوفيق في الامتحان! 🚀
   </div>
 
 </body>
