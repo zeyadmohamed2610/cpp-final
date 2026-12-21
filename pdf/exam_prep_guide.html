@@ -588,6 +588,58 @@ Step 6: Stop</pre>
     </div>
   </div>
 
+  <div class="card" style="margin-top:8px;">
+    <strong>جدول المخرجات (<span class="ltr">Output</span>) لكود <span class="ltr">Calculator</span> بأرقام الامتحان:</strong>
+    <table dir="ltr" style="text-align:left; margin-top:6px; margin-bottom:2px;">
+      <thead>
+        <tr>
+          <th style="text-align:left;">Inputs</th>
+          <th style="text-align:left;">op</th>
+          <th style="text-align:left;">Exact Output Printed</th>
+          <th style="text-align:left;">Why?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="text-align:left;"><code>a=3, b=2, c=5</code></td>
+          <td style="text-align:left;"><code>*</code></td>
+          <td style="text-align:left;"><code>Result: 6</code><br /><code>Result: 30</code></td>
+          <td style="text-align:left;">No <code>break;</code> after first line &rarr; runs both <code>a*b</code> and <code>a*b*c</code></td>
+        </tr>
+        <tr>
+          <td style="text-align:left;"><code>a=3, b=2, c=5</code></td>
+          <td style="text-align:left;"><code>/</code></td>
+          <td style="text-align:left;"><code>Result: 1.5</code></td>
+          <td style="text-align:left;"><code>division()</code> returns <code>float</code> (<code>3 / 2 = 1.5</code>)</td>
+        </tr>
+        <tr>
+          <td style="text-align:left;"><code>a=3, b=2, c=5</code></td>
+          <td style="text-align:left;"><code>^</code></td>
+          <td style="text-align:left;"><code>Result: 9</code></td>
+          <td style="text-align:left;"><code>calcPower(3, 2) = 3 * 3 * 1 = 9</code></td>
+        </tr>
+        <tr>
+          <td style="text-align:left;"><code>a=7, b=2, c=5</code></td>
+          <td style="text-align:left;"><code>&amp;</code></td>
+          <td style="text-align:left;"><code>And of two numbers is=2</code></td>
+          <td style="text-align:left;"><code>0111 &amp; 0010 = 0010 (2)</code></td>
+        </tr>
+        <tr>
+          <td style="text-align:left;"><code>a=7, b=2, c=5</code></td>
+          <td style="text-align:left;"><code>|</code></td>
+          <td style="text-align:left;"><code>or of two numbers is=7</code></td>
+          <td style="text-align:left;"><code>0111 | 0010 = 0111 (7)</code></td>
+        </tr>
+        <tr>
+          <td style="text-align:left;"><code>a=7, b=2, c=5</code></td>
+          <td style="text-align:left;"><code>space</code></td>
+          <td style="text-align:left;"><code>Invalid operator ....</code></td>
+          <td style="text-align:left;">Not in any <code>case</code> &rarr; hits <code>default:</code></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
   <!-- ========================================================= -->
   <!-- SECTION 4: Q5 TRACING TABLE -->
   <!-- ========================================================= -->

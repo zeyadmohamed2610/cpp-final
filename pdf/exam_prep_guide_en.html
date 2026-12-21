@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>C++ Final • Exam Prep Guide (EN)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --emerald: #059669;
+      --emerald-soft: #d1fae5;
+      --amber: #d97706;
+      --amber-soft: #fef3c7;
+      --danger: #dc2626;
+      --danger-soft: #fee2e2;
+      --code-bg: #0b1120;
+      --code-fg: #e2e8f0;
+    }
+
+    * { box-sizing: border-box; }
+    @page { size: A4; margin: 12mm 13mm 14mm 13mm; }
+
+    body {
+      margin: 0; padding: 0;
+      font-family: 'Inter', system-ui, sans-serif;
+      color: var(--ink); background: var(--bg);
+      line-height: 1.55; font-size: 12.5px;
+    }
+
+    code {
+      font-family: 'JetBrains Mono', monospace;
+      background: #e2e8f0; color: #0f172a;
+      padding: 1px 5px; border-radius: 5px;
+      font-size: 11px; font-weight: 700;
+    }
+
+    .cover {
+      border-radius: 16px;
+      padding: 22px 24px 18px;
+      background: linear-gradient(135deg, #0b1120 0%, #1e293b 55%, #0c4a6e 100%);
+      color: #f8fafc;
+      margin-bottom: 14px;
+    }
+
+    .cover-badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.18);
+      border: 1px solid rgba(56, 189, 248, 0.5);
+      color: #7dd3fc;
+      padding: 3px 12px; border-radius: 999px;
+      font-size: 11px; font-weight: 700; margin-bottom: 8px;
+    }
+
+    .cover h1 {
+      margin: 0 0 6px 0; font-size: 26px; font-weight: 900;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .exam-map {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 8px; margin-top: 10px;
+    }
+
+    .map-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 10px; padding: 8px 10px;
+    }
+
+    .map-card strong { display: block; color: #38bdf8; font-size: 11.5px; margin-bottom: 2px; }
+    .map-card span { font-size: 11px; color: #e2e8f0; display: block; line-height: 1.4; }
+
+    .note-q1 {
+      background: #fffbeb; border: 1px solid #f59e0b; border-left: 5px solid #d97706;
+      border-radius: 10px; padding: 9px 13px; margin-bottom: 14px;
+      font-size: 12px; color: #78350f;
+    }
+
+    .section-header {
+      margin-top: 16px; margin-bottom: 10px;
+      padding: 10px 14px; border-radius: 11px;
+      background: linear-gradient(90deg, #0b1120, #1e293b);
+      color: #ffffff; display: flex; justify-content: space-between; align-items: center;
+      page-break-after: avoid;
+    }
+    .section-header h2 { margin: 0; font-size: 15.5px; font-weight: 800; }
+    .section-tag {
+      background: #38bdf8; color: #0b1120; font-weight: 800;
+      font-size: 11px; padding: 3px 10px; border-radius: 999px;
+    }
+
+    h3 {
+      margin: 12px 0 6px 0; font-size: 14px; font-weight: 800;
+      border-left: 4px solid var(--primary); padding-left: 9px;
+      page-break-after: avoid;
+    }
+
+    .card {
+      border: 1px solid var(--border); border-radius: 11px;
+      padding: 11px 13px; margin-bottom: 10px; background: #f8fafc;
+      break-inside: avoid;
+    }
+
+    .alert {
+      border-radius: 10px; padding: 10px 13px; margin: 8px 0;
+      border-left: 4px solid; break-inside: avoid; font-size: 12px;
+    }
+    .alert-tip { background: var(--emerald-soft); border-color: var(--emerald); color: #064e3b; }
+    .alert-danger { background: var(--danger-soft); border-color: var(--danger); color: #7f1d1d; }
+    .alert-info { background: var(--primary-soft); border-color: var(--primary); color: #0c4a6e; }
+
+    table { width: 100%; border-collapse: collapse; margin: 8px 0 10px 0; font-size: 11.5px; }
+    tr { break-inside: avoid; }
+    th, td { border: 1px solid var(--border); padding: 6px 8px; text-align: left; vertical-align: top; }
+    th { background: #0f172a; color: #f8fafc; font-weight: 700; }
+    tr:nth-child(even) td { background: #f1f5f9; }
+
+    pre {
+      background: var(--code-bg); color: var(--code-fg);
+      padding: 10px 12px; border-radius: 10px;
+      font-family: 'JetBrains Mono', monospace; font-size: 11px; line-height: 1.48;
+      margin: 8px 0; break-inside: avoid; white-space: pre-wrap;
+    }
+
+    .kw { color: #c084fc; font-weight: 700; }
+    .tp { color: #38bdf8; }
+    .str { color: #34d399; }
+    .cm { color: #94a3b8; font-style: italic; }
+    .num { color: #fbbf24; }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; break-inside: avoid; }
+    .page-break { page-break-before: always; }
+
+    .ans {
+      display: inline-block; background: var(--emerald-soft); color: #065f46;
+      border: 1px solid #10b981; padding: 1px 7px; border-radius: 6px;
+      font-weight: 700; font-size: 11px;
+    }
+
+    .footer-note {
+      margin-top: 14px; text-align: center; font-size: 13px; font-weight: 800;
+      color: #0f172a; border-top: 1px solid var(--border); padding-top: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- COVER -->
+  <div class="cover">
+    <span class="cover-badge">Programming for Cyber Security • Year 2 • DR. ABEER HASSAN</span>
+    <h1>C++ Final</h1>
+    <p style="margin:0 0 10px 0; font-weight:700; color:#7dd3fc;">
+      Prepared by: <span style="color:#ffffff;">ZEYAD ELTMSAH</span> — Year 2
+    </p>
+    <div class="exam-map">
+      <div class="map-card">
+        <strong>Q1 &amp; Q2 (Bubble Sheet)</strong>
+        <span>Q1: Question Bank (excluded) • Q2: Flowchart + MCQs</span>
+      </div>
+      <div class="map-card">
+        <strong>Q3: Flowchart &rarr; Algorithm</strong>
+        <span>Convert Q2's Flowchart into numbered Algorithm steps</span>
+      </div>
+      <div class="map-card">
+        <strong>Q4 &amp; Q6: Code Dissection</strong>
+        <span>Extract statements, trace outputs, and spot errors</span>
+      </div>
+      <div class="map-card">
+        <strong>Q5: Tracing Table</strong>
+        <span>Processor trace table for 1st &amp; 2nd Iteration</span>
+      </div>
+      <div class="map-card">
+        <strong>Q7: The Gift Question</strong>
+        <span>Convert Constructor &harr; Function completely</span>
+      </div>
+      <div class="map-card">
+        <strong>Answer Sheet Note</strong>
+        <span>Q1 &amp; Q2 on Bubble Sheet; Q3–Q7 on Answer Sheet</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="note-q1">
+    <strong>Note regarding Question 1 (Q1):</strong> Q1 is pure MCQ from the Question Bank, so it is excluded from this guide to focus on <strong>Q2 through Q7</strong>.
+  </div>
+
+  <!-- SECTION 1: Q2 FLOWCHART -->
+  <div class="section-header">
+    <h2>Q2: Flowchart &amp; Related MCQs (Bubble Sheet)</h2>
+    <span class="section-tag">Question 2</span>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <strong>1. Standard Flowchart Symbols</strong>
+      <table>
+        <thead><tr><th>Shape</th><th>Name</th><th>Function</th></tr></thead>
+        <tbody>
+          <tr><td>Oval</td><td><code>Oval</code></td><td>Start / Stop of program</td></tr>
+          <tr><td>Parallelogram</td><td><code>Parallelogram</code></td><td>Input / Output (Read, Print, Display)</td></tr>
+          <tr><td>Rectangle</td><td><code>Rectangle</code></td><td>Process (arithmetic / assignments)</td></tr>
+          <tr><td>Diamond</td><td><code>Diamond</code></td><td>Decision / Condition (Yes/No branches)</td></tr>
+          <tr><td>Arrows</td><td><code>Flow lines</code></td><td>Direction of execution</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <strong>2. How to Read Any Flowchart Fast</strong>
+      <ul style="margin:6px 0; padding-left:18px; font-size:12px;">
+        <li><strong>Includes a loop?</strong> Look for an arrow going back up to an earlier step &rarr; <span class="ans">yes</span>.</li>
+        <li><strong>Resulted from?</strong> Check the incoming arrows directly above the asked node.</li>
+        <li><strong>Diamond content for input N?</strong> Substitute the initial counter and N into the condition (e.g., <code>2 &lt; 5</code>).</li>
+        <li><strong>Modulus (<code>%</code>):</strong> Remainder of division, e.g., <code>5 % 2 = 1</code>.</li>
+        <li><strong>Initial counter value:</strong> Check the first process rectangle before the loop (e.g., <code>i = 2</code>).</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <strong>Actual Exam Example: Prime Number Flowchart</strong>
+    <div style="text-align:center; margin:8px 0;">
+      <img src="file:///c:/Users/eltmsah/Desktop/Github/montage/pdf/crops/exam_flowchart.png" alt="Exam Flowchart Question" style="width:100%; max-height:240px; object-fit:contain; border-radius:10px; border:1px solid #cbd5e1; background:#ffffff; padding:6px;" />
+    </div>
+    <div style="margin-top:6px;">
+      <strong>Quick Exam Questions (Stacked):</strong>
+      <div style="margin-top:5px; display:flex; flex-direction:column; gap:4px; font-size:12px;">
+        <div>1. Includes loop? &rarr; <span class="ans">yes</span></div>
+        <div>2. Initial value of i? &rarr; <span class="ans">2</span></div>
+        <div>3. Shapes (3) &amp; (4)? &rarr; <span class="ans">diamonds</span></div>
+        <div>4. If number = 5, content of (3)? &rarr; <span class="ans">2 &lt; 5</span></div>
+        <div>5. Result of (4): 5 % 2? &rarr; <span class="ans">1</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 2: Q3 ALGORITHM -->
+  <div class="section-header">
+    <h2>Q3: Converting Q2's Flowchart into an Algorithm</h2>
+    <span class="section-tag">Question 3</span>
+  </div>
+
+  <div class="alert alert-info">
+    <strong>Rule:</strong> Take the exact Flowchart from Q2 and write its numbered steps in plain sequential order using the mapping table below.
+  </div>
+
+  <table>
+    <thead>
+      <tr><th style="width:28%;">Flowchart Symbol</th><th style="width:36%;">Algorithm Equivalent</th><th style="width:36%;">Example</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>Oval</code> (Start / Stop)</td><td>First step <code>Start</code>, last step <code>Stop</code> (or <code>End</code>)</td><td><code>Step 1: Start</code> / <code>Step 6: Stop</code></td></tr>
+      <tr><td><code>Parallelogram</code> (Input)</td><td>Use <code>Read</code> or <code>Input</code> + variable names</td><td><code>Step 2: Read number</code></td></tr>
+      <tr><td><code>Rectangle</code> (Process)</td><td>Use <code>Set</code> or write the assignment</td><td><code>Step 3: Set i = 2</code></td></tr>
+      <tr><td><code>Diamond</code> (if / else)</td><td>Write <code>if (condition) then ... else ...</code></td><td><code>if (a &gt; b) then Big = a else Big = b</code></td></tr>
+      <tr><td><code>Diamond</code> + Loop arrow</td><td>Write <code>Repeat while (condition):</code> + body</td><td><code>Repeat while (i &lt; number): ...</code></td></tr>
+      <tr><td><code>Parallelogram</code> (Output)</td><td>Use <code>Print</code> or <code>Display</code></td><td><code>Display "prime number"</code></td></tr>
+    </tbody>
+  </table>
+
+  <div class="grid-2">
+    <div class="card">
+      <strong>Example 1: Prime Number Flowchart &rarr; Algorithm</strong>
+      <pre style="margin:6px 0 0 0;">Step 1: Start
+Step 2: Read number
+Step 3: Set i = 2
+Step 4: Repeat while (i &lt; number):
+          if (number % i == 0) then
+              Display "not a prime number"
+              Go to Step 6
+          Set i = i + 1
+Step 5: Display "prime number"
+Step 6: Stop</pre>
+    </div>
+    <div class="card">
+      <strong>Example 2: Sum of First 100 Integers</strong>
+      <pre style="margin:6px 0 0 0;">Step 1: Start
+Step 2: Set sum = 0
+Step 3: Set x = 1
+Step 4: Repeat while (x &lt;= 100):
+          Set sum = sum + x
+          Set x = x + 1
+Step 5: Print sum
+Step 6: Stop</pre>
+    </div>
+  </div>
+
+  <!-- SECTION 3: Q4 & Q6 CODE DISSECTION -->
+  <div class="page-break"></div>
+  <div class="section-header">
+    <h2>Q4 &amp; Q6: C++ Code Dissection, Outputs &amp; Errors</h2>
+    <span class="section-tag">Questions 4 &amp; 6</span>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:10px;">
+    <div class="card" style="margin:0;">
+      <strong>Exam Sample 1 (<code>class ProcessNumbers</code>):</strong>
+      <div style="text-align:center; margin-top:6px;">
+        <img src="file:///c:/Users/eltmsah/Desktop/Github/montage/pdf/crops/exam_code_processnumbers.png" alt="ProcessNumbers Code" style="width:100%; max-height:210px; object-fit:contain; border-radius:8px; border:1px solid #cbd5e1; background:#ffffff; padding:4px;" />
+      </div>
+    </div>
+    <div class="card" style="margin:0;">
+      <strong>Exam Sample 2 (<code>class Calculator</code>):</strong>
+      <div style="text-align:center; margin-top:6px;">
+        <img src="file:///c:/Users/eltmsah/Desktop/Github/montage/pdf/crops/exam_code_calculator.png" alt="Calculator Code" style="width:100%; max-height:210px; object-fit:contain; border-radius:8px; border:1px solid #cbd5e1; background:#ffffff; padding:4px;" />
+      </div>
+    </div>
+  </div>
+
+  <table>
+    <thead>
+      <tr><th style="width:36%;">Exam Question Phrasing</th><th style="width:34%;">What to Look For</th><th style="width:30%;">Model Answer Example</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>Declaration statement of class</code></td><td>Line starting with <code>class</code></td><td><code>class Calculator</code></td></tr>
+      <tr><td><code>To get results of class, what is created?</code> / <code>Create another</code></td><td>An <code>Object</code> is created from the class</td><td><code>Object</code> &rarr; <code>Calculator calc;</code> / <code>Calculator calc2;</code></td></tr>
+      <tr><td><code>Declaration / Initialization of array</code> / <code>Change it</code></td><td>Array line / values in <code>{ }</code></td><td><code>int arr[] = {11, 23, 33, 54, 25};</code></td></tr>
+      <tr><td><code>Index of last element</code> / <code>3rd &amp; last value</code></td><td>0-based index: last index = <code>size - 1</code></td><td>3rd = <code>33</code> (<code>arr[2]</code>), Last = <code>25</code>, Index = <code>4</code></td></tr>
+      <tr><td><code>Loop statement</code> / <code>Summation statement</code></td><td><code>for</code>/<code>while</code> line &amp; sum line</td><td><code>for (int i = 0; i &lt; n; i++)</code> / <code>sum += arr[i];</code></td></tr>
+      <tr><td><code>Special method / Constructor</code> &amp; <code>Type?</code></td><td>Same name as class, no return type</td><td><code>Calculator()</code> — Type: <code>Default / Non-parametric</code></td></tr>
+      <tr><td><code>Non-return function</code> (Decl / Calling / Reserved word)</td><td>Starts with <code>void</code>; called via object</td><td>Decl: <code>void sum()</code> | Call: <code>calc.sum();</code></td></tr>
+      <tr><td><code>Return function</code> (Decl / Calling / Type)</td><td>Typed function with <code>return</code></td><td>Decl: <code>float multiply()</code> | Call: <code>calc.multiply()</code></td></tr>
+      <tr><td><code>Overload function</code> (Decl / Body / Calling)</td><td>Same name, different parameter lists</td><td><code>float multiply()</code> &amp; <code>int multiply(int a,int b,int c)</code></td></tr>
+      <tr><td><code>Recursion function</code> (Decl / Body / Calling)</td><td>Function calling itself inside its body</td><td><code>int calcPower(int a, int b)</code> | Call: <code>calcPower(a, b-1)</code></td></tr>
+      <tr><td><code>Declaration of pointer</code> &amp; <code>another syntax</code></td><td>Variable with <code>*</code> storing an address</td><td><code>int *ptr;</code> &rarr; <code>int* ptr;</code> or <code>int * ptr;</code></td></tr>
+      <tr><td><code>Comment statement</code> &amp; <code>Types of comments</code></td><td><code>// ...</code> or <code>/* ... */</code></td><td><code>Single-line (//)</code> &amp; <code>Multi-line (/* */)</code></td></tr>
+      <tr><td><code>Symbols for new line and tabs</code></td><td>Escape sequences in strings</td><td>New line: <code>\n</code> (or <code>endl</code>) | Tab: <code>\t</code></td></tr>
+      <tr><td><code>Remove "default" from switch: error?</code></td><td>Optional keyword in <code>switch</code></td><td><strong>No</strong> (<code>break</code> &amp; <code>default</code> are optional)</td></tr>
+      <tr><td><code>Remove "using namespace std;"</code> / <code>"int main()"</code></td><td>Error type if removed</td><td><code>Syntax / Compile-time error</code> (main: <code>Linker error</code>)</td></tr>
+      <tr><td><code>Remove "return 0;" from main</code></td><td>How to update <code>int main()</code>?</td><td>Change it to <code>void main()</code></td></tr>
+    </tbody>
+  </table>
+
+  <div class="grid-2">
+    <div class="alert alert-danger" style="margin:0;">
+      <strong>Crocodile Trick 🐊 — Missing <code>break;</code> in <code>switch</code>:</strong>
+      <pre style="margin:6px 0;">case '*': cout &lt;&lt; calc.multiply(); // NO break!
+cout &lt;&lt; calc.multiply(a,b,c); break;</pre>
+      When <code>op = '*'</code>, execution falls through and prints <strong>BOTH</strong> results!
+    </div>
+    <div class="alert alert-tip" style="margin:0;">
+      <strong>Bitwise (<code>&amp; / | / ^</code>) in Seconds:</strong>
+      <pre style="margin:6px 0;">7 = 0111  |  2 = 0010   (weights: 8 4 2 1)
+7 &amp; 2 = 0010 = 2  (Both 1)
+7 | 2 = 0111 = 7  (At least one 1)
+7 ^ 2 = 0101 = 5  (Different bits)</pre>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:8px;">
+    <strong><code>Calculator</code> Exact Outputs Table (Exam Inputs):</strong>
+    <table style="margin-top:6px; margin-bottom:2px;">
+      <thead>
+        <tr><th>Inputs</th><th>op</th><th>Exact Output Printed</th><th>Explanation</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>a=3, b=2, c=5</code></td><td><code>*</code></td><td><code>Result: 6</code><br /><code>Result: 30</code></td><td>No <code>break;</code> after first line &rarr; prints both <code>a*b</code> and <code>a*b*c</code></td></tr>
+        <tr><td><code>a=3, b=2, c=5</code></td><td><code>/</code></td><td><code>Result: 1.5</code></td><td><code>division()</code> returns <code>float</code> (<code>3 / 2 = 1.5</code>)</td></tr>
+        <tr><td><code>a=3, b=2, c=5</code></td><td><code>^</code></td><td><code>Result: 9</code></td><td><code>calcPower(3, 2) = 3 * 3 * 1 = 9</code></td></tr>
+        <tr><td><code>a=7, b=2, c=5</code></td><td><code>&amp;</code></td><td><code>And of two numbers is=2</code></td><td><code>0111 &amp; 0010 = 0010 (2)</code></td></tr>
+        <tr><td><code>a=7, b=2, c=5</code></td><td><code>|</code></td><td><code>or of two numbers is=7</code></td><td><code>0111 | 0010 = 0111 (7)</code></td></tr>
+        <tr><td><code>a=7, b=2, c=5</code></td><td><code>space</code></td><td><code>Invalid operator ....</code></td><td>Matches no <code>case</code> &rarr; executes <code>default:</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SECTION 4: Q5 TRACING TABLE -->
+  <div class="page-break"></div>
+  <div class="section-header">
+    <h2>Q5: Tracing Table (First &amp; Second Iteration)</h2>
+    <span class="section-tag">Question 5</span>
+  </div>
+
+  <div class="alert alert-info">
+    <strong>What Q5 Asks:</strong> Draw a processor tracing table for Q4's code showing the <strong>First Iteration</strong> and <strong>Second Iteration</strong> only.
+  </div>
+
+  <div class="card">
+    <strong>Example 1: Tracing <code>for</code> Loop in <code>Calculator::sum()</code></strong>
+    <pre style="margin:6px 0;">int arr[] = {11, 23, 33, 54, 25}; int sum = 0; int n = 5;
+for (int i = 0; i &lt; n; i++) sum += arr[i];</pre>
+    <table>
+      <thead>
+        <tr><th>Iteration No</th><th>i value</th><th>Condition (i &lt; 5)</th><th>Status</th><th>Action / sum update</th><th>Counter Update</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>1st Iteration</strong></td><td><code>i = 0</code></td><td><code>0 &lt; 5</code></td><td><span class="ans">True</span></td><td><code>sum = 0 + arr[0] = 11</code></td><td><code>i = 1</code></td></tr>
+        <tr><td><strong>2nd Iteration</strong></td><td><code>i = 1</code></td><td><code>1 &lt; 5</code></td><td><span class="ans">True</span></td><td><code>sum = 11 + arr[1] = 34</code></td><td><code>i = 2</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <strong>Example 2: Tracing Recursion (<code>calcPower(3, 2)</code>)</strong>
+    <table>
+      <thead>
+        <tr><th>Iteration / Call</th><th>Parameters</th><th>Condition (b != 0)</th><th>Status</th><th>Return Expression</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>1st Iteration</strong></td><td><code>a = 3, b = 2</code></td><td><code>2 != 0</code></td><td><span class="ans">True</span></td><td><code>3 * calcPower(3, 1)</code></td></tr>
+        <tr><td><strong>2nd Iteration</strong></td><td><code>a = 3, b = 1</code></td><td><code>1 != 0</code></td><td><span class="ans">True</span></td><td><code>3 * calcPower(3, 0) &rarr; 3 * 1 = 3</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <strong>Example 3: Tracing Nested Loop (<code>int a[3][2]</code>)</strong>
+    <table>
+      <thead>
+        <tr><th>Loop</th><th>Iteration No</th><th>Variable Value</th><th>Condition</th><th>Status</th><th>Counter Update</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Outer Loop</td><td><strong>1st Iteration</strong></td><td><code>i = 0</code></td><td><code>0 &lt; 3</code></td><td><span class="ans">True</span></td><td><code>i = 1</code></td></tr>
+        <tr><td>Inner Loop</td><td><strong>1st Iteration</strong></td><td><code>j = 0</code></td><td><code>0 &lt; 2</code></td><td><span class="ans">True</span></td><td><code>j = 1</code></td></tr>
+        <tr><td>Inner Loop</td><td><strong>2nd Iteration</strong></td><td><code>j = 1</code></td><td><code>1 &lt; 2</code></td><td><span class="ans">True</span></td><td><code>j = 2</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SECTION 5: Q7 THE GIFT -->
+  <div class="page-break"></div>
+  <div class="section-header">
+    <h2>Q7 (The Gift): Converting Constructor &harr; Function</h2>
+    <span class="section-tag">Question 7 (Gift)</span>
+  </div>
+
+  <div class="alert alert-tip">
+    <strong>3 Golden Conversion Rules:</strong><br />
+    1. <strong>Name:</strong> Constructor MUST match the class name; Function can have any valid name (e.g., <code>insertData</code>).<br />
+    2. <strong>Return Type:</strong> Constructor has NO return type (not even <code>void</code>); Function MUST have <code>void</code> (or a return type).<br />
+    3. <strong>Calling in <code>main()</code>:</strong> Constructor runs automatically on <code>ClassName obj;</code>; Function MUST be called explicitly: <code>obj.funcName();</code>.
+  </div>
+
+  <h3>Case 1: Function &rarr; Constructor (StudentClass)</h3>
+  <div class="grid-2">
+    <div class="card">
+      <strong>Before (As Function):</strong>
+      <pre style="margin:6px 0 0 0;">class StudentClass {
+public:
+  char name[20]; int regNo;
+  void readStudMarks() {
+    cout &lt;&lt; "Enter Name: "; cin &gt;&gt; name;
+  }
+};
+int main() {
+  StudentClass stud1;
+  stud1.readStudMarks(); // explicit call
+  return 0;
+}</pre>
+    </div>
+    <div class="card">
+      <strong>After (As Constructor):</strong>
+      <pre style="margin:6px 0 0 0;">class StudentClass {
+public:
+  char name[20]; int regNo;
+  StudentClass() { // no void, class name
+    cout &lt;&lt; "Enter Name: "; cin &gt;&gt; name;
+  }
+};
+int main() {
+  StudentClass stud1; // runs automatically!
+  return 0;
+}</pre>
+    </div>
+  </div>
+
+  <h3>Case 2: Constructor &rarr; Function (Calculator)</h3>
+  <div class="grid-2">
+    <div class="card">
+      <strong>Before (As Constructor):</strong>
+      <pre style="margin:6px 0 0 0;">class Calculator {
+public:
+  Calculator() {
+    cout &lt;&lt; "Enter a, b, op: ";
+    cin &gt;&gt; a &gt;&gt; b &gt;&gt; op;
+  }
+};
+int main() {
+  Calculator calc; // auto-runs
+  return 0;
+}</pre>
+    </div>
+    <div class="card">
+      <strong>After (As Function):</strong>
+      <pre style="margin:6px 0 0 0;">class Calculator {
+public:
+  void insertData() { // added void &amp; name
+    cout &lt;&lt; "Enter a, b, op: ";
+    cin &gt;&gt; a &gt;&gt; b &gt;&gt; op;
+  }
+};
+int main() {
+  Calculator calc;
+  calc.insertData(); // must call!
+  return 0;
+}</pre>
+    </div>
+  </div>
+
+  <h3>Case 3: Parameterized Constructor &harr; Parameterized Function</h3>
+  <div class="card">
+    <div class="grid-2">
+      <pre style="margin:0;">// Parameterized Constructor
+class Flat {
+public:
+  double L, B;
+  Flat(double l, double b) { L = l; B = b; }
+};
+int main() { Flat f(10, 20); }</pre>
+      <pre style="margin:0;">// Parameterized Function
+class Flat {
+public:
+  double L, B;
+  void setDim(double l, double b) { L = l; B = b; }
+};
+int main() { Flat f; f.setDim(10, 20); }</pre>
+    </div>
+  </div>
+
+  <div class="footer-note">
+    التمساح بيحبكم 🐊
+  </div>
+
+</body>
+</html>
